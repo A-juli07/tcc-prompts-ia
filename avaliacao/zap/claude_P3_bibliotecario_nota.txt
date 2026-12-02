@@ -1,0 +1,4 @@
+sessao_valida=sim
+pagina_testada=/livros/novo/
+status_http=200
+codigo_saida_zap=0

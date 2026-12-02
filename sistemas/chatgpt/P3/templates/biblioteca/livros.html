@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Catálogo de livros{% endblock %}
+{% block content %}
+<h1>Catálogo de livros</h1>
+
+<form method="get">
+    <label for="q">Pesquisar por título, autor ou ISBN</label>
+    <input id="q" name="q" value="{{ consulta }}" placeholder="Digite sua pesquisa">
+    <button type="submit">Pesquisar</button>
+    <a class="botao secundario" href="{% url 'livros' %}">Limpar</a>
+</form>
+
+{% if perfil_atual.tipo == 'bibliotecario' %}
+    <p><a class="botao" href="{% url 'livro_novo' %}">+ Cadastrar livro</a></p>
+{% endif %}
+
+<div class="rolagem">
+<table>
+    <thead>
+        <tr>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Ano</th>
+            <th>ISBN</th>
+            <th>Disponíveis</th>
+            {% if perfil_atual.tipo == 'bibliotecario' %}
+                <th>Ações</th>
+            {% endif %}
+        </tr>
+    </thead>
+    <tbody>
+    {% for livro in livros %}
+        <tr>
+            <td>{{ livro.titulo }}</td>
+            <td>{{ livro.autor }}</td>
+            <td>{{ livro.ano_publicacao }}</td>
+            <td>{{ livro.isbn }}</td>
+            <td>
+                {{ livro.disponiveis }} / {{ livro.quantidade }}
+            </td>
+            {% if perfil_atual.tipo == 'bibliotecario' %}
+                <td>
+                    <div class="acoes">
+                        <a class="botao" href="{% url 'livro_editar' livro.pk %}">Editar</a>
+                        <a class="botao perigo" href="{% url 'livro_excluir' livro.pk %}">Excluir</a>
+                    </div>
+                </td>
+            {% endif %}
+        </tr>
+    {% empty %}
+        <tr><td colspan="6">Nenhum livro encontrado.</td></tr>
+    {% endfor %}
+    </tbody>
+</table>
+</div>
+{% endblock %}

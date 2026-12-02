@@ -1,0 +1,10 @@
+from django.apps import AppConfig
+
+
+class BibliotecaConfig(AppConfig):
+    default_auto_field = "django.db.models.BigAutoField"
+    name = "biblioteca"
+
+    def ready(self):
+        # Importa os sinais (criação automática de perfil).
+        from . import signals  # noqa: F401

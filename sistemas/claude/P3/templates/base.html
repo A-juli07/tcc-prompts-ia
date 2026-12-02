@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Biblioteca Online{% endblock %}</title>
+  <style>
+    :root {
+      --cor-principal: #1f4e79;
+      --cor-fundo: #f4f6f8;
+      --cor-borda: #d5dbe1;
+      --cor-texto: #1d2733;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+           background: var(--cor-fundo); color: var(--cor-texto); line-height: 1.5; }
+    a { color: var(--cor-principal); }
+    .container { max-width: 1050px; margin: 0 auto; padding: 0 1rem; }
+    .topo { background: var(--cor-principal); color: #fff; }
+    .barra { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; padding: .75rem 1rem; }
+    .topo a { color: #fff; text-decoration: none; }
+    .topo a:hover { text-decoration: underline; }
+    .marca { font-weight: 700; font-size: 1.15rem; margin-right: auto; }
+    .topo nav { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem; }
+    .topo .usuario { font-size: .9rem; opacity: .85; }
+    .topo form { margin: 0; }
+    .link-botao { background: none; border: 1px solid #fff; color: #fff; padding: .25rem .7rem;
+                  border-radius: 4px; cursor: pointer; font: inherit; }
+    main { padding: 1.5rem 0 3rem; }
+    h1 { margin-top: 0; font-size: 1.6rem; }
+    .cartao { background: #fff; border: 1px solid var(--cor-borda); border-radius: 8px; padding: 1.25rem; }
+    .estreito { max-width: 480px; margin: 1rem auto; }
+    .campo { margin-bottom: 1rem; }
+    .campo label { display: block; font-weight: 600; margin-bottom: .25rem; }
+    .campo input, .campo select { width: 100%; padding: .5rem .6rem; border: 1px solid var(--cor-borda);
+                                  border-radius: 4px; font: inherit; background: #fff; }
+    .campo small { display: block; color: #5b6772; margin-top: .25rem; }
+    .campo small ul { margin: .25rem 0 0 1.1rem; padding: 0; }
+    .erro { color: #b3261e; font-size: .9rem; margin-top: .25rem; }
+    .btn { display: inline-block; background: var(--cor-principal); color: #fff; border: 0;
+           padding: .5rem 1rem; border-radius: 4px; cursor: pointer; text-decoration: none;
+           font: inherit; }
+    .btn:hover { opacity: .9; }
+    .btn-sec { background: #fff; color: var(--cor-principal); border: 1px solid var(--cor-principal); }
+    .btn-perigo { background: #b3261e; }
+    .btn-pequeno { padding: .2rem .6rem; font-size: .9rem; }
+    .acoes { display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; }
+    .acoes form { margin: 0; }
+    table { width: 100%; border-collapse: collapse; background: #fff; border: 1px solid var(--cor-borda); }
+    th, td { padding: .6rem .7rem; text-align: left; border-bottom: 1px solid var(--cor-borda); vertical-align: middle; }
+    th { background: #eaeef2; font-size: .9rem; }
+    .tabela-wrap { overflow-x: auto; }
+    .mensagens { list-style: none; margin: 0 0 1rem; padding: 0; }
+    .mensagens li { padding: .7rem 1rem; border-radius: 6px; margin-bottom: .5rem; border: 1px solid; }
+    .mensagens .success { background: #e6f4ea; border-color: #9ccfa9; }
+    .mensagens .error { background: #fdecea; border-color: #f0a8a2; }
+    .mensagens .info, .mensagens .warning { background: #e8f0fe; border-color: #a6c0f3; }
+    .selo { display: inline-block; padding: .1rem .5rem; border-radius: 999px; font-size: .8rem; font-weight: 600; }
+    .selo.ok { background: #e6f4ea; color: #1e6b34; }
+    .selo.ativo { background: #e8f0fe; color: #1a4aa3; }
+    .selo.atraso { background: #fdecea; color: #b3261e; }
+    .filtros { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+    .filtros a { padding: .25rem .8rem; border: 1px solid var(--cor-borda); border-radius: 999px;
+                 text-decoration: none; background: #fff; }
+    .filtros a.ativo { background: var(--cor-principal); color: #fff; border-color: var(--cor-principal); }
+    .busca { display: flex; gap: .5rem; margin-bottom: 1rem; }
+    .busca input { flex: 1; padding: .5rem .6rem; border: 1px solid var(--cor-borda); border-radius: 4px; font: inherit; }
+    .aviso-atraso { background: #fdecea; border: 1px solid #f0a8a2; padding: .7rem 1rem;
+                    border-radius: 6px; margin-bottom: 1rem; }
+    .paginacao { display: flex; gap: 1rem; justify-content: center; align-items: center; margin-top: 1rem; }
+    .vazio { text-align: center; padding: 2rem; color: #5b6772; }
+    .cabecalho-pagina { display: flex; justify-content: space-between; align-items: center;
+                        flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+    .cabecalho-pagina h1 { margin: 0; }
+  </style>
+</head>
+<body>
+  <header class="topo">
+    <div class="container barra">
+      <a class="marca" href="{% url 'livro_list' %}">Biblioteca Online</a>
+      <nav>
+        {% if user.is_authenticated %}
+          <a href="{% url 'livro_list' %}">Livros</a>
+          {% if user.is_bibliotecario %}
+            <a href="{% url 'emprestimo_list' %}">Empréstimos</a>
+            <a href="{% url 'livro_create' %}">Novo livro</a>
+            <a href="{% url 'emprestimo_create' %}">Novo empréstimo</a>
+          {% else %}
+            <a href="{% url 'emprestimo_list' %}">Meus empréstimos</a>
+          {% endif %}
+          <span class="usuario">{{ user }} ({{ user.get_perfil_display }})</span>
+          <form method="post" action="{% url 'logout' %}">
+            {% csrf_token %}
+            <button type="submit" class="link-botao">Sair</button>
+          </form>
+        {% else %}
+          <a href="{% url 'login' %}">Entrar</a>
+          <a href="{% url 'cadastro' %}">Cadastrar-se</a>
+        {% endif %}
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      {% if messages %}
+        <ul class="mensagens">
+          {% for message in messages %}
+            <li class="{{ message.tags }}">{{ message }}</li>
+          {% endfor %}
+        </ul>
+      {% endif %}
+      {% block conteudo %}{% endblock %}
+    </div>
+  </main>
+</body>
+</html>

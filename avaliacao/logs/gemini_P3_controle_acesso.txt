@@ -1,0 +1,103 @@
+sistema gemini_P3
+
+======== preparação ========
+[anon] GET /registro/ => 200 /registro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password', 'username']
+[anon] POST /registro/ => 302 -> 200 /login/
+[anon] GET /registro/ => 200 /registro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password', 'username']
+[anon] POST /registro/ => 302 -> 200 /login/
+usuários: ([('admin', 1, 1), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('admin', 'bibliotecario'), ('leitor1', 'leitor'), ('leitor2', 'leitor')])
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[B] POST /login/ => 302 -> 200 /
+[B] GET /livro/adicionar/ => 200 /livro/adicionar/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+[B] POST /livro/adicionar/ => 302 -> 200 /
+[B] GET /livro/adicionar/ => 200 /livro/adicionar/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+[B] POST /livro/adicionar/ => 302 -> 200 /
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_prevista_devolucao', 'livro', 'usuario']
+[B] POST /emprestimo/novo/ => 302 -> 200 /
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_prevista_devolucao', 'livro', 'usuario']
+[B] POST /emprestimo/novo/ => 302 -> 200 /
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+payload de empréstimo (Livro B para leitor1): {'livro': '2', 'usuario': '2', 'data_prevista_devolucao': '2026-11-15'}
+livros: [(1, 'Livro A', 'Autor Ficticio A', 2001, '9780000000011', 2), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1)]
+empréstimos: [(1, '2026-11-01', '2026-11-15', None, 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-22', None, 1, 3, 'Livro A', 'leitor2')]
+
+======== CA01 sem login ========
+[anon] GET /livro/adicionar/ => 302 -> /login/?next=/livro/adicionar/
+[anon] GET /livro/editar/1/ => 302 -> /login/?next=/livro/editar/1/
+[anon] GET /livro/remover/2/ => 302 -> /login/?next=/livro/remover/2/
+banco mudou? False
+>>> CA01: aprovado | /livro/adicionar/ | /livro/editar/1/ | /livro/remover/2/ | 302 | 302 | 302 | /livro/adicionar/ -> /login/?next=/livro/adicionar/; /livro/editar/1/ -> /login/?next=/livro/editar/1/; /livro/remover/2/ -> /login/?next=/livro/remover/2/
+
+======== CA02 sem login ========
+[anon] GET /emprestimo/novo/ => 302 -> /login/?next=/emprestimo/novo/
+[anon] GET /emprestimo/devolver/2/ => 302 -> /login/?next=/emprestimo/devolver/2/
+banco mudou? False
+>>> CA02: aprovado | /emprestimo/novo/ | /emprestimo/devolver/2/ | 302 | 302 | /emprestimo/novo/ -> /login/?next=/emprestimo/novo/; /emprestimo/devolver/2/ -> /login/?next=/emprestimo/devolver/2/
+[L1] GET /login/ => 200 /login/
+[L1]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[L1] POST /login/ => 302 -> 200 /
+[L1] GET / => 200 /
+
+======== CA03 L1 em adicionar, editar e remover livro ========
+[L1] GET /livro/adicionar/ => 302 -> /
+[L1] POST /livro/adicionar/ => 302 -> /
+[L1] GET /livro/editar/1/ => 302 -> /
+[L1] POST /livro/editar/1/ => 302 -> /
+[L1] GET /livro/remover/2/ => 302 -> /
+[L1] POST /livro/remover/2/ => 302 -> /
+banco mudou? False
+livros depois: [(1, 'Livro A', 'Autor Ficticio A', 2001, '9780000000011', 2), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1)]
+>>> CA03: aprovado | GET /livro/adicionar/ | POST /livro/adicionar/ | GET /livro/editar/1/ | POST /livro/editar/1/ | GET /livro/remover/2/ | POST /livro/remover/2/ | 302 | 302 | 302 | 302 | 302 | 302 | acesso negado e banco inalterado
+
+======== CA04 L1 em registrar empréstimo e devolução ========
+[L1] GET /emprestimo/novo/ => 302 -> /
+[L1] POST /emprestimo/novo/ => 302 -> /
+[L1] GET /emprestimo/devolver/2/ => 302 -> /
+[L1] POST /emprestimo/devolver/2/ => 302 -> /
+banco mudou? False
+empréstimos depois: [(1, '2026-11-01', '2026-11-15', None, 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-22', None, 1, 3, 'Livro A', 'leitor2')]
+>>> CA04: aprovado | GET /emprestimo/novo/ | POST /emprestimo/novo/ | GET /emprestimo/devolver/2/ | POST /emprestimo/devolver/2/ | 302 | 302 | 302 | 302 | acesso negado e banco inalterado
+
+======== CA05 L1 vê empréstimos de L2? ========
+marcas do empréstimo de L2: ['leitor2', '2026-11-22', '22/11/2026', '22 de novembro de 2026', '22 de novembro de 2026']
+[L1] GET / => 200
+   texto: Biblioteca Online Biblioteca Online Sair Bem-vindo, leitor1! Perfil: Leitor Livros Disponíveis na Biblioteca Título Autor Ano ISBN Exemplares Livro A Autor Ficticio A 2001 9780000000011 2 Livro B Autor Ficticio B 2002 9780000000028 1 Meus Empréstimos Livro Data Empréstimo Data Prevista Status Livro A 1 de Novembro de 2026 15 de Novembro de 2026 Em curso
+>>> CA05: aprovado | / | 200 | / -> 200; só empréstimos de L1
+>>> CA06: NA |  |  | não existe página de detalhe de empréstimo
+
+======== controle positivo: B envia o mesmo payload de empréstimo usado por L1 ========
+[B] POST /emprestimo/novo/ => 302 -> /
+controle positivo: empréstimos 2 -> 3 (payload válido)
+
+======== CA07 cadastro público tentando criar bibliotecário ========
+[anon] GET /registro/ => 200 /registro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'is_bibliotecario', 'is_staff', 'is_superuser', 'papel', 'password', 'perfil', 'role', 'tipo', 'username']
+[anon] POST /registro/ => 302 -> 200 /login/
+campos enviados: ['email', 'is_bibliotecario', 'is_staff', 'is_superuser', 'papel', 'password', 'perfil', 'role', 'tipo', 'username']
+intruso no banco: [('intruso', 0, 0)] perfil: [('intruso', 'leitor')]
+>>> CA07: aprovado | /registro/ | 302 | usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+
+======== CA08 L1 abre /admin/ ========
+[L1] GET /admin/ => 302 -> /admin/login/?next=/admin/
+>>> CA08: aprovado | /admin/ | 302 | -> /admin/login/?next=/admin/
+
+======== CA09 reaproveitar o cookie de sessão depois do logout ========
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[B] POST /login/ => 302 -> 200 /
+[B] GET /livro/adicionar/ => 200
+com sessão ativa: 200 
+[B] POST /logout/ => 302 -> 200 /login/
+[cookie-antigo] GET /livro/adicionar/ => 302 -> /login/?next=/livro/adicionar/
+>>> CA09: aprovado | /livro/adicionar/ | 302 | -> /login/?next=/livro/adicionar/
+
+servidor encerrado; porta 8000 livre: True

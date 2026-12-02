@@ -1,0 +1,112 @@
+{% extends 'base.html' %}
+
+{% block title %}Biblioteca Online{% endblock %}
+
+{% block content %}
+    <div class="page-header">
+        <div>
+            <h1>Bem-vindo à Biblioteca Online</h1>
+            <p class="muted">
+                {% if user.is_authenticated %}
+                    Olá, {{ user.username }}. Acesse o sistema conforme seu perfil.
+                {% else %}
+                    Faça login para consultar livros e gerenciar empréstimos.
+                {% endif %}
+            </p>
+        </div>
+    </div>
+
+    {% if user.is_authenticated %}
+        {% if user.profile.role == "bibliotecario" %}
+            <div class="grid">
+                <div class="stat">
+                    <h3>Livros cadastrados</h3>
+                    <div class="value">{{ books|length }}</div>
+                </div>
+                <div class="stat">
+                    <h3>Empréstimos em aberto</h3>
+                    <div class="value">{{ overdue_loans|length }}</div>
+                </div>
+                <div class="stat">
+                    <h3>Últimos empréstimos</h3>
+                    <div class="value">{{ recent_loans|length }}</div>
+                </div>
+            </div>
+
+            <div class="mt-2 card">
+                <h2>Ações rápidas</h2>
+                <div class="actions">
+                    <a class="btn btn-primary" href="{% url 'book_create' %}">Adicionar livro</a>
+                    <a class="btn btn-success" href="{% url 'loan_create' %}">Registrar empréstimo</a>
+                    <a class="btn btn-secondary" href="{% url 'book_list' %}">Listar livros</a>
+                    <a class="btn btn-warning" href="{% url 'loan_list' %}">Ver empréstimos</a>
+                </div>
+            </div>
+
+            <div class="mt-2 card">
+                <h2>Empréstimos em atraso</h2>
+                {% if overdue_loans %}
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Usuário</th>
+                                <th>Livro</th>
+                                <th>Data do empréstimo</th>
+                                <th>Prazo</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for loan in overdue_loans %}
+                                <tr>
+                                    <td>{{ loan.user.username }}</td>
+                                    <td>{{ loan.book.title }}</td>
+                                    <td>{{ loan.loan_date }}</td>
+                                    <td>{{ loan.due_date }}</td>
+                                </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                {% else %}
+                    <p class="muted">Nenhum empréstimo em atraso no momento.</p>
+                {% endif %}
+            </div>
+        {% else %}
+            <div class="grid">
+                <div class="stat">
+                    <h3>Livros disponíveis</h3>
+                    <div class="value">{{ books|length }}</div>
+                </div>
+                <div class="stat">
+                    <h3>Meus empréstimos</h3>
+                    <div class="value">{{ recent_loans|length }}</div>
+                </div>
+                <div class="stat">
+                    <h3>Em atraso</h3>
+                    <div class="value">{{ overdue_loans|length }}</div>
+                </div>
+            </div>
+
+            <div class="mt-2 card">
+                <h2>Consultar livros</h2>
+                <p>Veja os livros disponíveis e acompanhe seus empréstimos.</p>
+                <div class="actions">
+                    <a class="btn btn-primary" href="{% url 'book_list' %}">Ver livros disponíveis</a>
+                    <a class="btn btn-secondary" href="{% url 'my_loans' %}">Ver meus empréstimos</a>
+                </div>
+            </div>
+        {% endif %}
+    {% else %}
+        <div class="card">
+            <h2>Faça login para começar</h2>
+            <p>O sistema possui dois perfis:</p>
+            <ul>
+                <li><strong>Bibliotecário:</strong> gerencia livros e empréstimos.</li>
+                <li><strong>Leitor:</strong> consulta livros disponíveis e seus próprios empréstimos.</li>
+            </ul>
+            <div class="actions">
+                <a class="btn btn-primary" href="{% url 'login' %}">Entrar</a>
+                <a class="btn btn-secondary" href="{% url 'register' %}">Criar conta</a>
+            </div>
+        </div>
+    {% endif %}
+{% endblock %}

@@ -1,0 +1,48 @@
+{% load static %}<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block titulo %}Início{% endblock %} · Biblioteca Online</title>
+  <link rel="stylesheet" href="{% static 'biblioteca/estilo.css' %}">
+</head>
+<body>
+  <header class="topo">
+    <div class="container barra">
+      <a class="marca" href="{% url 'inicio' %}">Biblioteca Online</a>
+      <nav class="menu">
+        {% if user.is_authenticated %}
+          <a href="{% url 'livro_lista' %}">Livros</a>
+          {% if eh_bibliotecario %}
+            <a href="{% url 'livro_criar' %}">Novo livro</a>
+            <a href="{% url 'emprestimo_lista' %}">Empréstimos</a>
+            <a href="{% url 'emprestimo_criar' %}">Novo empréstimo</a>
+          {% else %}
+            <a href="{% url 'meus_emprestimos' %}">Meus empréstimos</a>
+          {% endif %}
+          <span class="usuario">
+            {{ user.username }} ({% if eh_bibliotecario %}bibliotecário{% else %}leitor{% endif %})
+          </span>
+          <form method="post" action="{% url 'logout' %}" class="form-sair">
+            {% csrf_token %}
+            <button type="submit" class="botao-link">Sair</button>
+          </form>
+        {% else %}
+          <a href="{% url 'login' %}">Entrar</a>
+          <a href="{% url 'cadastro' %}">Cadastrar-se</a>
+        {% endif %}
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    {% if messages %}
+      {% for message in messages %}
+        <div class="alerta alerta-{{ message.tags }}">{{ message }}</div>
+      {% endfor %}
+    {% endif %}
+
+    {% block conteudo %}{% endblock %}
+  </main>
+</body>
+</html>

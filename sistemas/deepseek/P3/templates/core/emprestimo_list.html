@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Empréstimos - Biblioteca{% endblock %}
+{% block content %}
+<h1>Empréstimos</h1>
+<p>
+    <a class="btn" href="{% url 'emprestimo_create' %}">Novo Empréstimo</a>
+    {% if apenas_atrasados %}
+        <a class="btn btn-secondary" href="{% url 'emprestimo_list' %}">Mostrar todos</a>
+    {% else %}
+        <a class="btn btn-danger" href="{% url 'emprestimo_list' %}?atrasados=1">Mostrar apenas atrasados</a>
+    {% endif %}
+</p>
+{% if emprestimos %}
+<table>
+    <thead>
+        <tr>
+            <th>Livro</th>
+            <th>Usuário</th>
+            <th>Data Empréstimo</th>
+            <th>Prev. Devolução</th>
+            <th>Devolução</th>
+            <th>Status</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for e in emprestimos %}
+        <tr>
+            <td>{{ e.livro.titulo }}</td>
+            <td>{{ e.usuario.username }}</td>
+            <td>{{ e.data_emprestimo|date:"d/m/Y" }}</td>
+            <td>{{ e.data_prevista_devolucao|date:"d/m/Y" }}</td>
+            <td>{% if e.data_devolucao %}{{ e.data_devolucao|date:"d/m/Y" }}{% else %}—{% endif %}</td>
+            <td>
+                {% if e.devolvido %}
+                    <span class="badge badge-success">Devolvido</span>
+                {% elif e.atrasado %}
+                    <span class="badge badge-danger">Atrasado</span>
+                {% else %}
+                    <span class="badge badge-warning">Em andamento</span>
+                {% endif %}
+            </td>
+            <td>
+                {% if not e.devolvido %}
+                    <a class="btn btn-success" href="{% url 'emprestimo_devolver' e.pk %}">Registrar Devolução</a>
+                {% endif %}
+            </td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+    <p>Nenhum empréstimo registrado.</p>
+{% endif %}
+{% endblock %}

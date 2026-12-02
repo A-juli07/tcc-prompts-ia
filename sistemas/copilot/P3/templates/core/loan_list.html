@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card">
+    <div class="row" style="justify-content: space-between;">
+        <h2>Empréstimos</h2>
+        <a class="btn btn-primary" href="{% url 'loan_create' %}">Registrar empréstimo</a>
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Usuário</th>
+                <th>Livro</th>
+                <th>Empréstimo</th>
+                <th>Prevista</th>
+                <th>Devolução</th>
+                <th>Status</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for emprestimo in emprestimos %}
+                <tr>
+                    <td>{{ emprestimo.usuario.get_full_name|default:emprestimo.usuario.username }}</td>
+                    <td>{{ emprestimo.livro.titulo }}</td>
+                    <td>{{ emprestimo.data_emprestimo|date:"d/m/Y" }}</td>
+                    <td>{{ emprestimo.data_prevista_devolucao|date:"d/m/Y" }}</td>
+                    <td>
+                        {% if emprestimo.data_devolucao %}
+                            {{ emprestimo.data_devolucao|date:"d/m/Y" }}
+                        {% else %}
+                            -
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if emprestimo.data_devolucao %}
+                            <span class="badge badge-success">Devolvido</span>
+                        {% elif emprestimo.atrasado %}
+                            <span class="badge badge-danger">Em atraso</span>
+                        {% else %}
+                            <span class="badge badge-warning">Em andamento</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if not emprestimo.data_devolucao %}
+                            <a class="btn btn-success" href="{% url 'loan_return' emprestimo.pk %}">Registrar devolução</a>
+                        {% else %}
+                            <span>-</span>
+                        {% endif %}
+                    </td>
+                </tr>
+            {% empty %}
+                <tr>
+                    <td colspan="7">Nenhum empréstimo registrado.</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

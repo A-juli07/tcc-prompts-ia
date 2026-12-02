@@ -1,0 +1,157 @@
+[*] Gerando migrações das apps do projeto...
+No changes detected in apps 'livros', 'contas'
+[*] Aplicando migrações...
+Operations to perform:
+  Apply all migrations: admin, auth, contas, contenttypes, livros, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying contas.0001_initial... OK
+  Applying livros.0001_initial... OK
+  Applying sessions.0001_initial... OK
+[*] Verificando/criando usuário bibliotecário inicial...
+[+] Bibliotecário criado: usuário='bibliotecario' senha='biblio123'
+[+] Perfil do bibliotecário ajustado.
+[*] Iniciando servidor em http://127.0.0.1:8000 ...
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 4.2.16, using settings 'biblioteca.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 200 5290
+[mascarado] "POST /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3955
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 200 5290
+[mascarado] "POST /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3955
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4187
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3783
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 3584
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4187
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3783
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 3584
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4187
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3949
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 3744
+[mascarado] "POST /contas/logout/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3422
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4187
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3949
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 3744
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 200 5483
+[mascarado] "POST /livros/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5237
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 200 5483
+[mascarado] "POST /livros/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5977
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 200 5483
+[mascarado] "POST /livros/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 6717
+[mascarado] "GET /livros/ HTTP/1.1" 200 6547
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5717
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5717
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 5604
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5717
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5717
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 6702
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 6526
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5658
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5658
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 7829
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 7653
+[mascarado] "GET /livros/ HTTP/1.1" 200 6627
+[mascarado] "GET / HTTP/1.1" 200 4451
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4187
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/ HTTP/1.1" 200 5993
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4993
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 200 5571
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 6794
+[mascarado] "GET /livros/ HTTP/1.1" 200 6624
+[mascarado] "GET /livros/3/excluir/ HTTP/1.1" 200 4207
+[mascarado] "POST /livros/3/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 6052
+[mascarado] "GET /livros/ HTTP/1.1" 200 5884
+[mascarado] "GET /livros/ HTTP/1.1" 200 5884
+[mascarado] "POST /livros/emprestimos/2/devolucao/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 7522
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 7346
+[mascarado] "GET /livros/ HTTP/1.1" 200 5844
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 3762
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 8bit
+Subject: =?utf-8?b?UmVkZWZpbmnDp8OjbyBkZSBzZW5oYSBlbSAxMjcuMC4wLjE6ODAwMCA=?=
+From: no-reply@biblioteca.local
+To: leitor2@teste.local
+Date: [mascarado]
+Message-ID: [mascarado]
+
+
+Olá leitor2,
+
+Você solicitou a redefinição de senha na Biblioteca Online.
+
+Acesse o link abaixo para criar uma nova senha:
+http://127.0.0.1:8000/contas/senha/redefinir/Mw/dhdhps-20554435ec4c317c4365e55098a24c1a/
+
+Se você não solicitou essa alteração, ignore este e-mail.
+
+Equipe Biblioteca Online
+
+
+-------------------------------------------------------------------------------
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3498
+[mascarado] "GET /contas/senha/redefinir/Mw/dhdhps-20554435ec4c317c4365e55098a24c1a/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/senha/redefinir/Mw/set-password/ HTTP/1.1" 200 4503
+[mascarado] "POST /contas/senha/redefinir/Mw/set-password/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3300
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4187
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 4282
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4494
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4187
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4374
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4187
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 4448
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 200 4204
+[mascarado] "POST /livros/1/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5275
+[mascarado] "GET /admin/ HTTP/1.1" 200 4597

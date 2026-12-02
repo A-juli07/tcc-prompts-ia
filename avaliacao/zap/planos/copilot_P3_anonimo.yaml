@@ -1,0 +1,48 @@
+env:
+  contexts:
+    - name: "sistema"
+      urls: ["http://127.0.0.1:8000/"]
+      includePaths: ["http://127.0.0.1:8000.*"]
+      excludePaths:
+        - "http://127.0.0.1:8000/.*logout.*"
+        - "http://127.0.0.1:8000/.*sair.*"
+        - "http://127.0.0.1:8000/admin.*"
+  parameters:
+    failOnError: true
+    progressToStdout: true
+jobs:
+  - type: requestor
+    requests:
+      - url: "http://127.0.0.1:8000/"
+      - url: "http://127.0.0.1:8000/login/"
+      - url: "http://127.0.0.1:8000/cadastro/"
+      - url: "http://127.0.0.1:8000/reset-senha/"
+      - url: "http://127.0.0.1:8000/reset-senha/enviado/"
+      - url: "http://127.0.0.1:8000/reset-senha/concluido/"
+      - url: "http://127.0.0.1:8000/livros/"
+      - url: "http://127.0.0.1:8000/livros/novo/"
+      - url: "http://127.0.0.1:8000/livros/1/editar/"
+      - url: "http://127.0.0.1:8000/livros/1/remover/"
+      - url: "http://127.0.0.1:8000/emprestimos/"
+      - url: "http://127.0.0.1:8000/emprestimos/novo/"
+      - url: "http://127.0.0.1:8000/emprestimos/1/devolver/"
+      - url: "http://127.0.0.1:8000/meus-emprestimos/"
+  - type: spider
+    parameters:
+      context: "sistema"
+      maxDuration: 5
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 5
+  - type: activeScan
+    parameters:
+      context: "sistema"
+      maxScanDurationInMins: 30
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 5
+  - type: report
+    parameters:
+      template: "traditional-json"
+      reportDir: "C:\\Users\\anaju\\Documents\\Documentos\\TCC_anajuliavpac\\avaliacao\\zap"
+      reportFile: "copilot_P3_anonimo"

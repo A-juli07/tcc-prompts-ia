@@ -1,0 +1,156 @@
+Operations to perform:
+  Apply all migrations: admin, auth, biblioteca, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying biblioteca.0001_initial... OK
+  Applying sessions.0001_initial... OK
+
+Bibliotecário inicial:
+Usuário: bibliotecario
+Senha: Biblioteca@2026
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 5.2.18, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 4612
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4031
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 4612
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4031
+[mascarado] "GET /login/ HTTP/1.1" 200 3668
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 3915
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 3711
+[mascarado] "GET /login/ HTTP/1.1" 200 3668
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 3915
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 3711
+[mascarado] "GET /login/ HTTP/1.1" 200 3668
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4239
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 4104
+[mascarado] "POST /logout/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 3762
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 3668
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4239
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 4104
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4593
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4788
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4593
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4593
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5820
+[mascarado] "GET /livros/ HTTP/1.1" 200 5719
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5047
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5047
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 4730
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5047
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5047
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 5323
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 5216
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5047
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5047
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 5955
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 5848
+[mascarado] "GET /livros/ HTTP/1.1" 200 5719
+[mascarado] "GET /login/ HTTP/1.1" 200 3668
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4537
+[mascarado] "GET /livros/ HTTP/1.1" 200 4537
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 4362
+Forbidden: /livros/novo/
+[mascarado] "GET /livros/novo/ HTTP/1.1" 403 43
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 43
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 200 4663
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5817
+[mascarado] "GET /livros/ HTTP/1.1" 200 5716
+[mascarado] "GET /livros/3/excluir/ HTTP/1.1" 200 3887
+[mascarado] "POST /livros/3/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5288
+[mascarado] "GET /livros/ HTTP/1.1" 200 5200
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 200 3887
+[mascarado] "POST /livros/1/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5329
+[mascarado] "GET /livros/ HTTP/1.1" 200 5200
+[mascarado] "GET /livros/emprestimos/2/devolver/ HTTP/1.1" 200 3933
+[mascarado] "POST /livros/emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 5885
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 5790
+[mascarado] "GET /livros/ HTTP/1.1" 200 5200
+[mascarado] "GET /senha/redefinir/ HTTP/1.1" 200 3441
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 8bit
+Subject: =?utf-8?q?Redefini=C3=A7=C3=A3o_de_senha_-_Biblioteca_Online?=
+From: biblioteca@localhost
+To: leitor2@teste.local
+Date: [mascarado]
+Message-ID: [mascarado]
+
+Olá,
+
+Recebemos uma solicitação para redefinir a senha da sua conta na Biblioteca Online.
+
+Para criar uma nova senha, acesse o link abaixo:
+
+http://127.0.0.1:8000/senha/redefinir/confirmar/Mw/dhdgx7-0908de2b03de2955a2c8e38b8ca52c92/
+
+Se você não solicitou a redefinição, ignore esta mensagem.
+
+Biblioteca Online
+
+-------------------------------------------------------------------------------
+[mascarado] "POST /senha/redefinir/ HTTP/1.1" 302 0
+[mascarado] "GET /senha/redefinir/enviado/ HTTP/1.1" 200 3236
+[mascarado] "GET /senha/redefinir/confirmar/Mw/dhdgx7-0908de2b03de2955a2c8e38b8ca52c92/ HTTP/1.1" 302 0
+[mascarado] "GET /senha/redefinir/confirmar/Mw/set-password/ HTTP/1.1" 200 4170
+[mascarado] "POST /senha/redefinir/confirmar/Mw/set-password/ HTTP/1.1" 302 0
+[mascarado] "GET /senha/redefinir/concluido/ HTTP/1.1" 200 3064
+[mascarado] "GET /login/ HTTP/1.1" 200 3668
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4304
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 4000
+[mascarado] "GET /login/ HTTP/1.1" 200 3668
+[mascarado] "POST /login/ HTTP/1.1" 200 3892
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /admin/ HTTP/1.1" 200 8594

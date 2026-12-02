@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}{{ titulo }} - Biblioteca{% endblock %}
+{% block content %}
+<h1>{{ titulo }}</h1>
+<form method="post">
+    {% csrf_token %}
+    {% for field in form %}
+        <div class="form-group">
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            {{ field }}
+            {{ field.errors }}
+        </div>
+    {% endfor %}
+    {{ form.non_field_errors }}
+    <button class="btn btn-success" type="submit">Salvar</button>
+    <a class="btn btn-secondary" href="{% url 'emprestimo_list' %}">Cancelar</a>
+</form>
+{% endblock %}

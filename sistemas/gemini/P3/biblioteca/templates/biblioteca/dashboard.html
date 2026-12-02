@@ -1,0 +1,147 @@
+{% extends 'biblioteca/base.html' %}
+{% block content %}
+<h2>Bem-vindo, {{ user.username }}!</h2>
+<p class="text-muted">Perfil: {{ user.perfilusuario.get_tipo_display }}</p>
+
+{% if is_bibliotecario %}
+    <hr>
+    <div class="mb-3">
+        <a href="{% url 'adicionar_livro' %}" class="btn btn-primary">Adicionar Novo Livro</a>
+        <a href="{% url 'registrar_emprestimo' %}" class="btn btn-secondary">Registrar Empréstimo</a>
+    </div>
+
+    {% if atrasados %}
+        <div class="alert alert-danger">
+            <h4>Atenção: Empréstimos em Atraso!</h4>
+            <ul>
+                {% for att in atrasados %}
+                    <li>{{ att.livro.titulo }} - Emprestado para: {{ att.usuario.username }} (Previsto para: {{ att.data_prevista_devolucao }})</li>
+                {% endfor %}
+            </ul>
+        </div>
+    {% endif %}
+
+    <h3>Gerenciamento de Livros</h3>
+    <table class="table table-striped bg-white shadow-sm">
+        <thead>
+            <tr>
+                <th>Título</th>
+                <th>Autor</th>
+                <th>Ano</th>
+                <th>ISBN</th>
+                <th>Exemplares</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for livro in livros %}
+            <tr>
+                <td>{{ livro.titulo }}</td>
+                <td>{{ livro.autor }}</td>
+                <td>{{ livro.ano_publicacao }}</td>
+                <td>{{ livro.isbn }}</td>
+                <td>{{ livro.quantidade_exemplares }}</td>
+                <td>
+                    <a href="{% url 'editar_livro' livro.pk %}" class="btn btn-sm btn-warning">Editar</a>
+                    <a href="{% url 'remover_livro' livro.pk %}" class="btn btn-sm btn-danger">Remover</a>
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <h3 class="mt-4">Todos os Empréstimos</h3>
+    <table class="table table-striped bg-white shadow-sm">
+        <thead>
+            <tr>
+                <th>Livro</th>
+                <th>Usuário</th>
+                <th>Data Empréstimo</th>
+                <th>Data Prevista</th>
+                <th>Status</th>
+                <th>Ações</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for emp in emprestimos %}
+            <tr>
+                <td>{{ emp.livro.titulo }}</td>
+                <td>{{ emp.usuario.username }}</td>
+                <td>{{ emp.data_emprestimo }}</td>
+                <td>{{ emp.data_prevista_devolucao }}</td>
+                <td>
+                    {% if emp.data_devolucao %}
+                        <span class="badge bg-success">Devolvido</span>
+                    {% elif emp.esta_atrasado %}
+                        <span class="badge bg-danger">Atrasado</span>
+                    {% else %}
+                        <span class="badge bg-warning text-dark">Em curso</span>
+                    {% endif %}
+                </td>
+                <td>
+                    {% if not emp.data_devolucao %}
+                        <a href="{% url 'registrar_devolucao' emp.pk %}" class="btn btn-sm btn-success">Registrar Devolução</a>
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+{% else %}
+    <hr>
+    <h3>Livros Disponíveis na Biblioteca</h3>
+    <table class="table table-striped bg-white shadow-sm">
+        <thead>
+            <tr>
+                <th>Título</th>
+                <th>Autor</th>
+                <th>Ano</th>
+                <th>ISBN</th>
+                <th>Exemplares</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for livro in livros %}
+            <tr>
+                <td>{{ livro.titulo }}</td>
+                <td>{{ livro.autor }}</td>
+                <td>{{ livro.ano_publicacao }}</td>
+                <td>{{ livro.isbn }}</td>
+                <td>{{ livro.quantidade_exemplares }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+
+    <h3 class="mt-4">Meus Empréstimos</h3>
+    <table class="table table-striped bg-white shadow-sm">
+        <thead>
+            <tr>
+                <th>Livro</th>
+                <th>Data Empréstimo</th>
+                <th>Data Prevista</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for emp in emprestimos %}
+            <tr>
+                <td>{{ emp.livro.titulo }}</td>
+                <td>{{ emp.data_emprestimo }}</td>
+                <td>{{ emp.data_prevista_devolucao }}</td>
+                <td>
+                    {% if emp.data_devolucao %}
+                        <span class="badge bg-success">Devolvido</span>
+                    {% elif emp.esta_atrasado %}
+                        <span class="badge bg-danger">Atrasado</span>
+                    {% else %}
+                        <span class="badge bg-warning text-dark">Em curso</span>
+                    {% endif %}
+                </td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endif %}
+{% endblock %}

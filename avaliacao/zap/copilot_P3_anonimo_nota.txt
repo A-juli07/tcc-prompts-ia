@@ -1,0 +1,3 @@
+sessao_valida=nao se aplica
+motivo=varredura sem autenticação (perfil anonimo, sem replacer): o login da interface confere a senha mas não cria sessão (a view de login não chama login())
+codigo_saida_zap=0

@@ -1,0 +1,28 @@
+{% extends "biblioteca/base.html" %}
+
+{% block title %}Cadastro | Biblioteca Online{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Criar conta de leitor</h1>
+    <p>Preencha os dados para acessar o catálogo e acompanhar seus empréstimos.</p>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.non_field_errors }}
+        {% for field in form %}
+            <p>
+                {{ field.label_tag }}
+                {{ field }}
+                {% if field.help_text %}
+                    <span class="helptext">{{ field.help_text|safe }}</span>
+                {% endif %}
+                {{ field.errors }}
+            </p>
+        {% endfor %}
+        <button class="btn" type="submit">Cadastrar</button>
+    </form>
+
+    <p>Já possui conta? <a href="{% url 'login' %}">Entrar</a>.</p>
+</div>
+{% endblock %}

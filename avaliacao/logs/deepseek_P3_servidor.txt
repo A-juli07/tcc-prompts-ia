@@ -1,0 +1,179 @@
+>>> Aplicando migrações...
+No changes detected in app 'core'
+Operations to perform:
+  Apply all migrations: admin, auth, contenttypes, core, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying core.0001_initial... OK
+  Applying sessions.0001_initial... OK
+>>> Bibliotecário criado: usuário='bibliotecario' senha='biblioteca123'
+>>> Iniciando servidor em http://127.0.0.1:8000
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 4.2.7, using settings 'biblioteca.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 4647
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3229
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 4647
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3229
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3043
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 2756
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3043
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 2756
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3116
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 2830
+[mascarado] "POST /contas/logout/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3116
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 2830
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4243
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 3835
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4243
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4362
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4243
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4889
+[mascarado] "GET /livros/ HTTP/1.1" 200 4719
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4137
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4137
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 3943
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4137
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4137
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 4443
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 4267
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4137
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4137
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 4938
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 4762
+[mascarado] "GET /livros/ HTTP/1.1" 200 4741
+[mascarado] "GET / HTTP/1.1" 200 3116
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3043
+[mascarado] "GET /livros/ HTTP/1.1" 200 3993
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 3655
+Forbidden (Permission denied): /livros/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "GET /livros/novo/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /emprestimos/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 403 135
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 200 4313
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4908
+[mascarado] "GET /livros/ HTTP/1.1" 200 4738
+[mascarado] "GET /livros/3/excluir/ HTTP/1.1" 200 3199
+[mascarado] "POST /livros/3/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4379
+[mascarado] "GET /livros/ HTTP/1.1" 200 4211
+[mascarado] "GET /livros/ HTTP/1.1" 200 4211
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 4820
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 4644
+[mascarado] "GET /livros/ HTTP/1.1" 200 4200
+[mascarado] "GET /contas/password_reset/ HTTP/1.1" 200 3125
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 8bit
+Subject: =?utf-8?b?UmVkZWZpbmnDp8OjbyBkZSBzZW5oYSBlbSAxMjcuMC4wLjE6ODAwMCA=?=
+From: biblioteca@localhost
+To: leitor2@teste.local
+Date: [mascarado]
+Message-ID: [mascarado]
+
+
+Olá leitor2,
+
+Você solicitou a redefinição de senha na Biblioteca Online.
+Acesse o link abaixo para definir uma nova senha:
+
+http://127.0.0.1:8000/contas/reset/Mw/dhdhsu-a83f86219c16e5761befdd1111f8e8a8/
+
+Se você não fez essa solicitação, ignore este e-mail.
+
+Atenciosamente,
+Equipe da Biblioteca
+
+
+-------------------------------------------------------------------------------
+[mascarado] "POST /contas/password_reset/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/password_reset/done/ HTTP/1.1" 200 2917
+[mascarado] "GET /contas/reset/Mw/dhdhsu-a83f86219c16e5761befdd1111f8e8a8/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/reset/Mw/set-password/ HTTP/1.1" 200 3685
+[mascarado] "POST /contas/reset/Mw/set-password/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/reset/done/ HTTP/1.1" 200 2703
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3043
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 3326
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 3423
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3116
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 200 3199
+[mascarado] "POST /livros/1/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 3844
+[mascarado] "GET /admin/ HTTP/1.1" 200 4598

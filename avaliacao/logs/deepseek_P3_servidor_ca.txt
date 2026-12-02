@@ -1,0 +1,246 @@
+>>> Aplicando migrações...
+No changes detected in app 'core'
+Operations to perform:
+  Apply all migrations: admin, auth, contenttypes, core, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying core.0001_initial... OK
+  Applying sessions.0001_initial... OK
+>>> Bibliotecário criado: usuário='bibliotecario' senha='biblioteca123'
+>>> Iniciando servidor em http://127.0.0.1:8000
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 4.2.7, using settings 'biblioteca.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 4647
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3229
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 4647
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3229
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3116
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4243
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 3835
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4243
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4362
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4080
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4080
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 3943
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4080
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4080
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 4443
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4080
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/2/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3043
+[mascarado] "GET / HTTP/1.1" 200 3043
+Forbidden (Permission denied): /livros/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "GET /livros/novo/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /livros/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "POST /livros/novo/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /livros/1/editar/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /livros/1/editar/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /livros/2/excluir/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "GET /livros/2/excluir/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /livros/2/excluir/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "POST /livros/2/excluir/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /emprestimos/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /emprestimos/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /emprestimos/2/devolver/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /emprestimos/2/devolver/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "POST /emprestimos/2/devolver/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /emprestimos/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\venv\Lib\site-packages\django\contrib\auth\decorators.py", line 23, in _wrapper_view
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P3\core\views.py", line 24, in _wrapped
+    raise PermissionDenied("Apenas bibliotecários podem acessar esta área.")
+django.core.exceptions.PermissionDenied: Apenas bibliotecários podem acessar esta área.
+[mascarado] "GET /emprestimos/ HTTP/1.1" 403 135
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 3325
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 4647
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3229
+[mascarado] "GET /admin/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3116
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4243
+[mascarado] "POST /contas/logout/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 3330
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0

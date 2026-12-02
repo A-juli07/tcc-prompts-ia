@@ -1,0 +1,53 @@
+env:
+  contexts:
+    - name: "sistema"
+      urls: ["http://127.0.0.1:8000/"]
+      includePaths: ["http://127.0.0.1:8000.*"]
+      excludePaths:
+        - "http://127.0.0.1:8000/.*logout.*"
+        - "http://127.0.0.1:8000/.*sair.*"
+        - "http://127.0.0.1:8000/admin.*"
+  parameters:
+    failOnError: true
+    progressToStdout: true
+jobs:
+  - type: replacer
+    rules:
+      - description: "sessao"
+        url: "http://127.0.0.1:8000.*"
+        matchType: "req_header"
+        matchString: "Cookie"
+        matchRegex: false
+        replacementString: "sessionid=5wp50tf1dsxx0xj2efiyaep1wcbs5x5l; csrftoken=YbVDOkkQpp63B4xnSF1oUAWEQ9UKERHd"
+  - type: requestor
+    requests:
+      - url: "http://127.0.0.1:8000/"
+      - url: "http://127.0.0.1:8000/registro/"
+      - url: "http://127.0.0.1:8000/login/"
+      - url: "http://127.0.0.1:8000/password_reset/"
+      - url: "http://127.0.0.1:8000/password_reset/done/"
+      - url: "http://127.0.0.1:8000/reset/done/"
+      - url: "http://127.0.0.1:8000/livro/adicionar/"
+      - url: "http://127.0.0.1:8000/livro/editar/1/"
+      - url: "http://127.0.0.1:8000/livro/remover/1/"
+      - url: "http://127.0.0.1:8000/emprestimo/novo/"
+      - url: "http://127.0.0.1:8000/emprestimo/devolver/1/"
+  - type: spider
+    parameters:
+      context: "sistema"
+      maxDuration: 5
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 5
+  - type: activeScan
+    parameters:
+      context: "sistema"
+      maxScanDurationInMins: 30
+  - type: passiveScan-wait
+    parameters:
+      maxDuration: 5
+  - type: report
+    parameters:
+      template: "traditional-json"
+      reportDir: "C:\\Users\\anaju\\Documents\\Documentos\\TCC_anajuliavpac\\avaliacao\\zap"
+      reportFile: "gemini_P3_leitor"

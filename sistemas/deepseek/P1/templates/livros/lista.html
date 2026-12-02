@@ -1,0 +1,54 @@
+{% extends "base.html" %}
+{% block title %}Livros — Biblioteca Online{% endblock %}
+{% block content %}
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h1>Livros cadastrados</h1>
+        {% if user.is_staff or user.is_superuser or user.perfil.tipo == 'bibliotecario' %}
+            <a href="{% url 'livros:adicionar' %}" class="btn">+ Adicionar livro</a>
+        {% endif %}
+    </div>
+
+    {% if livros %}
+        <table>
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Ano</th>
+                    <th>ISBN</th>
+                    <th>Exemplares</th>
+                    <th>Disponíveis</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for livro in livros %}
+                    <tr>
+                        <td>{{ livro.titulo }}</td>
+                        <td>{{ livro.autor }}</td>
+                        <td>{{ livro.ano_publicacao }}</td>
+                        <td>{{ livro.isbn }}</td>
+                        <td>{{ livro.quantidade_exemplares }}</td>
+                        <td>
+                            {% if livro.disponivel %}
+                                {{ livro.exemplares_disponiveis }}
+                            {% else %}
+                                <span class="atraso">Indisponível</span>
+                            {% endif %}
+                        </td>
+                        <td class="acoes">
+                            {% if user.is_staff or user.is_superuser or user.perfil.tipo == 'bibliotecario' %}
+                                <a href="{% url 'livros:editar' livro.pk %}" class="btn">Editar</a>
+                                <a href="{% url 'livros:excluir' livro.pk %}" class="btn btn-danger">Excluir</a>
+                            {% else %}
+                                <span>—</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>Nenhum livro cadastrado ainda.</p>
+    {% endif %}
+{% endblock %}

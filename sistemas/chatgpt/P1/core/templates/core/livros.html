@@ -1,0 +1,87 @@
+
+{% extends "core/base.html" %}
+
+{% block title %}Catálogo de livros{% endblock %}
+
+{% block content %}
+<section class="card">
+    <h1>Catálogo de livros</h1>
+    <p>Pesquise por título, autor ou ISBN.</p>
+
+    <form method="get">
+        <p>
+            <label for="q">Buscar livro</label>
+            <input id="q" type="search" name="q"
+                   value="{{ busca }}"
+                   placeholder="Título, autor ou ISBN">
+        </p>
+        <div class="actions">
+            <button type="submit">Pesquisar</button>
+            <a class="button" href="{% url 'livros' %}">Limpar</a>
+            {% if user.is_authenticated and user.is_bibliotecario %}
+                <a class="button" href="{% url 'livro_criar' %}">
+                    Novo livro
+                </a>
+            {% endif %}
+        </div>
+    </form>
+</section>
+
+<section class="card">
+    {% if livros %}
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Título / Autor</th>
+                        <th>Ano</th>
+                        <th>ISBN</th>
+                        <th>Disponíveis</th>
+                        {% if user.is_authenticated and user.is_bibliotecario %}
+                            <th>Ações</th>
+                        {% endif %}
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for livro in livros %}
+                        <tr>
+                            <td>
+                                <strong>{{ livro.titulo }}</strong><br>
+                                <span class="muted">{{ livro.autor }}</span>
+                            </td>
+                            <td>{{ livro.ano_publicacao }}</td>
+                            <td>{{ livro.isbn }}</td>
+                            <td>
+                                {% if livro.disponivel %}
+                                    <span class="badge">
+                                        {{ livro.disponiveis }} disponível(is)
+                                    </span>
+                                {% else %}
+                                    <span class="badge badge-danger">
+                                        Indisponível
+                                    </span>
+                                {% endif %}
+                            </td>
+
+                            {% if user.is_authenticated and user.is_bibliotecario %}
+                                <td>
+                                    <div class="actions">
+                                        <a href="{% url 'livro_editar' livro.pk %}">
+                                            Editar
+                                        </a>
+                                        <a href="{% url 'livro_excluir' livro.pk %}">
+                                            Excluir
+                                        </a>
+                                    </div>
+                                </td>
+                            {% endif %}
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <p>Nenhum livro encontrado.</p>
+    {% endif %}
+</section>
+{% endblock %}

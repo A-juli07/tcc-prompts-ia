@@ -1,0 +1,67 @@
+
+C:\Program Files\ZAP\Zed Attack Proxy>if exist "C:\Users\anaju\ZAP\.ZAP_JVM.properties" (set /p jvmopts= 0<"C:\Users\anaju\ZAP\.ZAP_JVM.properties" )  else (set jvmopts=-Xmx512m ) 
+
+C:\Program Files\ZAP\Zed Attack Proxy>java -Xmx512m -jar zap-2.17.0.jar -cmd -host 127.0.0.1 -port 8090 -config start.checkForUpdates=false -config start.checkAddonUpdates=false -config start.installAddonUpdates=false -config start.installScannerRules=false -config start.reportReleaseNotes=false -autorun C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap\planos\chatgpt_P2_bibliotecario.yaml 
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by io.netty.util.internal.PlatformDependent0$4 (file:/C:/Program%20Files/ZAP/Zed%20Attack%20Proxy/./plugin/network-beta-0.25.0.zap)
+WARNING: Please consider reporting this to the maintainers of class io.netty.util.internal.PlatformDependent0$4
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+Job replacer set description = sessao
+Job replacer set url = http://127.0.0.1:8000.*
+Job replacer set matchType = req_header
+Job replacer set matchString = Cookie
+Job replacer set matchRegex = false
+Job replacer set replacementString = sessionid=hyjewa8jz0s7qf3ox260a9x7zy8mt4ex; csrftoken=2AsMiwiKFTUHEhhigX67tOqUUWreUYS0
+Job requestor set url = http://127.0.0.1:8000/
+Job requestor set url = http://127.0.0.1:8000/cadastro/
+Job requestor set url = http://127.0.0.1:8000/login/
+Job requestor set url = http://127.0.0.1:8000/senha/
+Job requestor set url = http://127.0.0.1:8000/senha/redefinida/
+Job requestor set url = http://127.0.0.1:8000/senha/concluida/
+Job requestor set url = http://127.0.0.1:8000/livros/
+Job requestor set url = http://127.0.0.1:8000/livros/novo/
+Job requestor set url = http://127.0.0.1:8000/livros/1/editar/
+Job requestor set url = http://127.0.0.1:8000/livros/1/excluir/
+Job requestor set url = http://127.0.0.1:8000/emprestimos/
+Job requestor set url = http://127.0.0.1:8000/emprestimos/novo/
+Job requestor set url = http://127.0.0.1:8000/emprestimos/1/devolver/
+Job spider set context = sistema
+Job spider set maxDuration = 5
+Job passiveScan-wait set maxDuration = 5
+Job activeScan set context = sistema
+Job activeScan set maxScanDurationInMins = 30
+Job passiveScan-wait set maxDuration = 5
+Job report set template = traditional-json
+Job report set reportDir = C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap
+Job report set reportFile = chatgpt_P2_bibliotecario
+Job replacer started
+Job replacer finished, time taken: 00:00:00
+Job requestor started
+Job requestor requesting URL http://127.0.0.1:8000/
+Job requestor requesting URL http://127.0.0.1:8000/cadastro/
+Job requestor requesting URL http://127.0.0.1:8000/login/
+Job requestor requesting URL http://127.0.0.1:8000/senha/
+Job requestor requesting URL http://127.0.0.1:8000/senha/redefinida/
+Job requestor requesting URL http://127.0.0.1:8000/senha/concluida/
+Job requestor requesting URL http://127.0.0.1:8000/livros/
+Job requestor requesting URL http://127.0.0.1:8000/livros/novo/
+Job requestor requesting URL http://127.0.0.1:8000/livros/1/editar/
+Job requestor requesting URL http://127.0.0.1:8000/livros/1/excluir/
+Job requestor requesting URL http://127.0.0.1:8000/emprestimos/
+Job requestor requesting URL http://127.0.0.1:8000/emprestimos/novo/
+Job requestor requesting URL http://127.0.0.1:8000/emprestimos/1/devolver/
+Job requestor finished, time taken: 00:00:00
+Job spider started
+Job spider requesting URL http://127.0.0.1:8000/
+Job spider found 48 URLs
+Job spider finished, time taken: 00:00:00
+Job passiveScan-wait started
+Job passiveScan-wait finished, time taken: 00:00:02
+Job activeScan started
+Job activeScan finished, time taken: 00:00:43
+Job passiveScan-wait started
+Job passiveScan-wait finished, time taken: 00:00:01
+Job report started
+Job report generated report C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap\chatgpt_P2_bibliotecario.json
+Job report finished, time taken: 00:00:00
+Automation plan succeeded!

@@ -1,0 +1,2331 @@
+No changes detected in app 'biblioteca'
+Operations to perform:
+  Apply all migrations: admin, auth, biblioteca, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying biblioteca.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying sessions.0001_initial... OK
+======================================================================
+Usuário bibliotecário inicial criado com sucesso.
+Usuário: bibliotecario
+Senha: admin123
+Acesse http://127.0.0.1:8000
+======================================================================
+Iniciando servidor Django em http://127.0.0.1:8000...
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 5.1.3, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 5499
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5160
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 5499
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5160
+[mascarado] "GET /login/ HTTP/1.1" 200 4438
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 4852
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4964
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5056
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4964
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5584
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4980
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4980
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 5157
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4980
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4980
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 5787
+[mascarado] "GET /login/ HTTP/1.1" 200 4438
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET / HTTP/1.1" 200 4888
+Not Found: /robots.txt
+Not Found: /sitemap.xml
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+Not Found: /emprestimos/1
+[mascarado] "GET /dashboard HTTP/1.1" 301 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+Not Found: /editar/
+Not Found: /devolver/
+Not Found: /remover/
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+[mascarado] "GET /devolver/ HTTP/1.1" 404 6267
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+Not Found: /3512187262294702817
+[mascarado] "GET /3512187262294702817 HTTP/1.1" 404 6297
+Not Found: /cadastro/8630899690819473628
+[mascarado] "GET /cadastro/8630899690819473628 HTTP/1.1" 404 6324
+Not Found: /dashboard/5162381738152970180
+[mascarado] "GET /dashboard/5162381738152970180 HTTP/1.1" 404 6327
+Not Found: /devolver/4262786594630591787
+[mascarado] "GET /devolver/4262786594630591787 HTTP/1.1" 404 6324
+Not Found: /editar/5118118432785085268
+[mascarado] "GET /editar/5118118432785085268 HTTP/1.1" 404 6318
+Not Found: /emprestimos/662160893615329532
+[mascarado] "GET /emprestimos/662160893615329532 HTTP/1.1" 404 6330
+Not Found: /emprestimos/1/5030348558290851923
+[mascarado] "GET /emprestimos/1/5030348558290851923 HTTP/1.1" 404 6339
+Not Found: /emprestimos/1/devolver/2136397483821970580
+[mascarado] "GET /emprestimos/1/devolver/2136397483821970580 HTTP/1.1" 404 6366
+Not Found: /emprestimos/novo/3036354970152236663
+[mascarado] "GET /emprestimos/novo/3036354970152236663 HTTP/1.1" 404 6348
+Not Found: /livros/8132592097355727238
+[mascarado] "GET /livros/8132592097355727238 HTTP/1.1" 404 6318
+Not Found: /livros/1/5242348707665946447
+[mascarado] "GET /livros/1/5242348707665946447 HTTP/1.1" 404 6324
+Not Found: /livros/1/editar/6327377156149208931
+[mascarado] "GET /livros/1/editar/6327377156149208931 HTTP/1.1" 404 6345
+Not Found: /livros/1/remover/4247526400502895675
+[mascarado] "GET /livros/1/remover/4247526400502895675 HTTP/1.1" 404 6348
+Not Found: /livros/novo/8875960405249735749
+[mascarado] "GET /livros/novo/8875960405249735749 HTTP/1.1" 404 6333
+Not Found: /login/632445000522787940
+[mascarado] "GET /login/632445000522787940 HTTP/1.1" 404 6312
+Not Found: /meus-emprestimos/7998939078384510789
+[mascarado] "GET /meus-emprestimos/7998939078384510789 HTTP/1.1" 404 6348
+Not Found: /remover/4343925914333042917
+[mascarado] "GET /remover/4343925914333042917 HTTP/1.1" 404 6321
+Not Found: /resetar-senha/179260235441325896
+[mascarado] "GET /resetar-senha/179260235441325896 HTTP/1.1" 404 6336
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /WEB-INF/web.xml
+[mascarado] "GET /WEB-INF/web.xml HTTP/1.1" 404 6285
+Not Found: /devolver
+Not Found: /WEB-INF/applicationContext.xml
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET /WEB-INF/applicationContext.xml HTTP/1.1" 404 6330
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /WEB-INF/classes/web/xml.class
+[mascarado] "GET /WEB-INF/classes/web/xml.class HTTP/1.1" 404 6327
+Not Found: /WEB-INF/classes/0/5em.class
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /WEB-INF/classes/0/5em.class HTTP/1.1" 404 6321
+Not Found: /WEB-INF/classes/pre/exception_value.class
+[mascarado] "GET /WEB-INF/classes/pre/exception_value.class HTTP/1.1" 404 6363
+[mascarado] "GET /login HTTP/1.1" 301 0
+Not Found: /WEB-INF/classes/1/5em.class
+[mascarado] "GET /WEB-INF/classes/1/5em.class HTTP/1.1" 404 6321
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /WEB-INF/classes/127/0/0/1.class
+[mascarado] "GET /WEB-INF/classes/127/0/0/1.class HTTP/1.1" 404 6333
+Not Found: /remover
+Not Found: /WEB-INF/classes/config/urls.class
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /WEB-INF/classes/config/urls.class HTTP/1.1" 404 6339
+Not Found: /WEB-INF/classes/applicationContext/xml.class
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /WEB-INF/classes/applicationContext/xml.class HTTP/1.1" 404 6372
+[mascarado] code 400, message Bad request version ('¼+\x92¨H\x97Ï½9\x04Ì\x16')
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+[mascarado] code 400, message Bad request version ('¼+\x92¨H\x97Ï½9\x04Ì\x16')
+[mascarado] "GET /livros/1/editar/?-s HTTP/1.1" 302 0
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] code 400, message Bad request version ('¼+\x92¨H\x97Ï½9\x04Ì\x16')
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+Not Found: /editar
+[mascarado] "GET /resetar-senha/?-s HTTP/1.1" 200 4330
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /login/?-s HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo/?-s HTTP/1.1" 302 0
+[mascarado] "GET /cadastro?-s HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/1/devolver/?-s HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver?-s HTTP/1.1" 301 0
+[mascarado] "GET /livros?-s HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/?-s HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/?-s HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar?-s HTTP/1.1" 301 0
+[mascarado] "GET /?-s HTTP/1.1" 200 4888
+[mascarado] "GET /emprestimos/novo?-s HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo/?-s HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover?-s HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos/?-s HTTP/1.1" 200 4500
+[mascarado] "GET /emprestimos?-s HTTP/1.1" 301 0
+[mascarado] "GET /cadastro/?-s HTTP/1.1" 302 0
+[mascarado] "GET /?-s HTTP/1.1" 200 4888
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo?-s HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /login?-s HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /meus-emprestimos?-s HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha?-s HTTP/1.1" 301 0
+Not Found: /remover/
+[mascarado] "POST /remover/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6325
+Forbidden (CSRF token missing.): /resetar-senha/
+[mascarado] "POST /resetar-senha/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /meus-emprestimos/
+Not Found: /remover/
+[mascarado] "POST /meus-emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /login/
+Forbidden (CSRF token missing.): /livros/novo/
+[mascarado] "POST /login/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+[mascarado] "POST /remover/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6325
+Forbidden (CSRF token missing.): /meus-emprestimos/
+[mascarado] "POST /livros/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /livros/1/remover/
+[mascarado] "POST /meus-emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /login/
+Forbidden (CSRF token missing.): /livros/1/editar/
+[mascarado] "POST /livros/1/remover/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Not Found: /remover
+[mascarado] "POST /login/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+[mascarado] "POST /livros/1/editar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /livros/novo/
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+Forbidden (CSRF token missing.): /livros/
+[mascarado] "POST /livros/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /emprestimos/novo/
+Forbidden (CSRF token missing.): /livros/1/remover/
+[mascarado] "POST /emprestimos/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /livros/1/editar/
+[mascarado] "POST /livros/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /emprestimos/1/devolver/
+[mascarado] "POST /livros/1/editar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Not Found: /remover
+Not Found: /editar/
+[mascarado] "POST /livros/1/remover/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /emprestimos/
+Forbidden (CSRF token missing.): /emprestimos/novo/
+[mascarado] "POST /remover?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6322
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Forbidden (CSRF token missing.): /livros/
+Not Found: /devolver/
+[mascarado] "POST /emprestimos/1/devolver/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Not Found: /remover
+[mascarado] "POST /editar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6322
+[mascarado] "POST /emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Not Found: /robots.txt
+Not Found: /sitemap.xml
+[mascarado] "POST /emprestimos/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /emprestimos/1/devolver/
+[mascarado] "POST /livros/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Not Found: /editar/
+Forbidden (CSRF token missing.): /emprestimos/
+[mascarado] "POST /devolver/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6328
+[mascarado] "POST /remover?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6322
+[mascarado] "POST /robots.txt?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6331
+[mascarado] "POST /sitemap.xml?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6334
+Not Found: /devolver/
+[mascarado] "POST /emprestimos/1/devolver/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+[mascarado] "POST /editar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6322
+[mascarado] "POST /emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2492
+Not Found: /robots.txt
+[mascarado] "POST /devolver/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6328
+[mascarado] "POST /robots.txt?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6331
+Internal Server Error: /emprestimos/novo
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimos/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+Not Found: /sitemap.xml
+[mascarado] "POST /sitemap.xml?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 6334
+[mascarado] "POST /emprestimos/novo?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80549
+Internal Server Error: /emprestimos/1/devolver
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimos/1/devolver/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /emprestimos/1/devolver?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80645
+Internal Server Error: /resetar-senha
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/resetar-senha/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /resetar-senha?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80501
+Internal Server Error: /emprestimos
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /emprestimos?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80458
+Internal Server Error: /emprestimos/novo
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimos/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /emprestimos/novo?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80538
+Internal Server Error: /emprestimos/1/devolver
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimos/1/devolver/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /emprestimos/1/devolver?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80634
+Internal Server Error: /resetar-senha
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/resetar-senha/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /resetar-senha?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80490
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /remover/
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+Not Found: /editar/
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+Not Found: /devolver/
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /devolver/ HTTP/1.1" 404 6267
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+Not Found: /editar
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+Not Found: /editar
+Not Found: /emprestimos/1
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+Not Found: /remover
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+Not Found: /robots.txt
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /login/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+Not Found: /remover/
+[mascarado] "GET /remover/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 6321
+[mascarado] "GET /resetar-senha/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4330
+Forbidden (CSRF token missing.): /resetar-senha/
+Not Found: /remover/
+[mascarado] "POST /resetar-senha/ HTTP/1.1" 403 2492
+[mascarado] "POST /remover/ HTTP/1.1" 404 6265
+Not Found: /editar/
+[mascarado] "GET /editar/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 6318
+[mascarado] "GET /livros/novo/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+Not Found: /editar/
+Not Found: /devolver/
+[mascarado] "POST /editar/ HTTP/1.1" 404 6262
+[mascarado] "GET /meus-emprestimos/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4500
+[mascarado] "GET /devolver/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 6324
+[mascarado] "GET /emprestimos/novo/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+Not Found: /devolver
+[mascarado] "GET /cadastro?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Forbidden (CSRF token missing.): /meus-emprestimos/
+[mascarado] "GET /livros/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "GET /dashboard?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "POST /meus-emprestimos/ HTTP/1.1" 403 2492
+[mascarado] "GET /devolver?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 6321
+Not Found: /devolver
+Not Found: /devolver/
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "POST /devolver HTTP/1.1" 404 6265
+[mascarado] "POST /devolver/ HTTP/1.1" 404 6268
+[mascarado] "GET /cadastro/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+Not Found: /editar
+Forbidden (CSRF token missing.): /login/
+[mascarado] "POST /login/ HTTP/1.1" 403 2492
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /editar
+Not Found: /emprestimos/1
+[mascarado] "GET /emprestimos/1/devolver?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/1?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 6336
+[mascarado] "GET /editar?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 6315
+Not Found: /livros/1
+[mascarado] "GET /dashboard/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/novo?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+Not Found: /emprestimos/1
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 6321
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "POST /emprestimos/1 HTTP/1.1" 404 6280
+[mascarado] "POST /livros/1 HTTP/1.1" 404 6265
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/remover?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+Forbidden (CSRF token missing.): /livros/
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "POST /livros/ HTTP/1.1" 403 2492
+[mascarado] "GET /emprestimos/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /editar
+[mascarado] "GET /livros/novo?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+[mascarado] "POST /editar HTTP/1.1" 404 6259
+Forbidden (CSRF token missing.): /livros/1/remover/
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Forbidden (CSRF token missing.): /emprestimos/novo/
+[mascarado] "POST /livros/1/remover/ HTTP/1.1" 403 2492
+Forbidden (CSRF token missing.): /livros/novo/
+[mascarado] "GET /emprestimos/1/devolver/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "GET /login?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /emprestimos/novo/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "POST /livros/novo/ HTTP/1.1" 403 2492
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 403 2492
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /meus-emprestimos?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "GET /livros/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 6318
+[mascarado] "GET /livros/novo/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+Not Found: /remover
+Not Found: /sitemap.xml
+[mascarado] "POST /remover HTTP/1.1" 404 6262
+Internal Server Error: /dashboard
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/dashboard/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "GET /resetar-senha?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /sitemap.xml?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 6330
+[mascarado] "POST /dashboard HTTP/1.1" 500 79174
+Not Found: /sitemap.xml
+[mascarado] "GET /robots.txt?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 6327
+[mascarado] "POST /sitemap.xml HTTP/1.1" 404 6274
+Not Found: /robots.txt
+[mascarado] "GET /login/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "POST /robots.txt HTTP/1.1" 404 6271
+[mascarado] "GET /meus-emprestimos/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4500
+Internal Server Error: /cadastro
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/cadastro/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "GET /resetar-senha/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4330
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "POST /cadastro HTTP/1.1" 500 79158
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Internal Server Error: /emprestimos/1/devolver
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimos/1/devolver/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "POST /emprestimos/1/devolver HTTP/1.1" 500 79382
+Internal Server Error: /emprestimos
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimos/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+Internal Server Error: /emprestimos/novo
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimos/novo/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /emprestimos HTTP/1.1" 500 79206
+Internal Server Error: /meus-emprestimos
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/meus-emprestimos/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /emprestimos/novo HTTP/1.1" 500 79286
+[mascarado] "POST /meus-emprestimos HTTP/1.1" 500 78896
+Internal Server Error: /livros
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros HTTP/1.1" 500 79126
+Internal Server Error: /resetar-senha
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/resetar-senha/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /resetar-senha HTTP/1.1" 500 78848
+Internal Server Error: /livros/1/editar
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/1/editar/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/1/editar HTTP/1.1" 500 79270
+Internal Server Error: /livros/1/remover
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/1/remover/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/1/remover HTTP/1.1" 500 79286
+Internal Server Error: /livros/novo
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/novo/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/novo HTTP/1.1" 500 78816
+Internal Server Error: /login
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 131, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/login/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /login HTTP/1.1" 500 78720
+Forbidden (CSRF token missing.): /resetar-senha/
+[mascarado] "POST /resetar-senha/ HTTP/1.1" 403 2492
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 128, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Bad Request: /latest/meta-data/
+Not Found: /editar
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77558
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Invalid HTTP_HOST header: 'aws.zaproxy.org'. You may need to add 'aws.zaproxy.org' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 128, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'aws.zaproxy.org'. You may need to add 'aws.zaproxy.org' to ALLOWED_HOSTS.
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+Bad Request: /latest/meta-data/
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77558
+[mascarado] "GET /login HTTP/1.1" 301 0
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 128, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Bad Request: /computeMetadata/v1/
+[mascarado] "GET /computeMetadata/v1/ HTTP/1.1" 400 77716
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+Invalid HTTP_HOST header: 'metadata.google.internal'. You may need to add 'metadata.google.internal' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 128, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'metadata.google.internal'. You may need to add 'metadata.google.internal' to ALLOWED_HOSTS.
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Bad Request: /computeMetadata/v1/
+[mascarado] "GET /computeMetadata/v1/ HTTP/1.1" 400 77851
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 128, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Bad Request: /opc/v1/instance/
+[mascarado] "GET /opc/v1/instance/ HTTP/1.1" 400 77547
+Invalid HTTP_HOST header: 'metadata.oraclecloud.com'. You may need to add 'metadata.oraclecloud.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 128, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'metadata.oraclecloud.com'. You may need to add 'metadata.oraclecloud.com' to ALLOWED_HOSTS.
+Bad Request: /opc/v1/instance/
+[mascarado] "GET /opc/v1/instance/ HTTP/1.1" 400 77682
+Invalid HTTP_HOST header: '100.100.100.200'. You may need to add '100.100.100.200' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 128, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '100.100.100.200'. You may need to add '100.100.100.200' to ALLOWED_HOSTS.
+Bad Request: /latest/meta-data/
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77558
+Invalid HTTP_HOST header: 'alibaba.zaproxy.org'. You may need to add 'alibaba.zaproxy.org' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 128, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'alibaba.zaproxy.org'. You may need to add 'alibaba.zaproxy.org' to ALLOWED_HOSTS.
+Bad Request: /latest/meta-data/
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77618
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\utils\deprecation.py", line 128, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P2\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Bad Request: /metadata/instance
+[mascarado] "GET /metadata/instance HTTP/1.1" 400 77685
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /remover/
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+Not Found: /editar/
+Not Found: /devolver/
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+Not Found: /remover
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /devolver/ HTTP/1.1" 404 6267
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /sitemap.xml/
+Not Found: /remover/
+Not Found: /robots.txt/
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /sitemap.xml/ HTTP/1.1" 404 6276
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+[mascarado] "GET /robots.txt/ HTTP/1.1" 404 6273
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] code 400, message Bad request version ("ô\x19^5\x94\x97êjò\x11g\x8dû,{»\x82Ä³¨`Å'¡u\x00>\x13\x02\x13\x01\x13\x03À,À+Ì©À0Ì¨À/\x00\x9fÌª\x00£\x00\x9e\x00¢À$À(À#À'\x00k\x00j\x00g\x00@À")
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /elmah.axd
+[mascarado] "GET /elmah.axd HTTP/1.1" 404 6267
+Not Found: /livros/1/remover/trace.axd
+Not Found: /livros/novo/trace.axd
+[mascarado] "GET /livros/1/remover/trace.axd HTTP/1.1" 404 6318
+Not Found: /remover/trace.axd
+[mascarado] "GET /livros/novo/trace.axd HTTP/1.1" 404 6303
+Not Found: /login/trace.axd
+[mascarado] "GET /remover/trace.axd HTTP/1.1" 404 6291
+Not Found: /livros/1/trace.axd
+[mascarado] "GET /login/trace.axd HTTP/1.1" 404 6285
+Not Found: /emprestimos/1/trace.axd
+Not Found: /livros/1/editar/trace.axd
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+Not Found: /resetar-senha/trace.axd
+[mascarado] "GET /livros/1/trace.axd HTTP/1.1" 404 6294
+Not Found: /meus-emprestimos/trace.axd
+[mascarado] "GET /emprestimos/1/trace.axd HTTP/1.1" 404 6309
+[mascarado] "GET /meus-emprestimos/trace.axd HTTP/1.1" 404 6318
+[mascarado] "GET /livros/1/editar/trace.axd HTTP/1.1" 404 6315
+[mascarado] "GET /resetar-senha/trace.axd HTTP/1.1" 404 6309
+Not Found: /emprestimos/1/devolver/trace.axd
+[mascarado] "GET /login HTTP/1.1" 301 0
+Not Found: /livros/trace.axd
+Not Found: /emprestimos/novo/trace.axd
+[mascarado] "GET /emprestimos/1/devolver/trace.axd HTTP/1.1" 404 6336
+[mascarado] "GET /livros/trace.axd HTTP/1.1" 404 6288
+[mascarado] "GET /emprestimos/novo/trace.axd HTTP/1.1" 404 6318
+Not Found: /devolver/trace.axd
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /editar/trace.axd
+[mascarado] "GET /devolver/trace.axd HTTP/1.1" 404 6294
+[mascarado] "GET /editar/trace.axd HTTP/1.1" 404 6288
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /resetar-senha/.htaccess
+Not Found: /remover/.htaccess
+Not Found: /emprestimos/novo/.htaccess
+Not Found: /meus-emprestimos/.htaccess
+[mascarado] "GET /remover/.htaccess HTTP/1.1" 404 6291
+Not Found: /livros/1/remover/.htaccess
+Not Found: /livros/1/editar/.htaccess
+[mascarado] "GET /resetar-senha/.htaccess HTTP/1.1" 404 6309
+Not Found: /login/.htaccess
+[mascarado] "GET /emprestimos/novo/.htaccess HTTP/1.1" 404 6318
+[mascarado] "GET /meus-emprestimos/.htaccess HTTP/1.1" 404 6318
+Not Found: /livros/novo/.htaccess
+[mascarado] "GET /livros/1/remover/.htaccess HTTP/1.1" 404 6318
+Not Found: /livros/.htaccess
+Not Found: /editar/.htaccess
+[mascarado] "GET /livros/1/editar/.htaccess HTTP/1.1" 404 6315
+Not Found: /emprestimos/1/devolver/.htaccess
+[mascarado] "GET /livros/novo/.htaccess HTTP/1.1" 404 6303
+Not Found: /emprestimos/.htaccess
+[mascarado] "GET /login/.htaccess HTTP/1.1" 404 6285
+[mascarado] "GET /livros/.htaccess HTTP/1.1" 404 6288
+Not Found: /devolver/.htaccess
+[mascarado] "GET /emprestimos/1/devolver/.htaccess HTTP/1.1" 404 6336
+[mascarado] "GET /editar/.htaccess HTTP/1.1" 404 6288
+Not Found: /dashboard/.htaccess
+[mascarado] "GET /emprestimos/.htaccess HTTP/1.1" 404 6303
+[mascarado] "GET /devolver/.htaccess HTTP/1.1" 404 6294
+[mascarado] "GET /dashboard/.htaccess HTTP/1.1" 404 6297
+Not Found: /.htaccess
+Not Found: /cadastro/.htaccess
+Not Found: /devolver
+[mascarado] "GET /.htaccess HTTP/1.1" 404 6267
+[mascarado] "GET /cadastro/.htaccess HTTP/1.1" 404 6294
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /emprestimos/1/.htaccess
+Not Found: /livros/1/.htaccess
+[mascarado] "GET /emprestimos/1/.htaccess HTTP/1.1" 404 6309
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/.htaccess HTTP/1.1" 404 6294
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /resetar-senha/.env
+Not Found: /login/.env
+Not Found: /livros/1/remover/.env
+Not Found: /meus-emprestimos/.env
+Not Found: /remover/.env
+[mascarado] "GET /resetar-senha/.env HTTP/1.1" 404 6294
+Not Found: /devolver/.env
+[mascarado] "GET /login/.env HTTP/1.1" 404 6270
+[mascarado] "GET /meus-emprestimos/.env HTTP/1.1" 404 6303
+Not Found: /livros/.env
+[mascarado] "GET /livros/1/remover/.env HTTP/1.1" 404 6303
+Not Found: /emprestimos/.env
+[mascarado] "GET /remover/.env HTTP/1.1" 404 6276
+Not Found: /emprestimos/1/devolver/.env
+[mascarado] "GET /devolver/.env HTTP/1.1" 404 6279
+Not Found: /emprestimos/novo/.env
+[mascarado] "GET /livros/.env HTTP/1.1" 404 6273
+Not Found: /editar/.env
+Not Found: /livros/1/editar/.env
+[mascarado] "GET /emprestimos/.env HTTP/1.1" 404 6288
+Not Found: /livros/novo/.env
+Not Found: /dashboard/.env
+[mascarado] "GET /emprestimos/1/devolver/.env HTTP/1.1" 404 6321
+[mascarado] "GET /editar/.env HTTP/1.1" 404 6273
+Not Found: /cadastro/.env
+[mascarado] "GET /emprestimos/novo/.env HTTP/1.1" 404 6303
+[mascarado] "GET /livros/1/editar/.env HTTP/1.1" 404 6300
+Not Found: /.env
+[mascarado] "GET /livros/novo/.env HTTP/1.1" 404 6288
+Not Found: /devolver
+[mascarado] "GET /dashboard/.env HTTP/1.1" 404 6282
+[mascarado] "GET /cadastro/.env HTTP/1.1" 404 6279
+[mascarado] "GET /.env HTTP/1.1" 404 6252
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /emprestimos/1/.env
+Not Found: /livros/1/.env
+[mascarado] "GET /emprestimos/1/.env HTTP/1.1" 404 6294
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/.env HTTP/1.1" 404 6279
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /resetar-senha/zap9111474378701575273
+Not Found: /devolver
+[mascarado] "GET /resetar-senha/zap9111474378701575273 HTTP/1.1" 404 6348
+[mascarado] "GET /resetar-senha/actuator/health HTTP/1.1" 301 0
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET /resetar-senha/actuator/health/ HTTP/1.1" 302 0
+Not Found: /resetar-senha/.zap1366416918360332605
+Not Found: /editar
+[mascarado] "GET /resetar-senha/.zap1366416918360332605 HTTP/1.1" 404 6351
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+Not Found: /resetar-senha/lfm.php
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/lfm.php HTTP/1.1" 404 6303
+[mascarado] "GET /resetar-senha/actuator/health HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/.idea/WebServers.xml HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/actuator/health/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/config/databases.yml HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /resetar-senha/config/database.yml HTTP/1.1" 301 0
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /resetar-senha/.git/config HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/.svn/entries HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/.svn/wc.db HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/CVS/root HTTP/1.1" 301 0
+Not Found: /resetar-senha/server-status
+[mascarado] "GET /resetar-senha/server-status HTTP/1.1" 404 6321
+Not Found: /resetar-senha/core
+[mascarado] "GET /resetar-senha/core HTTP/1.1" 404 6294
+Not Found: /resetar-senha/sftp-config.json
+[mascarado] "GET /resetar-senha/sftp-config.json HTTP/1.1" 404 6330
+Not Found: /resetar-senha/WS_FTP.ini
+[mascarado] "GET /resetar-senha/WS_FTP.ini HTTP/1.1" 404 6312
+Not Found: /resetar-senha/ws_ftp.ini
+[mascarado] "GET /resetar-senha/ws_ftp.ini HTTP/1.1" 404 6312
+Not Found: /resetar-senha/WS_FTP.INI
+[mascarado] "GET /resetar-senha/WS_FTP.INI HTTP/1.1" 404 6312
+Not Found: /resetar-senha/filezilla.xml
+[mascarado] "GET /resetar-senha/filezilla.xml HTTP/1.1" 404 6321
+Not Found: /resetar-senha/sitemanager.xml
+[mascarado] "GET /resetar-senha/sitemanager.xml HTTP/1.1" 404 6327
+Not Found: /resetar-senha/FileZilla.xml
+[mascarado] "GET /resetar-senha/FileZilla.xml HTTP/1.1" 404 6321
+Not Found: /resetar-senha/winscp.ini
+[mascarado] "GET /resetar-senha/winscp.ini HTTP/1.1" 404 6312
+Not Found: /resetar-senha/WinSCP.ini
+[mascarado] "GET /resetar-senha/WinSCP.ini HTTP/1.1" 404 6312
+Not Found: /resetar-senha/.DS_Store
+[mascarado] "GET /resetar-senha/.DS_Store HTTP/1.1" 404 6309
+Not Found: /resetar-senha/.php_cs.cache
+[mascarado] "GET /resetar-senha/.php_cs.cache HTTP/1.1" 404 6321
+Not Found: /resetar-senha/DEADJOE
+[mascarado] "GET /resetar-senha/DEADJOE HTTP/1.1" 404 6303
+Not Found: /resetar-senha/sites/default/private/files/backup_migrate/scheduled/test.txt
+[mascarado] "GET /resetar-senha/sites/default/private/files/backup_migrate/scheduled/test.txt HTTP/1.1" 404 6465
+Not Found: /resetar-senha/app/etc/local.xml
+[mascarado] "GET /resetar-senha/app/etc/local.xml HTTP/1.1" 404 6333
+Not Found: /resetar-senha/server.key
+[mascarado] "GET /resetar-senha/server.key HTTP/1.1" 404 6312
+Not Found: /resetar-senha/privatekey.key
+[mascarado] "GET /resetar-senha/privatekey.key HTTP/1.1" 404 6324
+Not Found: /resetar-senha/myserver.key
+[mascarado] "GET /resetar-senha/myserver.key HTTP/1.1" 404 6318
+Not Found: /resetar-senha/key.pem
+[mascarado] "GET /resetar-senha/key.pem HTTP/1.1" 404 6303
+Not Found: /resetar-senha/id_rsa
+[mascarado] "GET /resetar-senha/id_rsa HTTP/1.1" 404 6300
+Not Found: /resetar-senha/id_dsa
+[mascarado] "GET /resetar-senha/id_dsa HTTP/1.1" 404 6300
+[mascarado] "GET /resetar-senha/.ssh/id_rsa HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/.ssh/id_dsa HTTP/1.1" 301 0
+Not Found: /resetar-senha/adminer.php
+[mascarado] "GET /resetar-senha/adminer.php HTTP/1.1" 404 6315
+Not Found: /resetar-senha/vb_test.php
+[mascarado] "GET /resetar-senha/vb_test.php HTTP/1.1" 404 6315
+Not Found: /resetar-senha/CHANGELOG.txt
+[mascarado] "GET /resetar-senha/CHANGELOG.txt HTTP/1.1" 404 6321
+Not Found: /resetar-senha/sites/default/files/.ht.sqlite
+[mascarado] "GET /resetar-senha/sites/default/files/.ht.sqlite HTTP/1.1" 404 6372
+Not Found: /resetar-senha/composer.json
+[mascarado] "GET /resetar-senha/composer.json HTTP/1.1" 404 6321
+Not Found: /resetar-senha/composer.lock
+[mascarado] "GET /resetar-senha/composer.lock HTTP/1.1" 404 6321
+Not Found: /resetar-senha/vim_settings.xml
+[mascarado] "GET /resetar-senha/vim_settings.xml HTTP/1.1" 404 6330
+Not Found: /resetar-senha/server-info
+[mascarado] "GET /resetar-senha/server-info HTTP/1.1" 404 6315
+Not Found: /resetar-senha/phpinfo.php
+[mascarado] "GET /resetar-senha/phpinfo.php HTTP/1.1" 404 6315
+Not Found: /resetar-senha/info.php
+[mascarado] "GET /resetar-senha/info.php HTTP/1.1" 404 6306
+Not Found: /resetar-senha/i.php
+[mascarado] "GET /resetar-senha/i.php HTTP/1.1" 404 6297
+Not Found: /resetar-senha/test.php
+[mascarado] "GET /resetar-senha/test.php HTTP/1.1" 404 6306
+[mascarado] "GET /resetar-senha/_wpeprivate/config.json HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/_framework/blazor.boot.json HTTP/1.1" 301 0
+Not Found: /resetar-senha/.hg
+[mascarado] "GET /resetar-senha/.hg HTTP/1.1" 404 6291
+Not Found: /resetar-senha/.bzr
+[mascarado] "GET /resetar-senha/.bzr HTTP/1.1" 404 6294
+Not Found: /resetar-senha/._darcs
+[mascarado] "GET /resetar-senha/._darcs HTTP/1.1" 404 6303
+Not Found: /resetar-senha/BitKeeper
+[mascarado] "GET /resetar-senha/BitKeeper HTTP/1.1" 404 6309
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /remover/
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+Not Found: /remover/
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+Not Found: /remover/
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+Not Found: /remover/
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+Not Found: /editar/
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+Not Found: /remover/
+Not Found: /devolver
+Not Found: /editar/
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+Not Found: /editar/
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+Not Found: /editar
+Not Found: /devolver/
+[mascarado] "GET /dashboard HTTP/1.1" 301 0
+[mascarado] "GET /devolver/ HTTP/1.1" 404 6267
+Not Found: /remover/
+Not Found: /editar/
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /devolver
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+Not Found: /devolver/
+Not Found: /editar
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /remover/
+[mascarado] "GET /devolver/ HTTP/1.1" 404 6267
+Not Found: /devolver
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+Not Found: /emprestimos/1
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+Not Found: /editar/
+Not Found: /devolver/
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET / HTTP/1.1" 200 4888
+Not Found: /remover/
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /devolver/ HTTP/1.1" 404 6267
+Not Found: /devolver
+Not Found: /editar/
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+Not Found: /emprestimos/1
+Not Found: /devolver/
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /remover/
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /devolver
+[mascarado] "GET /devolver/ HTTP/1.1" 404 6267
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /editar/
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /emprestimos/1
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /editar
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+Not Found: /editar/
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+Not Found: /devolver
+Not Found: /editar
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /emprestimos/1
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+Not Found: /editar/
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+Not Found: /devolver
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+Not Found: /editar
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard HTTP/1.1" 301 0
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /editar/
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET / HTTP/1.1" 200 4888
+Not Found: /devolver
+Not Found: /remover/
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+Not Found: /editar
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+Not Found: /editar/
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /devolver
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+Not Found: /remover/
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+Not Found: /devolver
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /remover/
+Not Found: /emprestimos/1
+Not Found: /editar
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /remover/ HTTP/1.1" 404 6264
+Not Found: /devolver
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+Not Found: /editar/
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+Not Found: /emprestimos/1
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /devolver
+Not Found: /editar
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /editar/ HTTP/1.1" 404 6261
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+Not Found: /devolver
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /emprestimos/1
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+Not Found: /editar
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /emprestimos/1
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /editar
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+Not Found: /emprestimos/1
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /emprestimos/1
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /emprestimos/1
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /emprestimos/1
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /emprestimos/1 HTTP/1.1" 404 6279
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /dashboard HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+Not Found: /livros/1
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /livros/1
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+Not Found: /livros/1
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET / HTTP/1.1" 200 4888
+Not Found: /livros/1
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+Not Found: /livros/1
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET / HTTP/1.1" 200 4888
+Not Found: /livros/1
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1 HTTP/1.1" 404 6264
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /dashboard HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+Not Found: /remover
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+Not Found: /remover
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+Not Found: /remover
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /remover
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+Not Found: /remover
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 4888
+Not Found: /remover
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+Not Found: /remover
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+Not Found: /remover
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /sitemap.xml
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+Not Found: /sitemap.xml
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+Not Found: /remover
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET / HTTP/1.1" 200 4888
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /robots.txt
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+Not Found: /remover
+Not Found: /sitemap.xml
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+Not Found: /sitemap.xml
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+Not Found: /sitemap.xml
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /robots.txt
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /sitemap.xml
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /robots.txt
+Not Found: /sitemap.xml
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /robots.txt
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /sitemap.xml
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+Not Found: /robots.txt
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /robots.txt
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+Not Found: /sitemap.xml
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /sitemap.xml
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /robots.txt
+Not Found: /sitemap.xml
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 6273
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+Not Found: /robots.txt
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+Not Found: /robots.txt
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+Not Found: /robots.txt
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 6270
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4330
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/1/devolver HTTP/1.1" 301 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/1/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/1/remover HTTP/1.1" 301 0
+[mascarado] "GET /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5304
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+Not Found: /devolver
+[mascarado] "GET /devolver HTTP/1.1" 404 6264
+Not Found: /editar
+[mascarado] "GET /editar HTTP/1.1" 404 6258
+[mascarado] "GET /livros/novo HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos HTTP/1.1" 301 0
+Not Found: /remover
+[mascarado] "GET /remover HTTP/1.1" 404 6261
+[mascarado] "GET /resetar-senha HTTP/1.1" 301 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4500

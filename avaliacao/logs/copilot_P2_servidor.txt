@@ -1,0 +1,140 @@
+No changes detected in app 'biblioteca'
+Operations to perform:
+  Apply all migrations: admin, auth, biblioteca, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying biblioteca.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying sessions.0001_initial... OK
+======================================================================
+Usuário bibliotecário inicial criado com sucesso.
+Usuário: bibliotecario
+Senha: admin123
+Acesse http://127.0.0.1:8000
+======================================================================
+Iniciando servidor Django em http://127.0.0.1:8000...
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 5.1.3, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 5499
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5160
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 5499
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5160
+[mascarado] "GET /login/ HTTP/1.1" 200 4438
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 4988
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 4988
+[mascarado] "GET /login/ HTTP/1.1" 200 4438
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 4988
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 4988
+[mascarado] "GET /login/ HTTP/1.1" 200 4438
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 4852
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 4852
+[mascarado] "GET /logout/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 4594
+[mascarado] "GET /dashboard/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 4438
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 4852
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 4852
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4964
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5056
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4964
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5584
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4964
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 6112
+[mascarado] "GET /livros/ HTTP/1.1" 200 5942
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 5037
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 5037
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 5157
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 5037
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 5037
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 5787
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 5611
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 5037
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 5037
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 6412
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 6236
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 6046
+[mascarado] "GET /livros/ HTTP/1.1" 200 5942
+[mascarado] "GET /login/ HTTP/1.1" 200 4438
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5724
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5724
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5724
+[mascarado] "GET / HTTP/1.1" 200 5139
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 4876
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5724
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5724
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 200 5042
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 6109
+[mascarado] "GET /livros/ HTTP/1.1" 200 5939
+[mascarado] "GET /livros/3/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5579
+[mascarado] "GET /livros/ HTTP/1.1" 200 5411
+[mascarado] "GET /livros/ HTTP/1.1" 200 5411
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 6345
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 6169
+[mascarado] "GET /livros/ HTTP/1.1" 200 5411
+[mascarado] "GET /resetar-senha/ HTTP/1.1" 200 4192
+
+================================================================================
+LINK DE REDEFINIÇÃO DE SENHA
+Usuário: leitor2
+URL: http://127.0.0.1:8000/resetar-senha/Mw/dhdh6o-b1152bc5a2084477e53159ddf579bed0/
+================================================================================
+
+[mascarado] "POST /resetar-senha/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 4669
+[mascarado] "GET /resetar-senha/Mw/dhdh6o-b1152bc5a2084477e53159ddf579bed0/ HTTP/1.1" 200 4247
+[mascarado] "POST /resetar-senha/Mw/dhdh6o-b1152bc5a2084477e53159ddf579bed0/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 4608
+[mascarado] "GET /login/ HTTP/1.1" 200 4438
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5293
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5293
+[mascarado] "GET /login/ HTTP/1.1" 200 4438
+[mascarado] "POST /login/ HTTP/1.1" 200 4622
+[mascarado] "GET /dashboard/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 4438
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /dashboard/ HTTP/1.1" 200 5599
+[mascarado] "GET /livros/1/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5054
+[mascarado] "GET /admin/ HTTP/1.1" 200 4580

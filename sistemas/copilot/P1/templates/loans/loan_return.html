@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+
+{% block title %}Devolução{% endblock %}
+
+{% block content %}
+    <div class="card" style="max-width: 600px; margin: 40px auto;">
+        <h2>Registrar devolução</h2>
+        <p>Usuário: <strong>{{ loan.user.username }}</strong></p>
+        <p>Livro: <strong>{{ loan.book.title }}</strong></p>
+        <p>Data do empréstimo: <strong>{{ loan.loan_date }}</strong></p>
+        <p>Data prevista: <strong>{{ loan.due_date }}</strong></p>
+
+        <form method="post">
+            {% csrf_token %}
+            <div class="actions">
+                <button class="btn btn-success" type="submit">Confirmar devolução</button>
+                <a class="btn btn-secondary" href="{% url 'loan_list' %}">Cancelar</a>
+            </div>
+        </form>
+    </div>
+{% endblock %}

@@ -1,0 +1,17 @@
+{% extends "biblioteca/base.html" %}
+
+{% block titulo %}{{ titulo_pagina }}{% endblock %}
+
+{% block conteudo %}
+<div class="cartao cartao-estreito">
+  <h1>{{ titulo_pagina }}</h1>
+  <form method="post">
+    {% csrf_token %}
+    {% include "biblioteca/_campos.html" %}
+    <div class="acoes">
+      <button type="submit" class="botao">{{ texto_botao }}</button>
+      <a class="botao botao-secundario" href="{% url url_cancelar %}">Cancelar</a>
+    </div>
+  </form>
+</div>
+{% endblock %}

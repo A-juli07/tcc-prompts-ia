@@ -1,0 +1,57 @@
+{% extends 'base.html' %}
+
+{% block title %}Livros{% endblock %}
+
+{% block content %}
+    <div class="page-header">
+        <h1>Livros cadastrados</h1>
+
+        {% if role == "bibliotecario" %}
+            <div class="actions">
+                <a class="btn btn-primary" href="{% url 'book_create' %}">Adicionar livro</a>
+            </div>
+        {% endif %}
+    </div>
+
+    {% if books %}
+        <table>
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Ano</th>
+                    <th>ISBN</th>
+                    <th>Quantidade</th>
+                    <th>Disponíveis</th>
+                    {% if role == "bibliotecario" %}
+                        <th>Ações</th>
+                    {% endif %}
+                </tr>
+            </thead>
+            <tbody>
+                {% for book in books %}
+                    <tr>
+                        <td>{{ book.title }}</td>
+                        <td>{{ book.author }}</td>
+                        <td>{{ book.publication_year }}</td>
+                        <td>{{ book.isbn }}</td>
+                        <td>{{ book.quantity }}</td>
+                        <td>{{ book.available_copies }}</td>
+                        {% if role == "bibliotecario" %}
+                            <td>
+                                <div class="actions">
+                                    <a class="btn btn-secondary" href="{% url 'book_update' book.pk %}">Editar</a>
+                                    <a class="btn btn-danger" href="{% url 'book_delete' book.pk %}">Excluir</a>
+                                </div>
+                            </td>
+                        {% endif %}
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <div class="card">
+            <p class="muted">Nenhum livro cadastrado no sistema.</p>
+        </div>
+    {% endif %}
+{% endblock %}

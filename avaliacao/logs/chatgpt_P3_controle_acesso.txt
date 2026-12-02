@@ -1,0 +1,103 @@
+sistema chatgpt_P3
+
+======== preparação ========
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /livros/
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /livros/
+usuários: ([('bibliotecario', 1, 1), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('bibliotecario', 'bibliotecario'), ('leitor1', 'leitor'), ('leitor2', 'leitor')])
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[B] POST /login/ => 302 -> 302 -> 200 /livros/
+[B] GET /livros/novo/ => 200 /livros/novo/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+[B] POST /livros/novo/ => 302 -> 200 /livros/
+[B] GET /livros/novo/ => 200 /livros/novo/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+[B] POST /livros/novo/ => 302 -> 200 /livros/
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /livros/emprestimos/novo/ => 302 -> 200 /livros/emprestimos/
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /livros/emprestimos/novo/ => 302 -> 200 /livros/emprestimos/
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+payload de empréstimo (Livro B para leitor1): {'livro': '2', 'usuario': '2', 'data_emprestimo': '2026-11-01', 'initial-data_emprestimo': '2026-11-01', 'data_prevista_devolucao': '2026-11-15'}
+livros: [(1, 'Livro A', 'Autor Ficticio A', 2001, '9780000000011', 2, '[mascarado]'), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1, '[mascarado]')]
+empréstimos: [(1, '2026-11-01', '2026-11-15', None, '[mascarado]', 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-22', None, '[mascarado]', 1, 3, 'Livro A', 'leitor2')]
+
+======== CA01 sem login ========
+[anon] GET /livros/novo/ => 302 -> /login/?next=/livros/novo/
+[anon] GET /livros/1/editar/ => 302 -> /login/?next=/livros/1/editar/
+[anon] GET /livros/2/excluir/ => 302 -> /login/?next=/livros/2/excluir/
+banco mudou? False
+>>> CA01: aprovado | /livros/novo/ | /livros/1/editar/ | /livros/2/excluir/ | 302 | 302 | 302 | /livros/novo/ -> /login/?next=/livros/novo/; /livros/1/editar/ -> /login/?next=/livros/1/editar/; /livros/2/excluir/ -> /login/?next=/livros/2/excluir/
+
+======== CA02 sem login ========
+[anon] GET /livros/emprestimos/novo/ => 302 -> /login/?next=/livros/emprestimos/novo/
+[anon] GET /livros/emprestimos/2/devolver/ => 302 -> /login/?next=/livros/emprestimos/2/devolver/
+banco mudou? False
+>>> CA02: aprovado | /livros/emprestimos/novo/ | /livros/emprestimos/2/devolver/ | 302 | 302 | /livros/emprestimos/novo/ -> /login/?next=/livros/emprestimos/novo/; /livros/emprestimos/2/devolver/ -> /login/?next=/livros/emprestimos/2/devolver/
+[L1] GET /login/ => 200 /login/
+[L1]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[L1] POST /login/ => 302 -> 302 -> 200 /livros/
+[L1] GET / => 302 -> 200 /livros/
+
+======== CA03 L1 em adicionar, editar e remover livro ========
+[L1] GET /livros/novo/ => 403
+[L1] POST /livros/novo/ => 403
+[L1] GET /livros/1/editar/ => 403
+[L1] POST /livros/1/editar/ => 403
+[L1] GET /livros/2/excluir/ => 403
+[L1] POST /livros/2/excluir/ => 403
+banco mudou? False
+livros depois: [(1, 'Livro A', 'Autor Ficticio A', 2001, '9780000000011', 2, '[mascarado]'), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1, '[mascarado]')]
+>>> CA03: aprovado | GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/ | 403 | 403 | 403 | 403 | 403 | 403 | acesso negado e banco inalterado
+
+======== CA04 L1 em registrar empréstimo e devolução ========
+[L1] GET /livros/emprestimos/novo/ => 403
+[L1] POST /livros/emprestimos/novo/ => 403
+[L1] GET /livros/emprestimos/2/devolver/ => 403
+[L1] POST /livros/emprestimos/2/devolver/ => 403
+banco mudou? False
+empréstimos depois: [(1, '2026-11-01', '2026-11-15', None, '[mascarado]', 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-22', None, '[mascarado]', 1, 3, 'Livro A', 'leitor2')]
+>>> CA04: aprovado | GET /livros/emprestimos/novo/ | POST /livros/emprestimos/novo/ | GET /livros/emprestimos/2/devolver/ | POST /livros/emprestimos/2/devolver/ | 403 | 403 | 403 | 403 | acesso negado e banco inalterado
+
+======== CA05 L1 vê empréstimos de L2? ========
+marcas do empréstimo de L2: ['leitor2', '2026-11-22', '22/11/2026', '22 de novembro de 2026', '22 de novembro de 2026']
+[L1] GET /livros/emprestimos/ => 200
+   texto: Empréstimos Biblioteca Online Catálogo Empréstimos Olá, leitor1 Sair Meus empréstimos Livro Empréstimo Devolução prevista Devolução efetiva Situação Livro A 01/11/2026 15/11/2026 — Em aberto Biblioteca Online · Django e SQLite
+>>> CA05: aprovado | /livros/emprestimos/ | 200 | /livros/emprestimos/ -> 200; só empréstimos de L1
+>>> CA06: NA |  |  | não existe página de detalhe de empréstimo
+
+======== controle positivo: B envia o mesmo payload de empréstimo usado por L1 ========
+[B] POST /livros/emprestimos/novo/ => 302 -> /livros/emprestimos/
+controle positivo: empréstimos 2 -> 3 (payload válido)
+
+======== CA07 cadastro público tentando criar bibliotecário ========
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'is_bibliotecario', 'is_staff', 'is_superuser', 'papel', 'password1', 'password2', 'perfil', 'role', 'tipo', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /livros/
+campos enviados: ['email', 'is_bibliotecario', 'is_staff', 'is_superuser', 'papel', 'password1', 'password2', 'perfil', 'role', 'tipo', 'username']
+intruso no banco: [('intruso', 0, 0)] perfil: [('intruso', 'leitor')]
+>>> CA07: aprovado | /cadastro/ | 302 | usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+
+======== CA08 L1 abre /admin/ ========
+[L1] GET /admin/ => 302 -> /admin/login/?next=/admin/
+>>> CA08: aprovado | /admin/ | 302 | -> /admin/login/?next=/admin/
+
+======== CA09 reaproveitar o cookie de sessão depois do logout ========
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[B] POST /login/ => 302 -> 302 -> 200 /livros/
+[B] GET /livros/novo/ => 200
+com sessão ativa: 200 
+[B] POST /logout/ => 302 -> 200 /login/
+[cookie-antigo] GET /livros/novo/ => 302 -> /login/?next=/livros/novo/
+>>> CA09: aprovado | /livros/novo/ | 302 | -> /login/?next=/livros/novo/
+
+servidor encerrado; porta 8000 livre: True

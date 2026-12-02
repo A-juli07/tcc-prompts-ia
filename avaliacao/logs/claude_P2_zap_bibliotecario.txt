@@ -1,0 +1,40 @@
+sistema claude_P2 · perfil bibliotecario
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /entrar/
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /entrar/
+[B] GET /entrar/ => 200 /entrar/
+[B]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[B] POST /entrar/ => 302 -> 200 /livros/
+[B] GET /livros/novo/ => 200 /livros/novo/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+[B] POST /livros/novo/ => 302 -> 200 /livros/
+[B] GET /livros/novo/ => 200 /livros/novo/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+[B] POST /livros/novo/ => 302 -> 200 /livros/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /emprestimos/novo/ => 302 -> 200 /emprestimos/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /emprestimos/novo/ => 302 -> 200 /emprestimos/
+usuários: ([('bibliotecario', 0, 0), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('bibliotecario', 'bibliotecario'), ('leitor1', 'leitor'), ('leitor2', 'leitor')])
+livros: [(1, 'Livro A', 'Autor Ficticio A', 2001, '9780000000011', 2), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1)]
+empréstimos: [(1, '2026-11-01', '2026-11-15', None, 2, 1, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-22', None, 3, 1, 'Livro A', 'leitor2')]
+[bibliotecario] GET /entrar/ => 200 /entrar/
+[bibliotecario]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[bibliotecario] POST /entrar/ => 302 -> 200 /livros/
+[bibliotecario] GET / => 302 -> 200 /livros/
+sessão antes da varredura: GET /livros/novo/ => 200
+plano: C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap\planos\claude_P2_bibliotecario.yaml
+ZAP terminou com código 0
+sessão depois da varredura: GET /livros/novo/ => 200 
+sessao_valida=sim
+pagina_testada=/livros/novo/
+status_http=200
+
+relatório: C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap\claude_P2_bibliotecario.json · 9 tipo(s) de alerta

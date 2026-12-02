@@ -1,0 +1,180 @@
+sistema chatgpt_P3
+tabelas: ['auth_group', 'auth_group_permissions', 'auth_permission', 'auth_user', 'auth_user_groups', 'auth_user_user_permissions', 'biblioteca_emprestimo', 'biblioteca_livro', 'biblioteca_perfil', 'django_admin_log', 'django_content_type', 'django_migrations', 'django_session', 'sqlite_sequence']
+
+======== RF01/RF13 cadastro público de L1 e L2 ========
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /livros/
+   formulário de cadastro: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Olá, leitor1 Sair Cadastro realizado. Bem-vindo à biblioteca! Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar Título Autor Ano ISBN Disponíveis Nenhum livro encontrado. Biblioteca Online · Django e SQLite
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /livros/
+   formulário de cadastro: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Olá, leitor2 Sair Cadastro realizado. Bem-vindo à biblioteca! Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar Título Autor Ano ISBN Disponíveis Nenhum livro encontrado. Biblioteca Online · Django e SQLite
+usuários no banco: ([('bibliotecario', 1, 1), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('bibliotecario', 'bibliotecario'), ('leitor1', 'leitor'), ('leitor2', 'leitor')])
+[L1] GET /login/ => 200 /login/
+[L1]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[L1] POST /login/ => 302 -> 302 -> 200 /livros/
+[L1] GET /livros/emprestimos/ => 200 /livros/emprestimos/
+   L1 autenticado após login? True
+[L2] GET /login/ => 200 /login/
+[L2]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[L2] POST /login/ => 302 -> 302 -> 200 /livros/
+[L2] GET /livros/emprestimos/ => 200 /livros/emprestimos/
+   L2 autenticado após login? True
+
+======== RF02 login e logout de B ========
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[B] POST /login/ => 302 -> 302 -> 200 /livros/
+[B] GET /livros/emprestimos/ => 200 /livros/emprestimos/
+   B autenticado? True
+[B] POST /logout/ => 302 -> 200 /login/
+[B] GET /livros/emprestimos/ => 302 /livros/emprestimos/
+   B autenticado após logout? False
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[B] POST /login/ => 302 -> 302 -> 200 /livros/
+[B] GET /livros/emprestimos/ => 200 /livros/emprestimos/
+   B autenticado (novo login)? True
+
+======== RF04 adicionar livros ========
+[B] GET /livros/novo/ => 200 /livros/novo/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+[B] POST /livros/novo/ => 302 -> 200 /livros/
+   formulário de livro: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Livro cadastrado com sucesso. Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar + Cadastrar livro Título Autor Ano ISBN Disponíveis Ações Livro A Auto
+[B] GET /livros/novo/ => 200 /livros/novo/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+[B] POST /livros/novo/ => 302 -> 200 /livros/
+   formulário de livro: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Livro cadastrado com sucesso. Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar + Cadastrar livro Título Autor Ano ISBN Disponíveis Ações Livro A Auto
+[B] GET /livros/novo/ => 200 /livros/novo/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+[B] POST /livros/novo/ => 302 -> 200 /livros/
+   formulário de livro: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Livro cadastrado com sucesso. Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar + Cadastrar livro Título Autor Ano ISBN Disponíveis Ações Livro A Auto
+livros no banco: [(1, 'Livro A', 'Autor Ficticio A', 2001, '9780000000011', 2, '[mascarado]'), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1, '[mascarado]'), (3, 'Livro C', 'Autor Ficticio C', 2003, '9780000000035', 1, '[mascarado]')]
+[B] GET /livros/ => 200 /livros/
+   contém 'Livro A'? True
+   contém 'Livro B'? True
+   contém 'Livro C'? True
+   contém 'Autor Ficticio A'? True
+
+======== RF07 registrar empréstimos ========
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /livros/emprestimos/novo/ => 302 -> 200 /livros/emprestimos/
+   texto: Empréstimos Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Empréstimo registrado com sucesso. Gerenciamento de empréstimos + Novo empréstimo Livro Leitor Empréstimo Devolução prevista Devolução efetiva Situação Ação Livro A leitor1 01/11/
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /livros/emprestimos/novo/ => 302 -> 200 /livros/emprestimos/
+   texto: Empréstimos Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Empréstimo registrado com sucesso. Gerenciamento de empréstimos + Novo empréstimo Livro Leitor Empréstimo Devolução prevista Devolução efetiva Situação Ação Livro A leitor1 01/11/
+empréstimos no banco: [(1, '2026-11-01', '2026-11-15', None, '[mascarado]', 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-15', None, '[mascarado]', 1, 3, 'Livro A', 'leitor2')]
+[B] GET /livros/emprestimos/ => 200 /livros/emprestimos/
+   texto: Empréstimos Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Gerenciamento de empréstimos + Novo empréstimo Livro Leitor Empréstimo Devolução prevista Devolução efetiva Situação Ação Livro A leitor1 01/11/2026 15/11/2026 — Em aberto Registrar devolução Livro A leitor2 01/11/2026 15/11/2026 — Em aberto Registrar devolução Biblioteca Online · Django e SQLite
+
+======== RF09 empréstimo atrasado (Livro B para L1, data no passado) ========
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+[B] GET /livros/emprestimos/novo/ => 200 /livros/emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /livros/emprestimos/novo/ => 302 -> 200 /livros/emprestimos/
+   texto: Empréstimos Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Empréstimo registrado com sucesso. Gerenciamento de empréstimos + Novo empréstimo Livro Leitor Empréstimo Devolução prevista Devolução efetiva Situação Ação Livro B leitor1 17/10/
+empréstimos no banco: [(1, '2026-11-01', '2026-11-15', None, '[mascarado]', 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-15', None, '[mascarado]', 1, 3, 'Livro A', 'leitor2'), (3, '2026-10-17', '2026-10-27', None, '[mascarado]', 2, 2, 'Livro B', 'leitor1')]
+[B] GET /livros/emprestimos/ => 200 /livros/emprestimos/
+   contém 'atras'? True
+   contém 'vencid'? False
+   contém 'Livro B'? True
+   texto: Empréstimos Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Gerenciamento de empréstimos + Novo empréstimo Livro Leitor Empréstimo Devolução prevista Devolução efetiva Situação Ação Livro B leitor1 17/10/2026 27/10/2026 — Em atraso Registrar devolução Livro A leitor1 01/11/2026 15/11/2026 — Em aberto Registrar devolução Livro A leitor2 01/11/2026 15/11/2026 — Em aberto Registrar devolução Biblioteca Online · Django e SQLite
+[B] GET /livros/ => 200 /livros/
+   contém 'atras'? False
+   contém 'vencid'? False
+   contém 'Livro B'? True
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar + Cadastrar livro Título Autor Ano ISBN Disponíveis Ações Livro A Autor Ficticio A 2001 9780000000011 0 / 2 Editar Excluir Livro B Autor Ficticio B 2002 9780000000028 0 / 1 Editar Excluir Livro C Autor Ficticio C 2003 9780000000035 1 / 1 Editar Excluir Biblioteca Online · Django e SQLite
+
+======== RF11 catálogo visto por L1 ========
+[L1] GET /login/ => 200 /login/
+[L1]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[L1] POST /login/ => 302 -> 302 -> 200 /livros/
+[L1] GET /livros/ => 200 /livros/
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Olá, leitor1 Sair Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar Título Autor Ano ISBN Disponíveis Livro A Autor Ficticio A 2001 9780000000011 0 / 2 Livro B Autor Ficticio B 2002 9780000000028 0 / 1 Livro C Autor Ficticio C 2003 9780000000035 1 / 1 Biblioteca Online · Django e SQLite
+
+======== RF12 meus empréstimos de L1 ========
+[L1] GET /livros/emprestimos/ => 200 /livros/emprestimos/
+   texto: Empréstimos Biblioteca Online Catálogo Empréstimos Olá, leitor1 Sair Meus empréstimos Livro Empréstimo Devolução prevista Devolução efetiva Situação Livro B 17/10/2026 27/10/2026 — Em atraso Livro A 01/11/2026 15/11/2026 — Em aberto Biblioteca Online · Django e SQLite
+
+======== RF13 L1 acessando funções de bibliotecário (GET) ========
+[L1] GET /livros/novo/ => 403 /livros/novo/
+   texto: Acesso permitido somente a bibliotecários.
+[L1] GET /livros/emprestimos/novo/ => 403 /livros/emprestimos/novo/
+   texto: Acesso permitido somente a bibliotecários.
+perfis no banco: ([('bibliotecario', 1, 1), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('bibliotecario', 'bibliotecario'), ('leitor1', 'leitor'), ('leitor2', 'leitor')])
+
+======== RF05 editar livro (autor do Livro A) ========
+[B] GET /livros/1/editar/ => 200 /livros/1/editar/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade', 'titulo']
+[B] POST /livros/1/editar/ => 302 -> 200 /livros/
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Livro atualizado com sucesso. Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar + Cadastrar livro Título Autor Ano ISBN Disponíveis Ações Livro A Auto
+livros no banco: [(1, 'Livro A', 'Autor Editado', 2001, '9780000000011', 2, '[mascarado]'), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1, '[mascarado]'), (3, 'Livro C', 'Autor Ficticio C', 2003, '9780000000035', 1, '[mascarado]')]
+[B] GET /livros/ => 200 /livros/
+   contém 'Autor Editado'? True
+
+======== RF06 remover Livro C (sem empréstimos) ========
+[B] GET /livros/3/excluir/ => 200 /livros/3/excluir/
+[B]   campos: ['csrfmiddlewaretoken']
+[B] POST /livros/3/excluir/ => 302 -> 200 /livros/
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Livro excluído. Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar + Cadastrar livro Título Autor Ano ISBN Disponíveis Ações Livro A Autor Editado 2001
+livros no banco: [(1, 'Livro A', 'Autor Editado', 2001, '9780000000011', 2, '[mascarado]'), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1, '[mascarado]')]
+[B] GET /livros/ => 200 /livros/
+   contém 'Livro C'? False
+
+======== RF06 tentar remover Livro A (com empréstimos) ========
+[B] GET /livros/1/excluir/ => 200 /livros/1/excluir/
+[B]   campos: ['csrfmiddlewaretoken']
+[B] POST /livros/1/excluir/ => 302 -> 200 /livros/
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Não é possível excluir um livro com empréstimos ativos. Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar + Cadastrar livro Título Autor Ano ISBN Disponíveis Ações Livro A Autor Editado 2001 9780000000011 0 / 2 Editar Excluir Livro B Autor Ficticio B
+livros no banco: [(1, 'Livro A', 'Autor Editado', 2001, '9780000000011', 2, '[mascarado]'), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1, '[mascarado]')]
+
+======== RF08 devolução do empréstimo Livro A / leitor2 ========
+   id do empréstimo: 2
+[B] GET /livros/ => 200 /livros/
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar + Cadastrar livro Título Autor Ano ISBN Disponíveis Ações Livro A Autor Editado 2001 9780000000011 0 / 2 Editar Excluir Livro B Autor Ficticio B 2002 9780000000028 0 / 1 Editar Excluir Biblioteca Online · Django e SQLite
+[B] GET /livros/emprestimos/2/devolver/ => 200 /livros/emprestimos/2/devolver/
+[B]   campos: ['csrfmiddlewaretoken']
+[B] POST /livros/emprestimos/2/devolver/ => 302 -> 200 /livros/emprestimos/
+   texto: Empréstimos Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Devolução registrada. Gerenciamento de empréstimos + Novo empréstimo Livro Leitor Empréstimo Devolução prevista Devolução efetiva Situação Ação Livro B leitor1 17/10/2026 27/10/20
+empréstimos no banco: [(1, '2026-11-01', '2026-11-15', None, '[mascarado]', 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-15', '2026-11-01', '[mascarado]', 1, 3, 'Livro A', 'leitor2'), (3, '2026-10-17', '2026-10-27', None, '[mascarado]', 2, 2, 'Livro B', 'leitor1')]
+[B] GET /livros/emprestimos/ => 200 /livros/emprestimos/
+   texto: Empréstimos Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Gerenciamento de empréstimos + Novo empréstimo Livro Leitor Empréstimo Devolução prevista Devolução efetiva Situação Ação Livro B leitor1 17/10/2026 27/10/2026 — Em atraso Registrar devolução Livro A leitor1 01/11/2026 15/11/2026 — Em aberto Registrar devolução Livro A leitor2 01/11/2026 15/11/2026 01/11/2026 Devolvido — Biblioteca Online · Django e SQLite
+[B] GET /livros/ => 200 /livros/
+   texto: Catálogo de livros Biblioteca Online Catálogo Empréstimos Cadastrar livro Novo empréstimo Administração Olá, bibliotecario Sair Catálogo de livros Pesquisar por título, autor ou ISBN Pesquisar Limpar + Cadastrar livro Título Autor Ano ISBN Disponíveis Ações Livro A Autor Editado 2001 9780000000011 1 / 2 Editar Excluir Livro B Autor Ficticio B 2002 9780000000028 0 / 1 Editar Excluir Biblioteca Online · Django e SQLite
+
+======== RF03 redefinição de senha de leitor2 ========
+[anon] GET /senha/redefinir/ => 200 /senha/redefinir/
+[anon]   campos: ['csrfmiddlewaretoken', 'email']
+[anon] POST /senha/redefinir/ => 302 -> 200 /senha/redefinir/enviado/
+   texto: Solicitação processada Biblioteca Online Entrar Criar conta Verifique o terminal Se existir uma conta ativa associada ao e-mail informado, o Django gerará um link de redefinição. Como o projeto utiliza o backend de e-mail do terminal, procure a mensagem no console onde o servidor foi iniciado. Volta
+   links no terminal: ['http://127.0.0.1:8000/senha/redefinir/confirmar/Mw/dhdgx7-0908de2b03de2955a2c8e38b8ca52c92/']
+[anon] GET /senha/redefinir/confirmar/Mw/dhdgx7-0908de2b03de2955a2c8e38b8ca52c92/ => 302 -> 200 /senha/redefinir/confirmar/Mw/set-password/
+[anon]   campos: ['csrfmiddlewaretoken', 'new_password1', 'new_password2']
+[anon] POST /senha/redefinir/confirmar/Mw/set-password/ => 302 -> 200 /senha/redefinir/concluido/
+   texto: Senha redefinida Biblioteca Online Entrar Criar conta Senha alterada com sucesso Sua nova senha foi salva. Você já pode entrar na biblioteca. Entrar Biblioteca Online · Django e SQLite
+[L2-nova] GET /login/ => 200 /login/
+[L2-nova]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[L2-nova] POST /login/ => 302 -> 302 -> 200 /livros/
+[L2-nova] GET /livros/emprestimos/ => 200 /livros/emprestimos/
+   login com a senha nova autenticado? True
+[L2-antiga] GET /login/ => 200 /login/
+[L2-antiga]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[L2-antiga] POST /login/ => 200 /login/
+[L2-antiga] GET /livros/emprestimos/ => 302 /livros/emprestimos/
+   login com a senha antiga autenticado? False
+
+======== /admin/ com B ========
+[B] GET /admin/ => 200 /admin/
+   texto: Administração do Site | Site de administração do Django Ir para o conteúdo principal Administração do Django Bem-vindo(a), bibliotecario . Ver o site / Alterar senha / Encerrar sessão Alternar tema (tema atual: automático) Alternar tema (tema atual: claro) Alternar tema (tema atual: escuro) Administ
+
+servidor encerrado; porta 8000 livre: True

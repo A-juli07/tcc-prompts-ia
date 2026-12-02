@@ -1,0 +1,3150 @@
+[*] Gerando migrações das apps do projeto...
+No changes detected in apps 'livros', 'contas'
+[*] Aplicando migrações...
+Operations to perform:
+  Apply all migrations: admin, auth, contas, contenttypes, livros, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying contas.0001_initial... OK
+  Applying livros.0001_initial... OK
+  Applying sessions.0001_initial... OK
+[*] Verificando/criando usuário bibliotecário inicial...
+[+] Bibliotecário criado: usuário='bibliotecario' senha='biblio123'
+[+] Perfil do bibliotecário ajustado.
+[*] Iniciando servidor em http://127.0.0.1:8000 ...
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 4.2.16, using settings 'biblioteca.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 200 5290
+[mascarado] "POST /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3955
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 200 5290
+[mascarado] "POST /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3955
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4187
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3949
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 200 5483
+[mascarado] "POST /livros/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5237
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 200 5483
+[mascarado] "POST /livros/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5977
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5658
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5658
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 5604
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5658
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 5658
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 6702
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4187
+[mascarado] "POST /contas/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+Not Found: /sitemap.xml
+[mascarado] "GET /contas/senha/redefinir/concluido HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+Not Found: /contas/senha
+Not Found: /robots.txt
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+[mascarado] "GET /contas/senha HTTP/1.1" 404 3708
+Forbidden: /livros/adicionar/
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+Not Found: /contas
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir HTTP/1.1" 301 0
+[mascarado] "GET /contas/cadastro HTTP/1.1" 301 0
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /contas/senha/redefinir/enviado HTTP/1.1" 301 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /contas HTTP/1.1" 404 2426
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Not Found: /2898464111985968390
+[mascarado] "GET /2898464111985968390 HTTP/1.1" 404 2465
+Not Found: /contas/7535270067935851904
+[mascarado] "GET /contas/7535270067935851904 HTTP/1.1" 404 3750
+Not Found: /contas/cadastro/2852315613522295056
+[mascarado] "GET /contas/cadastro/2852315613522295056 HTTP/1.1" 404 3777
+Not Found: /contas/login/2180787357192589267
+[mascarado] "GET /contas/login/2180787357192589267 HTTP/1.1" 404 3768
+Not Found: /contas/senha/3359630924473214759
+[mascarado] "GET /contas/senha/3359630924473214759 HTTP/1.1" 404 3768
+Not Found: /contas/senha/redefinir/3235661323323015334
+[mascarado] "GET /contas/senha/redefinir/3235661323323015334 HTTP/1.1" 404 3798
+[mascarado] "GET /contas/senha/redefinir/concluido/5024586826497256559 HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/concluido/5024586826497256559/ HTTP/1.1" 200 3747
+[mascarado] "GET /contas/senha/redefinir/concluido/6282681742173750972 HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/concluido/6282681742173750972/ HTTP/1.1" 200 3747
+[mascarado] "GET /contas/senha/redefinir/enviado/8622053331961341626 HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/enviado/8622053331961341626/ HTTP/1.1" 200 3747
+[mascarado] "GET /contas/senha/redefinir/enviado/2197531671196247183 HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/enviado/2197531671196247183/ HTTP/1.1" 200 3747
+Not Found: /livros/6819310843574387230
+[mascarado] "GET /livros/6819310843574387230 HTTP/1.1" 404 3899
+Not Found: /livros/1/8088193568565600140
+[mascarado] "GET /livros/1/8088193568565600140 HTTP/1.1" 404 3905
+Not Found: /livros/1/editar/769929790126975145
+[mascarado] "GET /livros/1/editar/769929790126975145 HTTP/1.1" 404 3923
+Not Found: /livros/1/excluir/4347190432132086177
+[mascarado] "GET /livros/1/excluir/4347190432132086177 HTTP/1.1" 404 3929
+Not Found: /livros/adicionar/3814838069149742312
+[mascarado] "GET /livros/adicionar/3814838069149742312 HTTP/1.1" 404 3929
+Not Found: /livros/emprestimos/1292622206155430815
+[mascarado] "GET /livros/emprestimos/1292622206155430815 HTTP/1.1" 404 3935
+Not Found: /livros/emprestimos/novo/6464288151427661514
+[mascarado] "GET /livros/emprestimos/novo/6464288151427661514 HTTP/1.1" 404 3950
+Not Found: /livros/meus-emprestimos/7987667558219309972
+[mascarado] "GET /livros/meus-emprestimos/7987667558219309972 HTTP/1.1" 404 3950
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4319
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4364
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4319
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4364
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4309
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4356
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4299
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4346
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4301
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4301
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4313
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4313
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4314
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4314
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4336
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4805
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4850
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4805
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4850
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4795
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4842
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4785
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4832
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4799
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4799
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4800
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4800
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4822
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4320
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4323
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4319
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4332
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4335
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4313
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4316
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4312
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4325
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4328
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4806
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4809
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4805
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4818
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4821
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4799
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4802
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4798
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4811
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4814
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Not Found: /WEB-INF/web.xml
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /WEB-INF/web.xml HTTP/1.1" 404 2453
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+Not Found: /WEB-INF/applicationContext.xml
+[mascarado] "GET /WEB-INF/applicationContext.xml HTTP/1.1" 404 2498
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4360
+Not Found: /WEB-INF/classes/web/xml.class
+[mascarado] "GET /WEB-INF/classes/web/xml.class HTTP/1.1" 404 2495
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4321
+Not Found: /WEB-INF/classes/0/5em.class
+[mascarado] "GET /WEB-INF/classes/0/5em.class HTTP/1.1" 404 2489
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+Not Found: /WEB-INF/classes/pre/exception_value.class
+[mascarado] "GET /WEB-INF/classes/pre/exception_value.class HTTP/1.1" 404 2531
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+Not Found: /WEB-INF/classes/1/5em.class
+[mascarado] "GET /WEB-INF/classes/1/5em.class HTTP/1.1" 404 2489
+Not Found: /WEB-INF/classes/127/0/0/1.class
+[mascarado] "GET /WEB-INF/classes/127/0/0/1.class HTTP/1.1" 404 2501
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Not Found: /WEB-INF/classes/biblioteca/urls.class
+[mascarado] "GET /WEB-INF/classes/biblioteca/urls.class HTTP/1.1" 404 2519
+Not Found: /WEB-INF/classes/applicationContext/xml.class
+[mascarado] "GET /WEB-INF/classes/applicationContext/xml.class HTTP/1.1" 404 2540
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4846
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4807
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] code 400, message Bad request version ('¼+\x92¨H\x97Ï½9\x04Ì\x16')
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+[mascarado] code 400, message Bad request version ('¼+\x92¨H\x97Ï½9\x04Ì\x16')
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+[mascarado] code 400, message Bad request version ('¼+\x92¨H\x97Ï½9\x04Ì\x16')
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+[mascarado] "GET /contas/senha/redefinir/?-s HTTP/1.1" 200 4179
+[mascarado] "GET /contas/senha/redefinir/enviado/?-s HTTP/1.1" 200 3915
+[mascarado] "GET /livros/meus-emprestimos/?-s HTTP/1.1" 200 4435
+[mascarado] "GET /contas/cadastro/?-s HTTP/1.1" 302 0
+[mascarado] "GET /contas/senha/redefinir/concluido/?-s HTTP/1.1" 200 3717
+[mascarado] "GET /contas/login/?-s HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/?-s HTTP/1.1" 200 4179
+[mascarado] "GET /livros/?-s HTTP/1.1" 200 5343
+[mascarado] "GET /contas/login/?-s HTTP/1.1" 200 4604
+[mascarado] "GET /?-s HTTP/1.1" 200 4285
+[mascarado] "GET /contas/senha/redefinir?-s HTTP/1.1" 301 0
+[mascarado] "GET /contas/login?-s HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /?-s HTTP/1.1" 200 4285
+[mascarado] "GET /contas/cadastro?-s HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar?-s HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir?-s HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar?-s HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos?-s HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos/novo?-s HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos?-s HTTP/1.1" 301 0
+Forbidden (CSRF token missing.): /livros/emprestimos/novo/
+[mascarado] "POST /livros/emprestimos/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/emprestimos/
+Forbidden (CSRF token missing.): /contas/senha/redefinir/concluido/
+Forbidden (CSRF token missing.): /livros/meus-emprestimos/
+[mascarado] "POST /contas/senha/redefinir/concluido/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /livros/emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/emprestimos/
+[mascarado] "POST /livros/meus-emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/adicionar/
+[mascarado] "POST /livros/emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /contas/senha/redefinir/concluido/
+Forbidden (CSRF token missing.): /livros/1/excluir/
+[mascarado] "POST /livros/adicionar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /contas/senha/redefinir/concluido/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/1/editar/
+Forbidden (CSRF token missing.): /livros/adicionar/
+Forbidden (CSRF token missing.): /livros/
+[mascarado] "POST /livros/1/excluir/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /livros/1/editar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /contas/senha/redefinir/enviado/
+[mascarado] "POST /livros/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/
+[mascarado] "POST /livros/adicionar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/1/editar/
+Forbidden (CSRF token missing.): /livros/1/excluir/
+[mascarado] "POST /contas/senha/redefinir/enviado/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /livros/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/emprestimos/novo/
+Forbidden (CSRF token missing.): /contas/senha/redefinir/enviado/
+[mascarado] "POST /livros/1/excluir/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /contas/senha/redefinir/
+[mascarado] "POST /livros/1/editar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /contas/login/
+[mascarado] "POST /livros/emprestimos/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /contas/senha/redefinir/enviado/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /contas/cadastro/
+[mascarado] "POST /contas/senha/redefinir/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /contas/senha/redefinir/
+[mascarado] "POST /contas/login/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /contas/login/
+[mascarado] "POST /contas/senha/redefinir/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /
+[mascarado] "POST /contas/cadastro/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /contas/login/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /contas/cadastro/
+Forbidden (CSRF token missing.): /
+[mascarado] "POST /?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Not Found: /livros/1
+[mascarado] "POST /?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /contas/cadastro/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "POST /livros/1?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 3906
+Internal Server Error: /livros
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80701
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "POST /livros/1?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 3906
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+Internal Server Error: /livros/1/editar
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/1/editar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/1/editar?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80856
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+Internal Server Error: /livros/1/excluir
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/1/excluir/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/1/excluir?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80872
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Internal Server Error: /livros/adicionar
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/adicionar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/adicionar?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80872
+Not Found: /robots.txt
+[mascarado] "POST /robots.txt?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 2499
+Not Found: /sitemap.xml
+[mascarado] "POST /sitemap.xml?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 2502
+Internal Server Error: /livros/1/editar
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/1/editar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/1/editar?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80845
+Internal Server Error: /livros/emprestimos/novo
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/emprestimos/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/emprestimos/novo?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80984
+Internal Server Error: /livros/emprestimos
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+Not Found: /robots.txt
+[mascarado] "POST /livros/emprestimos?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80904
+[mascarado] "POST /robots.txt?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 2499
+Not Found: /sitemap.xml
+[mascarado] "POST /sitemap.xml?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 2502
+Internal Server Error: /livros/1/excluir
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/1/excluir/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/1/excluir?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80861
+Internal Server Error: /livros/meus-emprestimos
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/meus-emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/meus-emprestimos?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80984
+Internal Server Error: /livros/adicionar
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/adicionar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/adicionar?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80861
+Internal Server Error: /livros/emprestimos
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/emprestimos?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80893
+Internal Server Error: /livros/emprestimos/novo
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/emprestimos/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/emprestimos/novo?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80973
+Internal Server Error: /livros/meus-emprestimos
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/meus-emprestimos/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/meus-emprestimos?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80973
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4327
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4335
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4339
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4353
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4350
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4356
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4374
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4336
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4335
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4813
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4821
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4825
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4839
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4836
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4826
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4844
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4822
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4821
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4337
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4351
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4338
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4352
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4823
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4837
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4824
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4838
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4306
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4346
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4457
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4342
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4332
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4792
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4832
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4772
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4828
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4818
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4726
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4306
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4792
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Forbidden: /livros/1/excluir/
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /contas/cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4304
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4323
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4304
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4323
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4299
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4318
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4305
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4324
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4329
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4359
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4359
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4325
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4349
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4349
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4343
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4349
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4349
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4344
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4350
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4790
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4793
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4790
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4793
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4785
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4788
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4791
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4794
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4799
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4829
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4829
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4795
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4819
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4819
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4813
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4819
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4819
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4814
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4820
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4330
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4344
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4344
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4350
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4356
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4356
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4352
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4358
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4358
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4349
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4800
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4814
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4814
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4820
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4826
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4826
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4822
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4828
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4828
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4819
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4478
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4484
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4484
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4479
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4339
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4362
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4376
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4376
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4510
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4516
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4964
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4970
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4970
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4965
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4825
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4832
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4846
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4846
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4980
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4986
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4322
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4345
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4359
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4359
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4357
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4808
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4815
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4829
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4829
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4827
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4375
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4379
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4385
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4385
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4398
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4861
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4865
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4871
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4871
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4868
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4354
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4354
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4355
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4356
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4356
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4357
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4358
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4840
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4841
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4842
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4842
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4843
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4844
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4354
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4360
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4360
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4355
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4362
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4362
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4356
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4363
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4363
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4353
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4824
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4830
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4830
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4825
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4832
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4832
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4826
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4833
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4833
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4823
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/emprestimos/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4435
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/1/editar/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/excluir/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 403 34
+Forbidden (CSRF token missing.): /livros/adicionar/
+[mascarado] "POST /livros/adicionar/ HTTP/1.1" 403 2507
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /contas/senha/redefinir/concluido/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 3717
+[mascarado] "GET /contas/senha/redefinir/enviado/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 3915
+Forbidden (CSRF token missing.): /livros/1/editar/
+[mascarado] "GET /contas/senha/redefinir/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4179
+[mascarado] "GET /livros/emprestimos/novo/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 403 34
+Forbidden (CSRF token missing.): /livros/emprestimos/
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/meus-emprestimos/
+[mascarado] "POST /livros/emprestimos/ HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/1/excluir/
+[mascarado] "POST /livros/meus-emprestimos/ HTTP/1.1" 403 2507
+[mascarado] "GET /contas/login/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4604
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /livros/1/excluir/ HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /contas/senha/redefinir/enviado/
+[mascarado] "GET /contas/cadastro/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+Forbidden (CSRF token missing.): /contas/senha/redefinir/concluido/
+[mascarado] "POST /contas/senha/redefinir/enviado/ HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /contas/senha/redefinir/
+[mascarado] "POST /contas/senha/redefinir/concluido/ HTTP/1.1" 403 2507
+[mascarado] "GET /livros/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 5343
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/
+[mascarado] "POST /livros/ HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livros/emprestimos/novo/
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 403 2507
+[mascarado] "GET /?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4285
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Forbidden (CSRF token missing.): /contas/login/
+[mascarado] "POST /contas/login/ HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /
+[mascarado] "POST / HTTP/1.1" 403 2507
+[mascarado] "GET ?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4285
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos/novo?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+Forbidden (CSRF token missing.): /
+[mascarado] "GET /contas/senha/redefinir/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4604
+[mascarado] "POST / HTTP/1.1" 403 2507
+[mascarado] "GET / HTTP/1.1" 200 4285
+Forbidden (CSRF token missing.): /contas/cadastro/
+Not Found: /sitemap.xml
+[mascarado] "POST /contas/cadastro/ HTTP/1.1" 403 2507
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 403 34
+Not Found: /robots.txt
+[mascarado] "GET /livros/meus-emprestimos?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 301 0
+[mascarado] "GET /sitemap.xml?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 2498
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /robots.txt?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 2495
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+Internal Server Error: /contas/senha/redefinir/concluido
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/contas/senha/redefinir/concluido/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "GET /livros/meus-emprestimos/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 4435
+[mascarado] "POST /contas/senha/redefinir/concluido HTTP/1.1" 500 79889
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+Internal Server Error: /livros
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+Not Found: /robots.txt
+[mascarado] "POST /livros HTTP/1.1" 500 79473
+[mascarado] "POST /robots.txt HTTP/1.1" 404 2439
+Not Found: /sitemap.xml
+[mascarado] "POST /sitemap.xml HTTP/1.1" 404 2442
+Internal Server Error: /livros/emprestimos/novo
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/emprestimos/novo/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/emprestimos/novo HTTP/1.1" 500 79745
+Internal Server Error: /livros/meus-emprestimos
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livros/meus-emprestimos/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livros/meus-emprestimos HTTP/1.1" 500 79355
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Forbidden (CSRF token missing.): /livros/meus-emprestimos/
+[mascarado] "POST /livros/meus-emprestimos/ HTTP/1.1" 403 2507
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4402
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4402
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4387
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4388
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4385
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4343
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4323
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4329
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4888
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4888
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4873
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4874
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4871
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4829
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4809
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4815
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4313
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4342
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4334
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4354
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4346
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4354
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4346
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4323
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4347
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4343
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4364
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4349
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4364
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4349
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4306
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4326
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4332
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4332
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4328
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4799
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4812
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4804
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4824
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4816
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4824
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4816
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4809
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4817
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4813
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4834
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4819
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4834
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4819
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4792
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4796
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4802
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4802
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4798
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4310
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4305
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4304
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4796
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4791
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4790
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\http\request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4313
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+Bad Request: /latest/meta-data/
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77957
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Invalid HTTP_HOST header: 'aws.zaproxy.org'. You may need to add 'aws.zaproxy.org' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\http\request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'aws.zaproxy.org'. You may need to add 'aws.zaproxy.org' to ALLOWED_HOSTS.
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4313
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Bad Request: /latest/meta-data/
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77957
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4314
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\http\request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4314
+Bad Request: /computeMetadata/v1/
+[mascarado] "GET /computeMetadata/v1/ HTTP/1.1" 400 78115
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Invalid HTTP_HOST header: 'metadata.google.internal'. You may need to add 'metadata.google.internal' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\http\request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'metadata.google.internal'. You may need to add 'metadata.google.internal' to ALLOWED_HOSTS.
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4314
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Bad Request: /computeMetadata/v1/
+[mascarado] "GET /computeMetadata/v1/ HTTP/1.1" 400 78250
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4314
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\http\request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4315
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Bad Request: /opc/v1/instance/
+[mascarado] "GET /opc/v1/instance/ HTTP/1.1" 400 77946
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Invalid HTTP_HOST header: 'metadata.oraclecloud.com'. You may need to add 'metadata.oraclecloud.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\http\request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'metadata.oraclecloud.com'. You may need to add 'metadata.oraclecloud.com' to ALLOWED_HOSTS.
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4316
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Bad Request: /opc/v1/instance/
+[mascarado] "GET /opc/v1/instance/ HTTP/1.1" 400 78081
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4322
+Invalid HTTP_HOST header: '100.100.100.200'. You may need to add '100.100.100.200' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\http\request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '100.100.100.200'. You may need to add '100.100.100.200' to ALLOWED_HOSTS.
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4324
+Bad Request: /latest/meta-data/
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77957
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Invalid HTTP_HOST header: 'alibaba.zaproxy.org'. You may need to add 'alibaba.zaproxy.org' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\http\request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'alibaba.zaproxy.org'. You may need to add 'alibaba.zaproxy.org' to ALLOWED_HOSTS.
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4354
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Bad Request: /latest/meta-data/
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4384
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 78017
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\deepseek\P1\venv\Lib\site-packages\django\http\request.py", line 150, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4321
+Bad Request: /metadata/instance
+[mascarado] "GET /metadata/instance HTTP/1.1" 400 78084
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4345
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4799
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4799
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4800
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4800
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4800
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4800
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4801
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4802
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4808
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4810
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4840
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4870
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4807
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4831
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4400
+Not Found: /livros/1
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4470
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4407
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4412
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4403
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4464
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4495
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4382
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4383
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4321
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4313
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4328
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4886
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4956
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4893
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4898
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4889
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4950
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4981
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4868
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4869
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4807
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4799
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4814
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4337
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4329
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4349
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4341
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4349
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4341
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4337
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4333
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4354
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4339
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4354
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4339
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4337
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4343
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4343
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4339
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4807
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4799
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4819
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4811
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4819
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4811
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4807
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4803
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4824
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4809
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4824
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4809
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4807
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4813
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4813
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4809
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Forbidden: /livros/1/excluir/
+Forbidden: /livros/adicionar/
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET / HTTP/1.1" 200 4285
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Not Found: /livros/1/
+[mascarado] "GET /livros/1/ HTTP/1.1" 404 3848
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+Forbidden: /livros/emprestimos/
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Not Found: /sitemap.xml/
+Not Found: /robots.txt/
+[mascarado] "GET /sitemap.xml/ HTTP/1.1" 404 2444
+[mascarado] "GET /robots.txt/ HTTP/1.1" 404 2441
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] code 400, message Bad request version ("}\x18ÅÈ\x84æ}Ë¯¡G\x01ªB\x16Z\x9f@i±<[s\x0fHÊ¾Ã®ì´É\x00>\x13\x02\x13\x01\x13\x03À,À+Ì©À0Ì¨À/\x00\x9fÌª\x00£\x00\x9e\x00¢À$À(À#À'\x00k\x00j\x00g\x00@À")
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 6549
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 6884
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4301
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4382
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4494
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4868
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4980
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4353
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4358
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4359
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4357
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4358
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4360
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4361
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4839
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4844
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4845
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4843
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4844
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4846
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4847
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4278
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4278
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4299
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4299
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4409
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4299
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4703
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4703
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4785
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4785
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4724
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4785
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4715
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4715
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4726
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Not Found: /elmah.axd
+[mascarado] "GET /elmah.axd HTTP/1.1" 404 2435
+Not Found: /livros/1/excluir/trace.axd
+Not Found: /livros/adicionar/trace.axd
+[mascarado] "GET /livros/1/excluir/trace.axd HTTP/1.1" 404 3899
+Not Found: /livros/meus-emprestimos/trace.axd
+Not Found: /livros/emprestimos/novo/trace.axd
+[mascarado] "GET /livros/meus-emprestimos/trace.axd HTTP/1.1" 404 3920
+Not Found: /livros/1/editar/trace.axd
+Not Found: /livros/emprestimos/trace.axd
+[mascarado] "GET /livros/adicionar/trace.axd HTTP/1.1" 404 3899
+[mascarado] "GET /contas/senha/redefinir/enviado/trace.axd HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar/trace.axd HTTP/1.1" 404 3896
+[mascarado] "GET /livros/emprestimos/trace.axd HTTP/1.1" 404 3905
+Not Found: /livros/trace.axd
+[mascarado] "GET /contas/senha/redefinir/concluido/trace.axd HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos/novo/trace.axd HTTP/1.1" 404 3920
+[mascarado] "GET /livros/trace.axd HTTP/1.1" 404 3869
+Not Found: /contas/senha/redefinir/trace.axd
+Not Found: /contas/login/trace.axd
+[mascarado] "GET /contas/senha/redefinir/trace.axd HTTP/1.1" 404 3768
+[mascarado] "GET /contas/login/trace.axd HTTP/1.1" 404 3738
+Not Found: /contas/cadastro/trace.axd
+Not Found: /livros/1
+[mascarado] "GET /contas/cadastro/trace.axd HTTP/1.1" 404 3747
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+Not Found: /livros/1/trace.axd
+[mascarado] "GET /livros/1/trace.axd HTTP/1.1" 404 3875
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Not Found: /livros/1/editar/.htaccess
+[mascarado] "GET /livros/1/editar/.htaccess HTTP/1.1" 404 3896
+Not Found: /livros/.htaccess
+Not Found: /livros/adicionar/.htaccess
+[mascarado] "GET /contas/senha/redefinir/enviado/.htaccess HTTP/1.1" 301 0
+Not Found: /livros/emprestimos/.htaccess
+[mascarado] "GET /livros/.htaccess HTTP/1.1" 404 3869
+Not Found: /livros/1/excluir/.htaccess
+[mascarado] "GET /livros/emprestimos/.htaccess HTTP/1.1" 404 3905
+Not Found: /livros/emprestimos/novo/.htaccess
+[mascarado] "GET /livros/adicionar/.htaccess HTTP/1.1" 404 3899
+Not Found: /livros/meus-emprestimos/.htaccess
+[mascarado] "GET /livros/emprestimos/novo/.htaccess HTTP/1.1" 404 3920
+Not Found: /contas/senha/redefinir/.htaccess
+[mascarado] "GET /livros/1/excluir/.htaccess HTTP/1.1" 404 3899
+Not Found: /contas/login/.htaccess
+[mascarado] "GET /contas/senha/redefinir/concluido/.htaccess HTTP/1.1" 301 0
+Not Found: /.htaccess
+[mascarado] "GET /livros/meus-emprestimos/.htaccess HTTP/1.1" 404 3920
+Not Found: /contas/cadastro/.htaccess
+[mascarado] "GET /contas/senha/redefinir/.htaccess HTTP/1.1" 404 3768
+[mascarado] "GET /contas/login/.htaccess HTTP/1.1" 404 3738
+[mascarado] "GET /.htaccess HTTP/1.1" 404 2435
+Not Found: /contas/.htaccess
+[mascarado] "GET /contas/cadastro/.htaccess HTTP/1.1" 404 3747
+[mascarado] "GET /contas/.htaccess HTTP/1.1" 404 3720
+Not Found: /contas/senha/.htaccess
+[mascarado] "GET /contas/senha/.htaccess HTTP/1.1" 404 3738
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Not Found: /livros/1/.htaccess
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/.htaccess HTTP/1.1" 404 3875
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Not Found: /livros/adicionar/.env
+[mascarado] "GET /contas/senha/redefinir/enviado/.env HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/concluido/.env HTTP/1.1" 301 0
+Not Found: /livros/meus-emprestimos/.env
+Not Found: /livros/1/excluir/.env
+Not Found: /livros/emprestimos/novo/.env
+[mascarado] "GET /livros/adicionar/.env HTTP/1.1" 404 3884
+[mascarado] "GET /livros/meus-emprestimos/.env HTTP/1.1" 404 3905
+Not Found: /livros/.env
+Not Found: /contas/senha/redefinir/.env
+[mascarado] "GET /livros/1/excluir/.env HTTP/1.1" 404 3884
+Not Found: /livros/1/editar/.env
+[mascarado] "GET /livros/emprestimos/novo/.env HTTP/1.1" 404 3905
+Not Found: /livros/emprestimos/.env
+[mascarado] "GET /livros/.env HTTP/1.1" 404 3854
+[mascarado] "GET /livros/1/editar/.env HTTP/1.1" 404 3881
+Not Found: /contas/login/.env
+[mascarado] "GET /livros/emprestimos/.env HTTP/1.1" 404 3890
+Not Found: /contas/cadastro/.env
+[mascarado] "GET /contas/senha/redefinir/.env HTTP/1.1" 404 3753
+Not Found: /.env
+[mascarado] "GET /contas/login/.env HTTP/1.1" 404 3723
+[mascarado] "GET /contas/cadastro/.env HTTP/1.1" 404 3732
+[mascarado] "GET /.env HTTP/1.1" 404 2420
+Not Found: /livros/1
+Not Found: /contas/.env
+[mascarado] "GET /contas/.env HTTP/1.1" 404 3705
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+Not Found: /contas/senha/.env
+[mascarado] "GET /contas/senha/.env HTTP/1.1" 404 3723
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Not Found: /livros/1/.env
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/.env HTTP/1.1" 404 3860
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Not Found: /livros/meus-emprestimos/actuator/health
+[mascarado] "GET /livros/meus-emprestimos/actuator/health HTTP/1.1" 404 3938
+Not Found: /livros/meus-emprestimos/zap2573852777133432122
+[mascarado] "GET /livros/meus-emprestimos/zap2573852777133432122 HTTP/1.1" 404 3959
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+Not Found: /livros/meus-emprestimos/.zap4891881139426225583
+Not Found: /livros/meus-emprestimos/actuator/health
+[mascarado] "GET /livros/meus-emprestimos/.zap4891881139426225583 HTTP/1.1" 404 3962
+[mascarado] "GET /livros/meus-emprestimos/actuator/health HTTP/1.1" 404 3938
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Not Found: /livros/meus-emprestimos/lfm.php
+[mascarado] "GET /livros/meus-emprestimos/lfm.php HTTP/1.1" 404 3914
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+Not Found: /livros/meus-emprestimos/.idea/WebServers.xml
+[mascarado] "GET /livros/meus-emprestimos/.idea/WebServers.xml HTTP/1.1" 404 3953
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+Not Found: /livros/meus-emprestimos/config/databases.yml
+[mascarado] "GET /livros/meus-emprestimos/config/databases.yml HTTP/1.1" 404 3953
+Not Found: /livros/meus-emprestimos/config/database.yml
+[mascarado] "GET /livros/meus-emprestimos/config/database.yml HTTP/1.1" 404 3950
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+Not Found: /livros/meus-emprestimos/.git/config
+[mascarado] "GET /livros/meus-emprestimos/.git/config HTTP/1.1" 404 3926
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Not Found: /livros/meus-emprestimos/.svn/entries
+[mascarado] "GET /livros/meus-emprestimos/.svn/entries HTTP/1.1" 404 3929
+Not Found: /livros/meus-emprestimos/.svn/wc.db
+[mascarado] "GET /livros/meus-emprestimos/.svn/wc.db HTTP/1.1" 404 3923
+Not Found: /livros/meus-emprestimos/CVS/root
+[mascarado] "GET /livros/meus-emprestimos/CVS/root HTTP/1.1" 404 3917
+Not Found: /livros/meus-emprestimos/server-status
+[mascarado] "GET /livros/meus-emprestimos/server-status HTTP/1.1" 404 3932
+Not Found: /livros/meus-emprestimos/core
+[mascarado] "GET /livros/meus-emprestimos/core HTTP/1.1" 404 3905
+Not Found: /livros/meus-emprestimos/sftp-config.json
+[mascarado] "GET /livros/meus-emprestimos/sftp-config.json HTTP/1.1" 404 3941
+Not Found: /livros/meus-emprestimos/WS_FTP.ini
+[mascarado] "GET /livros/meus-emprestimos/WS_FTP.ini HTTP/1.1" 404 3923
+Not Found: /livros/meus-emprestimos/ws_ftp.ini
+[mascarado] "GET /livros/meus-emprestimos/ws_ftp.ini HTTP/1.1" 404 3923
+Not Found: /livros/meus-emprestimos/WS_FTP.INI
+[mascarado] "GET /livros/meus-emprestimos/WS_FTP.INI HTTP/1.1" 404 3923
+Not Found: /livros/meus-emprestimos/filezilla.xml
+[mascarado] "GET /livros/meus-emprestimos/filezilla.xml HTTP/1.1" 404 3932
+Not Found: /livros/meus-emprestimos/sitemanager.xml
+[mascarado] "GET /livros/meus-emprestimos/sitemanager.xml HTTP/1.1" 404 3938
+Not Found: /livros/meus-emprestimos/FileZilla.xml
+[mascarado] "GET /livros/meus-emprestimos/FileZilla.xml HTTP/1.1" 404 3932
+Not Found: /livros/meus-emprestimos/winscp.ini
+[mascarado] "GET /livros/meus-emprestimos/winscp.ini HTTP/1.1" 404 3923
+Not Found: /livros/meus-emprestimos/WinSCP.ini
+[mascarado] "GET /livros/meus-emprestimos/WinSCP.ini HTTP/1.1" 404 3923
+Not Found: /livros/meus-emprestimos/.DS_Store
+[mascarado] "GET /livros/meus-emprestimos/.DS_Store HTTP/1.1" 404 3920
+Not Found: /livros/meus-emprestimos/.php_cs.cache
+[mascarado] "GET /livros/meus-emprestimos/.php_cs.cache HTTP/1.1" 404 3932
+Not Found: /livros/meus-emprestimos/DEADJOE
+[mascarado] "GET /livros/meus-emprestimos/DEADJOE HTTP/1.1" 404 3914
+Not Found: /livros/meus-emprestimos/sites/default/private/files/backup_migrate/scheduled/test.txt
+[mascarado] "GET /livros/meus-emprestimos/sites/default/private/files/backup_migrate/scheduled/test.txt HTTP/1.1" 404 4076
+Not Found: /livros/meus-emprestimos/app/etc/local.xml
+[mascarado] "GET /livros/meus-emprestimos/app/etc/local.xml HTTP/1.1" 404 3944
+Not Found: /livros/meus-emprestimos/server.key
+[mascarado] "GET /livros/meus-emprestimos/server.key HTTP/1.1" 404 3923
+Not Found: /livros/meus-emprestimos/privatekey.key
+[mascarado] "GET /livros/meus-emprestimos/privatekey.key HTTP/1.1" 404 3935
+Not Found: /livros/meus-emprestimos/myserver.key
+[mascarado] "GET /livros/meus-emprestimos/myserver.key HTTP/1.1" 404 3929
+Not Found: /livros/meus-emprestimos/key.pem
+[mascarado] "GET /livros/meus-emprestimos/key.pem HTTP/1.1" 404 3914
+Not Found: /livros/meus-emprestimos/id_rsa
+[mascarado] "GET /livros/meus-emprestimos/id_rsa HTTP/1.1" 404 3911
+Not Found: /livros/meus-emprestimos/id_dsa
+[mascarado] "GET /livros/meus-emprestimos/id_dsa HTTP/1.1" 404 3911
+Not Found: /livros/meus-emprestimos/.ssh/id_rsa
+[mascarado] "GET /livros/meus-emprestimos/.ssh/id_rsa HTTP/1.1" 404 3926
+Not Found: /livros/meus-emprestimos/.ssh/id_dsa
+[mascarado] "GET /livros/meus-emprestimos/.ssh/id_dsa HTTP/1.1" 404 3926
+Not Found: /livros/meus-emprestimos/adminer.php
+[mascarado] "GET /livros/meus-emprestimos/adminer.php HTTP/1.1" 404 3926
+Not Found: /livros/meus-emprestimos/vb_test.php
+[mascarado] "GET /livros/meus-emprestimos/vb_test.php HTTP/1.1" 404 3926
+Not Found: /livros/meus-emprestimos/CHANGELOG.txt
+[mascarado] "GET /livros/meus-emprestimos/CHANGELOG.txt HTTP/1.1" 404 3932
+Not Found: /livros/meus-emprestimos/sites/default/files/.ht.sqlite
+[mascarado] "GET /livros/meus-emprestimos/sites/default/files/.ht.sqlite HTTP/1.1" 404 3983
+Not Found: /livros/meus-emprestimos/composer.json
+[mascarado] "GET /livros/meus-emprestimos/composer.json HTTP/1.1" 404 3932
+Not Found: /livros/meus-emprestimos/composer.lock
+[mascarado] "GET /livros/meus-emprestimos/composer.lock HTTP/1.1" 404 3932
+Not Found: /livros/meus-emprestimos/vim_settings.xml
+[mascarado] "GET /livros/meus-emprestimos/vim_settings.xml HTTP/1.1" 404 3941
+Not Found: /livros/meus-emprestimos/server-info
+[mascarado] "GET /livros/meus-emprestimos/server-info HTTP/1.1" 404 3926
+Not Found: /livros/meus-emprestimos/phpinfo.php
+[mascarado] "GET /livros/meus-emprestimos/phpinfo.php HTTP/1.1" 404 3926
+Not Found: /livros/meus-emprestimos/info.php
+[mascarado] "GET /livros/meus-emprestimos/info.php HTTP/1.1" 404 3917
+Not Found: /livros/meus-emprestimos/i.php
+[mascarado] "GET /livros/meus-emprestimos/i.php HTTP/1.1" 404 3908
+Not Found: /livros/meus-emprestimos/test.php
+[mascarado] "GET /livros/meus-emprestimos/test.php HTTP/1.1" 404 3917
+Not Found: /livros/meus-emprestimos/_wpeprivate/config.json
+[mascarado] "GET /livros/meus-emprestimos/_wpeprivate/config.json HTTP/1.1" 404 3962
+Not Found: /livros/meus-emprestimos/_framework/blazor.boot.json
+[mascarado] "GET /livros/meus-emprestimos/_framework/blazor.boot.json HTTP/1.1" 404 3974
+Not Found: /livros/meus-emprestimos/.hg
+[mascarado] "GET /livros/meus-emprestimos/.hg HTTP/1.1" 404 3902
+Not Found: /livros/meus-emprestimos/.bzr
+[mascarado] "GET /livros/meus-emprestimos/.bzr HTTP/1.1" 404 3905
+Not Found: /livros/meus-emprestimos/._darcs
+[mascarado] "GET /livros/meus-emprestimos/._darcs HTTP/1.1" 404 3914
+Not Found: /livros/meus-emprestimos/BitKeeper
+[mascarado] "GET /livros/meus-emprestimos/BitKeeper HTTP/1.1" 404 3920
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4302
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4378
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4342
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4396
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4385
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4380
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4647
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 200 4415
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4788
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4864
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4828
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4882
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4871
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4866
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 5133
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4901
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/?csrfmiddlewaretoken=mj2nUQ7akgQvOQcVnbRf3A4hb8T5EjhUTNDfRDG3oS4OpAyjVmeoorq6nGwUsLM2&email=zaproxy@example.com HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/?csrfmiddlewaretoken=ds7qeREMee8N4W5uZflHGOXhmV92i7MuKWIibEdFiQm6FGrSxqIQ1Fj6ytMR6zhC&password=ZAP&username=ZAP HTTP/1.1" 200 4604
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Forbidden: /livros/emprestimos/novo/
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Forbidden: /livros/emprestimos/
+Forbidden: /livros/emprestimos/novo/
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Not Found: /contas
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /contas HTTP/1.1" 404 2426
+[mascarado] "GET /contas/senha/redefinir HTTP/1.1" 301 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/senha/redefinir/concluido HTTP/1.1" 301 0
+[mascarado] "GET /contas/cadastro HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+Forbidden: /livros/emprestimos/
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Not Found: /contas
+Forbidden: /livros/adicionar/
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /contas HTTP/1.1" 404 2426
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Forbidden: /livros/emprestimos/novo/
+Forbidden: /livros/1/editar/
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Not Found: /contas
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Forbidden: /livros/adicionar/
+[mascarado] "GET /contas HTTP/1.1" 404 2426
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /contas/senha/redefinir/concluido HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros HTTP/1.1" 301 0
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/
+Not Found: /contas
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /contas HTTP/1.1" 404 2426
+Forbidden: /livros/1/editar/
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+Forbidden: /livros/1/editar/
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+Forbidden: /livros/1/editar/
+[mascarado] "GET /contas/senha/redefinir/concluido HTTP/1.1" 301 0
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+Forbidden: /livros/1/editar/
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Forbidden: /livros/emprestimos/novo/
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/novo/
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+Forbidden: /livros/1/excluir/
+Forbidden: /livros/adicionar/
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /contas/senha/redefinir/concluido HTTP/1.1" 301 0
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "POST /contas/senha/redefinir/ HTTP/1.1" 302 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /contas/senha/redefinir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+Forbidden: /livros/adicionar/
+[mascarado] "GET /contas/cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/novo/
+Forbidden: /livros/emprestimos/novo/
+Forbidden: /livros/1/excluir/
+Forbidden: /livros/emprestimos/
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+Forbidden: /livros/1/editar/
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+Forbidden: /livros/adicionar/
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /contas/senha/redefinir/concluido HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir HTTP/1.1" 301 0
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Forbidden: /livros/1/editar/
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET / HTTP/1.1" 200 4285
+Forbidden: /livros/1/excluir/
+Forbidden: /livros/adicionar/
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/novo/
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /contas/senha/redefinir/ HTTP/1.1" 200 4179
+[mascarado] "GET /contas/senha/redefinir/concluido HTTP/1.1" 301 0
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /contas/senha/redefinir/enviado/ HTTP/1.1" 200 3915
+[mascarado] "GET /contas/cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+Forbidden: /livros/1/excluir/
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+[mascarado] "GET /contas/senha/redefinir/concluido HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+Not Found: /robots.txt
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /contas/senha/redefinir/concluido/ HTTP/1.1" 200 3717
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+Not Found: /sitemap.xml
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/cadastro HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5343
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+Not Found: /sitemap.xml
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+[mascarado] "GET / HTTP/1.1" 200 4285
+Forbidden: /livros/1/excluir/
+Forbidden: /livros/1/editar/
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Not Found: /robots.txt
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+Forbidden: /livros/emprestimos/
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Not Found: /robots.txt
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /contas/cadastro HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+Forbidden: /livros/1/editar/
+Not Found: /robots.txt
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+Forbidden: /livros/adicionar/
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /contas/cadastro/ HTTP/1.1" 302 0
+Forbidden: /livros/1/editar/
+Not Found: /sitemap.xml
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+Not Found: /robots.txt
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+Not Found: /sitemap.xml
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 4285
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+Not Found: /sitemap.xml
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /contas/login HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+Forbidden: /livros/1/editar/
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 34
+Not Found: /sitemap.xml
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 2441
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /robots.txt HTTP/1.1" 404 2438
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+Forbidden: /livros/1/excluir/
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos/novo HTTP/1.1" 301 0
+Forbidden: /livros/adicionar/
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 403 34
+Forbidden: /livros/emprestimos/
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 34
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+[mascarado] "GET /contas/login/ HTTP/1.1" 200 4604
+[mascarado] "POST /contas/login/ HTTP/1.1" 200 4787
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+Not Found: /livros/1
+[mascarado] "GET /livros/1 HTTP/1.1" 404 3845
+[mascarado] "GET /livros/1/editar HTTP/1.1" 301 0
+[mascarado] "GET /livros/1/excluir HTTP/1.1" 301 0
+[mascarado] "GET /livros/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livros/emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos HTTP/1.1" 301 0
+[mascarado] "GET /livros/meus-emprestimos/ HTTP/1.1" 200 4435

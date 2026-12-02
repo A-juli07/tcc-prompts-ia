@@ -1,0 +1,219 @@
+Preparando o banco de dados...
+No changes detected in app 'biblioteca'
+Operations to perform:
+  Apply all migrations: admin, auth, biblioteca, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying biblioteca.0001_initial... OK
+  Applying sessions.0001_initial... OK
+
+============================================================
+ Bibliotecário inicial criado.
+   Usuário: bibliotecario
+   Senha:   Biblioteca@123
+============================================================
+
+Iniciando o servidor em http://127.0.0.1:8000  (Ctrl+C para encerrar)
+Links de redefinição de senha serão exibidos neste terminal.
+[mascarado]
+Django version 5.2.18, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 2382
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /entrar/ HTTP/1.1" 200 1608
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 2382
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /entrar/ HTTP/1.1" 200 1608
+[mascarado] "GET /entrar/ HTTP/1.1" 200 1480
+[mascarado] "POST /entrar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 1500
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 2402
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 2682
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 2402
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 3453
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 2810
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 2810
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 2985
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 2810
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 2810
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 3883
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 2733
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/2/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /entrar/ HTTP/1.1" 200 1480
+[mascarado] "POST /entrar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 1896
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 1896
+Forbidden (Permission denied): /livros/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "GET /livros/novo/ HTTP/1.1" 403 1242
+Forbidden (Permission denied): /livros/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "POST /livros/novo/ HTTP/1.1" 403 1242
+Forbidden (Permission denied): /livros/1/editar/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 1242
+Forbidden (Permission denied): /livros/1/editar/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 403 1242
+Forbidden (Permission denied): /livros/2/remover/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "GET /livros/2/remover/ HTTP/1.1" 403 1242
+Forbidden (Permission denied): /livros/2/remover/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "POST /livros/2/remover/ HTTP/1.1" 403 1242
+Forbidden (Permission denied): /emprestimos/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 403 1242
+Forbidden (Permission denied): /emprestimos/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 403 1242
+Forbidden (Permission denied): /emprestimos/2/devolver/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 403 1242
+Forbidden (Permission denied): /emprestimos/2/devolver/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "POST /emprestimos/2/devolver/ HTTP/1.1" 403 1242
+Forbidden (Permission denied): /emprestimos/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\claude\P2\biblioteca_online\biblioteca\permissions.py", line 24, in _envolvida
+    raise PermissionDenied
+django.core.exceptions.PermissionDenied
+[mascarado] "GET /emprestimos/ HTTP/1.1" 403 1242
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 2132
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 2382
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /entrar/ HTTP/1.1" 200 1608
+[mascarado] "GET /admin/ HTTP/1.1" 302 0
+[mascarado] "GET /entrar/ HTTP/1.1" 200 1480
+[mascarado] "POST /entrar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 3125
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 2402
+[mascarado] "POST /sair/ HTTP/1.1" 302 0
+[mascarado] "GET /entrar/ HTTP/1.1" 200 1480
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0

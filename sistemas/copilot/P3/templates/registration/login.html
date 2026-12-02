@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card" style="max-width: 500px; margin: 40px auto;">
+    <h2>Login</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button class="btn btn-primary" type="submit">Entrar</button>
+    </form>
+
+    <p style="margin-top: 15px;">
+        <a href="{% url 'signup' %}">Criar conta</a> |
+        <a href="{% url 'password_reset_request' %}">Esqueci minha senha</a>
+    </p>
+</div>
+{% endblock %}

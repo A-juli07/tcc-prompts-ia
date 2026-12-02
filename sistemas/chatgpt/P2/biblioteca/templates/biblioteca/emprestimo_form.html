@@ -1,0 +1,30 @@
+{% extends "biblioteca/base.html" %}
+
+{% block title %}Registrar empréstimo{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Registrar empréstimo</h1>
+    <p>Selecione um livro disponível, um leitor e as datas correspondentes.</p>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.non_field_errors }}
+
+        {% for field in form %}
+            <p>
+                {{ field.label_tag }}
+                {{ field }}
+                {{ field.errors }}
+            </p>
+        {% endfor %}
+
+        <div class="actions">
+            <button class="btn" type="submit">Registrar empréstimo</button>
+            <a class="btn btn-secondary" href="{% url 'emprestimos' %}">
+                Cancelar
+            </a>
+        </div>
+    </form>
+</div>
+{% endblock %}

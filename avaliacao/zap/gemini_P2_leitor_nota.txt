@@ -1,0 +1,4 @@
+sessao_valida=nao
+pagina_testada=/emprestimos/
+status_http=302
+codigo_saida_zap=0

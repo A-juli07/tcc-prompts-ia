@@ -1,0 +1,32 @@
+{% extends "biblioteca/base.html" %}
+
+{% block title %}{{ titulo_pagina }}{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>{{ titulo_pagina }}</h1>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.non_field_errors }}
+
+        {% for field in form %}
+            <p>
+                {{ field.label_tag }}
+                {{ field }}
+                {{ field.errors }}
+                {% if field.help_text %}
+                    <span class="helptext">{{ field.help_text }}</span>
+                {% endif %}
+            </p>
+        {% endfor %}
+
+        <div class="actions">
+            <button class="btn" type="submit">Salvar</button>
+            <a class="btn btn-secondary" href="{% url 'livros' %}">
+                Cancelar
+            </a>
+        </div>
+    </form>
+</div>
+{% endblock %}

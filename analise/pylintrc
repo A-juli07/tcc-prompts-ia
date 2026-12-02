@@ -1,0 +1,6 @@
+# Configuração única do Pylint para os 15 sistemas (Seção 4.7.3 do TCC).
+# Regras padrão do Pylint 4.1.3, acrescidas apenas do plugin pylint-django.
+[MAIN]
+load-plugins=pylint_django
+ignore=migrations,venv
+recursive=yes

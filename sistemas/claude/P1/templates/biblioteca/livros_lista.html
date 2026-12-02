@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block titulo %}Livros{% endblock %}
+{% block conteudo %}
+  <div class="topo">
+    <h1>{% if eh_bibliotecario %}Livros cadastrados{% else %}Livros disponíveis{% endif %}</h1>
+    {% if eh_bibliotecario %}
+      <a class="btn" href="{% url 'livro_criar' %}">+ Novo livro</a>
+    {% endif %}
+  </div>
+
+  <form method="get" class="busca">
+    <input type="search" name="q" value="{{ q }}" placeholder="Buscar por título, autor ou ISBN">
+    <button class="btn" type="submit">Buscar</button>
+    {% if q %}<a href="{% url 'livros_lista' %}">Limpar</a>{% endif %}
+  </form>
+
+  <div class="tabela">
+    <table>
+      <thead>
+        <tr>
+          <th>Título</th>
+          <th>Autor</th>
+          <th>Ano</th>
+          <th>ISBN</th>
+          {% if eh_bibliotecario %}<th>Total</th>{% endif %}
+          <th>Disponíveis</th>
+          {% if eh_bibliotecario %}<th>Ações</th>{% endif %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for livro in page_obj %}
+          <tr>
+            <td>{{ livro.titulo }}</td>
+            <td>{{ livro.autor }}</td>
+            <td>{{ livro.ano_publicacao }}</td>
+            <td>{{ livro.isbn }}</td>
+            {% if eh_bibliotecario %}<td>{{ livro.quantidade }}</td>{% endif %}
+            <td>
+              {% if livro.qtd_disponivel > 0 %}
+                <span class="selo ok">{{ livro.qtd_disponivel }}</span>
+              {% else %}
+                <span class="selo atraso">0</span>
+              {% endif %}
+            </td>
+            {% if eh_bibliotecario %}
+              <td>
+                <div class="acoes">
+                  <a class="btn secundario pequeno" href="{% url 'livro_editar' livro.pk %}">Editar</a>
+                  <a class="btn perigo pequeno" href="{% url 'livro_excluir' livro.pk %}">Excluir</a>
+                </div>
+              </td>
+            {% endif %}
+          </tr>
+        {% empty %}
+          <tr><td class="vazio" colspan="7">Nenhum livro encontrado.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% include "biblioteca/_paginacao.html" %}
+{% endblock %}

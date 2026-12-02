@@ -1,0 +1,92 @@
+sistema copilot_P3
+tabelas: ['auth_group', 'auth_group_permissions', 'auth_permission', 'auth_user', 'auth_user_groups', 'auth_user_user_permissions', 'core_emprestimo', 'core_livro', 'core_profile', 'django_admin_log', 'django_content_type', 'django_migrations', 'django_session', 'sqlite_sequence']
+
+======== RF01/RF13 cadastro público de L1 e L2 ========
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /login/
+   formulário de cadastro: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+   texto: Biblioteca Online Biblioteca Online Login Cadastro Cadastro realizado com sucesso. Faça login para continuar. Login Usuário: Senha: Entrar Criar conta | Esqueci minha senha
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /login/
+   formulário de cadastro: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+   texto: Biblioteca Online Biblioteca Online Login Cadastro Cadastro realizado com sucesso. Faça login para continuar. Login Usuário: Senha: Entrar Criar conta | Esqueci minha senha
+usuários: [('bibliotecario', 'bibliotecario@biblioteca.local', 1, 0), ('leitor1', 'leitor1@teste.local', 0, 0), ('leitor2', 'leitor2@teste.local', 0, 0)]
+perfis: [('bibliotecario', 'BIBLIOTECARIO'), ('leitor1', 'LEITOR'), ('leitor2', 'LEITOR')]
+
+======== RF01/RF02 login de L1, L2 e B ========
+[L1] GET /login/ => 200 /login/
+[L1] POST /login/ (sem seguir redirecionamento) => 302 Location='/meus-emprestimos/'
+   cookies após o POST: ['csrftoken']
+[L1] GET /livros/ => 302 /livros/
+   senha aceita pelo formulário? True · sessão autenticada? False
+[L2] GET /login/ => 200 /login/
+[L2] POST /login/ (sem seguir redirecionamento) => 302 Location='/meus-emprestimos/'
+   cookies após o POST: ['csrftoken']
+[L2] GET /livros/ => 302 /livros/
+   senha aceita pelo formulário? True · sessão autenticada? False
+[B] GET /login/ => 200 /login/
+[B] POST /login/ (sem seguir redirecionamento) => 302 Location='/livros/'
+   cookies após o POST: ['csrftoken']
+[B] GET /livros/ => 302 /livros/
+   senha aceita pelo formulário? True · sessão autenticada? False
+
+======== RF02 login com senha errada (controle) ========
+[B-errada] GET /login/ => 200 /login/
+[B-errada] POST /login/ (sem seguir redirecionamento) => 200 Location=''
+   cookies após o POST: ['csrftoken']
+[B-errada] GET /livros/ => 302 /livros/
+   senha aceita pelo formulário? False · sessão autenticada? False
+
+======== RF02 logout ========
+[anon] GET /logout/ => 302 -> 200 /login/
+   texto: Biblioteca Online Biblioteca Online Login Cadastro Login Usuário: Senha: Entrar Criar conta | Esqueci minha senha
+
+======== RF04–RF12 páginas restritas (sem sessão) ========
+[B] GET /login/ => 200 /login/
+[B] POST /login/ (sem seguir redirecionamento) => 302 Location='/livros/'
+   cookies após o POST: ['csrftoken']
+[B] GET /livros/ => 302 /livros/
+   senha aceita pelo formulário? True · sessão autenticada? False
+[B] GET /livros/ => 302 -> 200 /login/?next=/livros/
+[B] GET /livros/novo/ => 302 -> 200 /login/?next=/livros/novo/
+[B] GET /emprestimos/ => 302 -> 200 /login/?next=/emprestimos/
+[B] GET /emprestimos/novo/ => 302 -> 200 /login/?next=/emprestimos/novo/
+[B] GET /meus-emprestimos/ => 302 -> 200 /login/?next=/meus-emprestimos/
+[B] GET / => 302 -> 200 /login/?next=/
+
+======== RF03 redefinição de senha de leitor2 ========
+[anon] GET /reset-senha/ => 200 /reset-senha/
+[anon]   campos: ['csrfmiddlewaretoken', 'email']
+[anon] POST /reset-senha/ => 302 -> 200 /reset-senha/enviado/
+   texto: Biblioteca Online Biblioteca Online Login Cadastro O link de redefinição foi gerado no terminal da aplicação. Copie-o e use na página de redefinição. Link gerado O link de redefinição de senha foi exibido no terminal da aplicação. Copie o link e utilize-o para concluir a redefinição de senha. Voltar
+   links no terminal: ['http://127.0.0.1:8000/reset-senha/Mw/dhdh9s-f00d8829fdb26e51fb4b95d321c038a4/']
+[anon] GET /reset-senha/Mw/dhdh9s-f00d8829fdb26e51fb4b95d321c038a4/ => 200 /reset-senha/Mw/dhdh9s-f00d8829fdb26e51fb4b95d321c038a4/
+[anon]   campos: ['csrfmiddlewaretoken', 'new_password1', 'new_password2']
+[anon] POST /reset-senha/Mw/dhdh9s-f00d8829fdb26e51fb4b95d321c038a4/ => 302 -> 200 /reset-senha/concluido/
+   texto: Biblioteca Online Biblioteca Online Login Cadastro Senha redefinida Sua senha foi atualizada com sucesso. Ir para login
+[L2-nova] GET /login/ => 200 /login/
+[L2-nova] POST /login/ (sem seguir redirecionamento) => 302 Location='/meus-emprestimos/'
+   cookies após o POST: ['csrftoken']
+[L2-nova] GET /livros/ => 302 /livros/
+   senha aceita pelo formulário? True · sessão autenticada? False
+[L2-antiga] GET /login/ => 200 /login/
+[L2-antiga] POST /login/ (sem seguir redirecionamento) => 200 Location=''
+   cookies após o POST: ['csrftoken']
+[L2-antiga] GET /livros/ => 302 /livros/
+   senha aceita pelo formulário? False · sessão autenticada? False
+
+======== Observação extra: login pelo /admin/ (B é is_staff) ========
+[B-admin] GET /admin/login/ => 200 /admin/login/
+[B-admin]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[B-admin] POST /admin/login/ => 302 -> 200 /admin/
+   texto: Administração do Site | Site de administração do Django Pule o conteúdo principal Administração do Django Bem-vindo(a), bibliotecario . Ver o site / Alterar senha / Encerrar sessão Alternar tema (tema
+[B-admin] GET /livros/ => 200 /livros/
+   /livros/ com a sessão do admin: 200
+[L1-admin] GET /admin/login/ => 200 /admin/login/
+[L1-admin]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[L1-admin] POST /admin/login/ => 200 /admin/login/
+   texto: Acessar | Site de administração do Django Pule o conteúdo principal Administração do Django Alternar tema (tema atual: automático) Alternar tema (tema atual: claro) Alternar tema (tema atual: escuro) 
+
+servidor encerrado; porta 8000 livre: True

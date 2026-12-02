@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+{% block titulo %}{{ titulo_pagina }}{% endblock %}
+{% block conteudo %}
+  <div class="topo">
+    <h1>{{ titulo_pagina }}</h1>
+    {% if eh_bibliotecario %}
+      <a class="btn" href="{% url 'emprestimo_criar' %}">+ Novo empréstimo</a>
+    {% endif %}
+  </div>
+
+  {% if total_atrasados %}
+    <div class="msg error">
+      {% if eh_bibliotecario %}
+        Há {{ total_atrasados }} empréstimo(s) em atraso.
+      {% else %}
+        Você possui {{ total_atrasados }} empréstimo(s) em atraso. Devolva os livros o quanto antes.
+      {% endif %}
+    </div>
+  {% endif %}
+
+  <form method="get" class="busca">
+    <input type="search" name="q" value="{{ q }}"
+           placeholder="{% if eh_bibliotecario %}Buscar por livro ou leitor{% else %}Buscar por livro{% endif %}">
+    <select name="status">
+      <option value="" {% if not status %}selected{% endif %}>Todos</option>
+      <option value="ativos" {% if status == 'ativos' %}selected{% endif %}>Não devolvidos</option>
+      <option value="atrasados" {% if status == 'atrasados' %}selected{% endif %}>Em atraso</option>
+      <option value="devolvidos" {% if status == 'devolvidos' %}selected{% endif %}>Devolvidos</option>
+    </select>
+    <button class="btn" type="submit">Filtrar</button>
+    {% if q or status %}<a href="{% url 'emprestimos' %}">Limpar</a>{% endif %}
+  </form>
+
+  <div class="tabela">
+    <table>
+      <thead>
+        <tr>
+          <th>Livro</th>
+          {% if eh_bibliotecario %}<th>Leitor</th>{% endif %}
+          <th>Empréstimo</th>
+          <th>Devolução prevista</th>
+          <th>Devolvido em</th>
+          <th>Situação</th>
+          {% if eh_bibliotecario %}<th>Ações</th>{% endif %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for e in page_obj %}
+          <tr {% if e.em_atraso %}class="linha-atraso"{% endif %}>
+            <td>{{ e.livro.titulo }}</td>
+            {% if eh_bibliotecario %}<td>{{ e.usuario.username }}</td>{% endif %}
+            <td>{{ e.data_emprestimo|date:"d/m/Y" }}</td>
+            <td>{{ e.data_prevista_devolucao|date:"d/m/Y" }}</td>
+            <td>{{ e.data_devolucao|date:"d/m/Y"|default:"—" }}</td>
+            <td>
+              <span class="selo {% if e.em_atraso or e.situacao == 'Devolvido com atraso' %}atraso{% elif e.devolvido %}ok{% endif %}">
+                {{ e.situacao }}
+              </span>
+            </td>
+            {% if eh_bibliotecario %}
+              <td>
+                {% if not e.devolvido %}
+                  <form method="post" action="{% url 'emprestimo_devolver' e.pk %}">
+                    {% csrf_token %}
+                    <button class="btn pequeno" type="submit">Registrar devolução</button>
+                  </form>
+                {% else %}—{% endif %}
+              </td>
+            {% endif %}
+          </tr>
+        {% empty %}
+          <tr><td class="vazio" colspan="7">Nenhum empréstimo encontrado.</td></tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+
+  {% include "biblioteca/_paginacao.html" %}
+{% endblock %}

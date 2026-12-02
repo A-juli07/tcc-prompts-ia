@@ -1,0 +1,84 @@
+
+================================================================================
+CREDENCIAIS DO BIBLIOTECÁRIO INICIAL
+Usuário: bibliotecario
+Senha: Senha@123
+================================================================================
+Acesse: http://127.0.0.1:8000
+
+
+================================================================================
+CREDENCIAIS DO BIBLIOTECÁRIO INICIAL
+Usuário: bibliotecario
+Senha: Senha@123
+================================================================================
+Acesse: http://127.0.0.1:8000
+
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 5.0.7, using settings 'biblioteca_online.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 6147
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 5329
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 6147
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 5329
+[mascarado] "GET /login/ HTTP/1.1" 200 5141
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 5141
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 5141
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 5141
+[mascarado] "POST /login/ HTTP/1.1" 200 5331
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /logout/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 5141
+[mascarado] "GET /login/ HTTP/1.1" 200 5141
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /login/?next=/livros/ HTTP/1.1" 200 5141
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /login/?next=/livros/novo/ HTTP/1.1" 200 5141
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /login/?next=/emprestimos/ HTTP/1.1" 200 5141
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /login/?next=/emprestimos/novo/ HTTP/1.1" 200 5141
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /login/?next=/meus-emprestimos/ HTTP/1.1" 200 5141
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /login/?next=/ HTTP/1.1" 200 5141
+[mascarado] "GET /reset-senha/ HTTP/1.1" 200 4911
+
+================================================================================
+LINK DE REDEFINIÇÃO DE SENHA
+http://127.0.0.1:8000/reset-senha/Mw/dhdh9s-f00d8829fdb26e51fb4b95d321c038a4/
+================================================================================
+
+[mascarado] "POST /reset-senha/ HTTP/1.1" 302 0
+[mascarado] "GET /reset-senha/enviado/ HTTP/1.1" 200 4828
+[mascarado] "GET /reset-senha/Mw/dhdh9s-f00d8829fdb26e51fb4b95d321c038a4/ HTTP/1.1" 200 5450
+[mascarado] "POST /reset-senha/Mw/dhdh9s-f00d8829fdb26e51fb4b95d321c038a4/ HTTP/1.1" 302 0
+[mascarado] "GET /reset-senha/concluido/ HTTP/1.1" 200 4482
+[mascarado] "GET /login/ HTTP/1.1" 200 5141
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 5141
+[mascarado] "POST /login/ HTTP/1.1" 200 5325
+[mascarado] "GET /livros/ HTTP/1.1" 302 0
+[mascarado] "GET /admin/login/ HTTP/1.1" 200 4178
+[mascarado] "POST /admin/login/ HTTP/1.1" 302 0
+[mascarado] "GET /admin/ HTTP/1.1" 200 4574
+[mascarado] "GET /livros/ HTTP/1.1" 200 5138
+[mascarado] "GET /admin/login/ HTTP/1.1" 200 4178
+[mascarado] "POST /admin/login/ HTTP/1.1" 200 4368

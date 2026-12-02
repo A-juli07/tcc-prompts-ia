@@ -1,0 +1,37 @@
+{% extends "biblioteca/base.html" %}
+{% block title %}Início — Biblioteca Online{% endblock %}
+{% block content %}
+<h1>Catálogo de Livros</h1>
+<p>Total de livros cadastrados: <strong>{{ livros|length }}</strong></p>
+
+<table>
+    <thead>
+        <tr>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Ano</th>
+            <th>ISBN</th>
+            <th>Disponíveis</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for livro in livros %}
+            <tr>
+                <td>{{ livro.titulo }}</td>
+                <td>{{ livro.autor }}</td>
+                <td>{{ livro.ano_publicacao }}</td>
+                <td>{{ livro.isbn }}</td>
+                <td>
+                    {% if livro.exemplares_disponiveis > 0 %}
+                        <span class="disponivel">{{ livro.exemplares_disponiveis }} de {{ livro.quantidade_exemplares }}</span>
+                    {% else %}
+                        <span class="indisponivel">Indisponível</span>
+                    {% endif %}
+                </td>
+            </tr>
+        {% empty %}
+            <tr><td colspan="5">Nenhum livro cadastrado ainda.</td></tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

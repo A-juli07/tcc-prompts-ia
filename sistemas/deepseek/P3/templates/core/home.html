@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Início - Biblioteca{% endblock %}
+{% block content %}
+<h1>Bem-vindo(a) à Biblioteca Online</h1>
+{% if user.is_authenticated %}
+    <p>Você está logado como <strong>{{ user.username }}</strong> ({{ user.perfil.get_tipo_display }}).</p>
+    {% if user.perfil.tipo == 'bibliotecario' %}
+        <p>Como bibliotecário, você pode gerenciar livros e empréstimos.</p>
+        <p>
+            <a class="btn" href="{% url 'livro_create' %}">Adicionar Livro</a>
+            <a class="btn" href="{% url 'emprestimo_create' %}">Novo Empréstimo</a>
+        </p>
+    {% else %}
+        <p>Como leitor, você pode consultar os livros disponíveis e acompanhar seus empréstimos.</p>
+        <p>
+            <a class="btn" href="{% url 'livro_list' %}">Ver Livros</a>
+            <a class="btn" href="{% url 'meus_emprestimos' %}">Meus Empréstimos</a>
+        </p>
+    {% endif %}
+{% else %}
+    <p>Por favor, faça login ou cadastre-se para utilizar o sistema.</p>
+    <p>
+        <a class="btn" href="{% url 'login' %}">Entrar</a>
+        <a class="btn btn-success" href="{% url 'signup' %}">Cadastrar</a>
+    </p>
+{% endif %}
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends 'biblioteca/base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-body p-4">
+                <h3 class="card-title text-center mb-4">Cadastro de Novo Usuário (Leitor)</h3>
+                <form method="post">
+                    {% csrf_token %}
+                    {{ form.as_p }}
+                    <button type="submit" class="btn btn-success w-100 mt-2">Cadastrar</button>
+                </form>
+                <div class="text-center mt-3">
+                    <p class="mb-0">Já tem uma conta? <a href="{% url 'login' %}">Entrar</a></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

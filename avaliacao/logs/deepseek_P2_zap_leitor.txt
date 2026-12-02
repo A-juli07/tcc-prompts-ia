@@ -1,0 +1,40 @@
+sistema deepseek_P2 · perfil leitor
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[B] POST /login/ => 302 -> 200 /
+[B] GET /livros/novo/ => 200 /livros/novo/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+[B] POST /livros/novo/ => 302 -> 200 /livros/
+[B] GET /livros/novo/ => 200 /livros/novo/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+[B] POST /livros/novo/ => 302 -> 200 /livros/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /emprestimos/novo/ => 302 -> 200 /emprestimos/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /emprestimos/novo/ => 302 -> 200 /emprestimos/
+usuários: ([('admin', 1, 1), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('admin', 'bibliotecario'), ('leitor1', 'leitor'), ('leitor2', 'leitor')])
+livros: [(1, 'Livro A', 'Autor Ficticio A', 2001, '9780000000011', 2, '[mascarado]', '[mascarado]'), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1, '[mascarado]', '[mascarado]')]
+empréstimos: [(1, '2026-11-02', '2026-11-16', None, 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-02', '2026-11-23', None, 1, 3, 'Livro A', 'leitor2')]
+[leitor] GET /login/ => 200 /login/
+[leitor]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[leitor] POST /login/ => 302 -> 200 /
+[leitor] GET / => 200 /
+sessão antes da varredura: GET /meus-emprestimos/ => 200
+plano: C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap\planos\deepseek_P2_leitor.yaml
+ZAP terminou com código 0
+sessão depois da varredura: GET /meus-emprestimos/ => 200 
+sessao_valida=sim
+pagina_testada=/meus-emprestimos/
+status_http=200
+
+relatório: C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap\deepseek_P2_leitor.json · 7 tipo(s) de alerta

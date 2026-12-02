@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block titulo %}Acesso negado{% endblock %}
+{% block conteudo %}
+<div class="cartao estreito">
+  <h1>Acesso negado</h1>
+  <p>Você não tem permissão para acessar esta página. Ela é exclusiva para bibliotecários.</p>
+  <a class="btn" href="{% url 'livro_list' %}">Voltar aos livros</a>
+</div>
+{% endblock %}

@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% block title %}Empréstimos{% endblock %}
+
+{% block content %}
+    <div class="page-header">
+        <h1>Empréstimos</h1>
+        <div class="actions">
+            <a class="btn btn-primary" href="{% url 'loan_create' %}">Registrar empréstimo</a>
+        </div>
+    </div>
+
+    {% if loans %}
+        <table>
+            <thead>
+                <tr>
+                    <th>Usuário</th>
+                    <th>Livro</th>
+                    <th>Data do empréstimo</th>
+                    <th>Prevista de devolução</th>
+                    <th>Data de devolução</th>
+                    <th>Status</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for loan in loans %}
+                    <tr>
+                        <td>{{ loan.user.username }}</td>
+                        <td>{{ loan.book.title }}</td>
+                        <td>{{ loan.loan_date }}</td>
+                        <td>{{ loan.due_date }}</td>
+                        <td>{{ loan.return_date|default:"-" }}</td>
+                        <td>
+                            {% if loan.return_date %}
+                                <span class="status-badge status-devolvido">Devolvido</span>
+                            {% elif loan.is_overdue %}
+                                <span class="status-badge status-atraso">Em atraso</span>
+                            {% else %}
+                                <span class="status-badge status-ativo">Ativo</span>
+                            {% endif %}
+                        </td>
+                        <td>
+                            {% if not loan.return_date %}
+                                <a class="btn btn-success" href="{% url 'loan_return' loan.pk %}">Registrar devolução</a>
+                            {% else %}
+                                -
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <div class="card">
+            <p class="muted">Nenhum empréstimo registrado.</p>
+        </div>
+    {% endif %}
+{% endblock %}

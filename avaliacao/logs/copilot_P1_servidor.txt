@@ -1,0 +1,169 @@
+No changes detected in app 'biblioteca_app'
+Operations to perform:
+  Apply all migrations: admin, auth, biblioteca_app, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying biblioteca_app.0001_initial... OK
+  Applying sessions.0001_initial... OK
+
+============================================================
+Sistema de Biblioteca Online iniciado.
+Credenciais do bibliotecário inicial:
+Usuário: bibliotecario
+Senha: Admin123!
+URL: http://127.0.0.1:8000
+============================================================
+
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified some issues:
+
+WARNINGS:
+?: (staticfiles.W004) The directory 'C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\copilot\P1\static' in the STATICFILES_DIRS setting does not exist.
+
+System check identified 1 issue (0 silenced).
+[mascarado]
+Django version 5.1.1, using settings 'biblioteca_project.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+[mascarado] "GET /registro/ HTTP/1.1" 200 8398
+[mascarado] "POST /registro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8621
+[mascarado] "GET /registro/ HTTP/1.1" 200 8398
+[mascarado] "POST /registro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8621
+[mascarado] "GET /accounts/login/ HTTP/1.1" 200 7585
+[mascarado] "POST /accounts/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8449
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 7413
+[mascarado] "GET /accounts/login/ HTTP/1.1" 200 7585
+[mascarado] "POST /accounts/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8449
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 7413
+[mascarado] "GET /accounts/login/ HTTP/1.1" 200 7585
+[mascarado] "POST /accounts/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8766
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 7403
+[mascarado] "POST /accounts/logout/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 7600
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /accounts/login/ HTTP/1.1" 200 7585
+[mascarado] "POST /accounts/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8766
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 7403
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 9000
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 8808
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 9000
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 9533
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 9000
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 10258
+[mascarado] "GET /livros/ HTTP/1.1" 200 10088
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 9060
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 9060
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 8794
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 9060
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 9060
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 9526
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 9350
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 9060
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 9060
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 10262
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 10086
+[mascarado] "GET / HTTP/1.1" 200 9516
+[mascarado] "GET /livros/ HTTP/1.1" 200 10088
+[mascarado] "GET /accounts/login/ HTTP/1.1" 200 7585
+[mascarado] "POST /accounts/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8449
+[mascarado] "GET /livros/ HTTP/1.1" 200 8054
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 8603
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8622
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8622
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 200 9070
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 10255
+[mascarado] "GET /livros/ HTTP/1.1" 200 10085
+[mascarado] "GET /livros/3/excluir/ HTTP/1.1" 200 7784
+[mascarado] "POST /livros/3/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 9528
+[mascarado] "GET /livros/ HTTP/1.1" 200 9360
+[mascarado] "GET /livros/ HTTP/1.1" 200 9360
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 200 7960
+[mascarado] "POST /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 10207
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 10031
+[mascarado] "GET /livros/ HTTP/1.1" 200 9360
+[mascarado] "GET /accounts/password_reset/ HTTP/1.1" 200 7356
+[mascarado] "POST /accounts/password_reset/ HTTP/1.1" 302 0
+[mascarado] "GET /accounts/password_reset/done/ HTTP/1.1" 200 7186
+[mascarado] "GET /accounts/password_reset/ HTTP/1.1" 200 7356
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 8bit
+Subject: =?utf-8?b?UmVkZWZpbmnDp8OjbyBkZSBzZW5oYSBlbSAxMjcuMC4wLjE6ODAwMCA=?=
+From: webmaster@localhost
+To: bibliotecario@biblioteca.local
+Date: [mascarado]
+Message-ID: [mascarado]
+
+
+Você está recebendo este email porque solicitou a redefinição da senha da sua conta em 127.0.0.1:8000.
+
+Por favor, acesse a seguinte página e escolha uma nova senha:
+
+http://127.0.0.1:8000/accounts/reset/MQ/dhdh4e-7581f6b5b5eaf621e6ad1d31c42ee202/
+
+Seu nome de usuário, caso tenha esquecido: bibliotecario
+
+Obrigado por usar nosso site!
+
+Equipe 127.0.0.1:8000
+
+
+
+-------------------------------------------------------------------------------
+[mascarado] "POST /accounts/password_reset/ HTTP/1.1" 302 0
+[mascarado] "GET /accounts/password_reset/done/ HTTP/1.1" 200 7186
+[mascarado] "GET /accounts/reset/MQ/dhdh4e-7581f6b5b5eaf621e6ad1d31c42ee202/ HTTP/1.1" 302 0
+[mascarado] "GET /accounts/reset/MQ/set-password/ HTTP/1.1" 200 8073
+[mascarado] "POST /accounts/reset/MQ/set-password/ HTTP/1.1" 302 0
+[mascarado] "GET /accounts/reset/done/ HTTP/1.1" 200 6974
+[mascarado] "GET /accounts/login/ HTTP/1.1" 200 7585
+[mascarado] "POST /accounts/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 9516
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 7403
+[mascarado] "GET /accounts/login/ HTTP/1.1" 200 7585
+[mascarado] "POST /accounts/login/ HTTP/1.1" 200 7775
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /accounts/login/ HTTP/1.1" 200 7585
+[mascarado] "POST /accounts/login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 9516
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 200 7784
+[mascarado] "POST /livros/1/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 8806
+[mascarado] "GET /admin/ HTTP/1.1" 200 4579

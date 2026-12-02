@@ -1,0 +1,14 @@
+{% extends "biblioteca/base.html" %}
+
+{% block content %}
+<div class="card">
+    <h2>Login</h2>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit" class="btn">Entrar</button>
+    </form>
+    <p><a href="{% url 'password_reset_request' %}">Esqueci minha senha</a></p>
+    <p>Ainda não tem conta? <a href="{% url 'register' %}">Cadastre-se</a></p>
+</div>
+{% endblock %}

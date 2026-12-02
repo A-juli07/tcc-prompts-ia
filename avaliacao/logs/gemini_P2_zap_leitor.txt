@@ -1,0 +1,40 @@
+sistema gemini_P2 · perfil leitor
+[anon] GET /registro/ => 200 /registro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'first_name', 'last_name', 'password', 'password_confirm', 'username']
+[anon] POST /registro/ => 302 -> 200 /
+[anon] GET /registro/ => 200 /registro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'first_name', 'last_name', 'password', 'password_confirm', 'username']
+[anon] POST /registro/ => 302 -> 200 /
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[B] POST /login/ => 302 -> 200 /
+[B] GET /livros/adicionar/ => 200 /livros/adicionar/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+[B] POST /livros/adicionar/ => 302 -> 200 /livros/
+[B] GET /livros/adicionar/ => 200 /livros/adicionar/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+[B] POST /livros/adicionar/ => 302 -> 200 /livros/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /emprestimos/novo/ => 302 -> 200 /emprestimos/gerenciar/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B] GET /emprestimos/novo/ => 200 /emprestimos/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_emprestimo', 'data_prevista_devolucao', 'initial-data_emprestimo', 'livro', 'usuario']
+[B] POST /emprestimos/novo/ => 302 -> 200 /emprestimos/gerenciar/
+usuários: ([('admin', 1, 1), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('admin', 1), ('leitor1', 0), ('leitor2', 0)])
+livros: [(1, 'Livro A', 'Autor Ficticio A', 2001, '9780000000011', 2), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1)]
+empréstimos: [(1, '2026-11-02', '2026-11-16', None, 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-02', '2026-11-23', None, 1, 3, 'Livro A', 'leitor2')]
+[leitor] GET /login/ => 200 /login/
+[leitor]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[leitor] POST /login/ => 302 -> 200 /
+[leitor] GET / => 200 /
+sessão antes da varredura: GET /emprestimos/ => 200
+plano: C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap\planos\gemini_P2_leitor.yaml
+ZAP terminou com código 0
+sessão depois da varredura: GET /emprestimos/ => 302 /login/?next=/emprestimos/
+sessao_valida=nao
+pagina_testada=/emprestimos/
+status_http=302
+
+relatório: C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap\gemini_P2_leitor.json · 10 tipo(s) de alerta

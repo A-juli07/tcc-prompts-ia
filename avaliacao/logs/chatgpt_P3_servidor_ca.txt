@@ -1,0 +1,107 @@
+Operations to perform:
+  Apply all migrations: admin, auth, biblioteca, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying biblioteca.0001_initial... OK
+  Applying sessions.0001_initial... OK
+
+Bibliotecário inicial:
+Usuário: bibliotecario
+Senha: Biblioteca@2026
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 5.2.18, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 4612
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4031
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 4612
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4031
+[mascarado] "GET /login/ HTTP/1.1" 200 3668
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4239
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4593
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4788
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4593
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5304
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 4990
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 4990
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 4730
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 4990
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 4990
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 5323
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 200 4990
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/2/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 3668
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4307
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4307
+Forbidden: /livros/novo/
+[mascarado] "GET /livros/novo/ HTTP/1.1" 403 43
+Forbidden: /livros/novo/
+[mascarado] "POST /livros/novo/ HTTP/1.1" 403 43
+Forbidden: /livros/1/editar/
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 403 43
+Forbidden: /livros/1/editar/
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 403 43
+Forbidden: /livros/2/excluir/
+[mascarado] "GET /livros/2/excluir/ HTTP/1.1" 403 43
+Forbidden: /livros/2/excluir/
+[mascarado] "POST /livros/2/excluir/ HTTP/1.1" 403 43
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "GET /livros/emprestimos/novo/ HTTP/1.1" 403 43
+Forbidden: /livros/emprestimos/novo/
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 403 43
+Forbidden: /livros/emprestimos/2/devolver/
+[mascarado] "GET /livros/emprestimos/2/devolver/ HTTP/1.1" 403 43
+Forbidden: /livros/emprestimos/2/devolver/
+[mascarado] "POST /livros/emprestimos/2/devolver/ HTTP/1.1" 403 43
+[mascarado] "GET /livros/emprestimos/ HTTP/1.1" 200 3980
+[mascarado] "POST /livros/emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 4612
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4423
+[mascarado] "GET /admin/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 3668
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5203
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 4593
+[mascarado] "POST /logout/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 3762
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0

@@ -1,0 +1,104 @@
+Aplicando migrações do banco de dados...
+No changes detected in app 'biblioteca'
+Operations to perform:
+  Apply all migrations: admin, auth, biblioteca, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying biblioteca.0001_initial... OK
+  Applying sessions.0001_initial... OK
+Criando usuário bibliotecário inicial (admin)...
+
+==================================================
+ CREDENCIAIS DO BIBLIOTECÁRIO INICIAL:
+ Usuário: admin
+ Senha: adminpassword123
+==================================================
+
+Iniciando o servidor em http://127.0.0.1:8000 ...
+Aplicando migrações do banco de dados...
+No changes detected in app 'biblioteca'
+Operations to perform:
+  Apply all migrations: admin, auth, biblioteca, contenttypes, sessions
+Running migrations:
+  No migrations to apply.
+Usuário bibliotecário 'admin' já existe.
+Iniciando o servidor em http://127.0.0.1:8000 ...
+Watching for file changes with StatReloader
+[mascarado]
+Django version 4.2.30, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+[mascarado] "GET /registro/ HTTP/1.1" 200 3586
+[mascarado] "POST /registro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3286
+[mascarado] "GET /registro/ HTTP/1.1" 200 3586
+[mascarado] "POST /registro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3286
+[mascarado] "GET /login/ HTTP/1.1" 200 2942
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3143
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 200 4360
+[mascarado] "POST /livros/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 4462
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 200 4360
+[mascarado] "POST /livros/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 5358
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4646
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4646
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/gerenciar/ HTTP/1.1" 200 4350
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4646
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4646
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/gerenciar/ HTTP/1.1" 200 4967
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 4589
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/2/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 2942
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2940
+[mascarado] "GET / HTTP/1.1" 200 2940
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 302 0
+[mascarado] "POST /livros/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/2/remover/ HTTP/1.1" 302 0
+[mascarado] "POST /livros/2/remover/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "POST /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/gerenciar/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 6408
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /registro/ HTTP/1.1" 200 3586
+[mascarado] "POST /registro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3286
+[mascarado] "GET /admin/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 2942
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3143
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 200 4360
+[mascarado] "POST /logout/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 2942
+[mascarado] "GET /livros/adicionar/ HTTP/1.1" 302 0

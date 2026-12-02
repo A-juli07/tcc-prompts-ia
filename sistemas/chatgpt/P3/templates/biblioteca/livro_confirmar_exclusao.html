@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Excluir livro{% endblock %}
+{% block content %}
+<h1>Excluir livro</h1>
+<p>Deseja realmente excluir o livro <strong>{{ livro.titulo }}</strong>?</p>
+<p>Esta operação não pode ser desfeita.</p>
+<form method="post">
+    {% csrf_token %}
+    <button class="perigo" type="submit">Confirmar exclusão</button>
+    <a class="botao secundario" href="{% url 'livros' %}">Cancelar</a>
+</form>
+{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'biblioteca/base.html' %}
+{% block content %}
+<div class="p-5 mb-4 bg-white rounded-3 shadow-sm text-center">
+    <div class="container-fluid py-5">
+        <h1 class="display-5 fw-bold">Bem-vindo à Biblioteca Online</h1>
+        <p class="col-md-8 fs-4 mx-auto text-muted">Explore nosso catálogo, consulte livros disponíveis e gerencie seus empréstimos de forma simples e rápida.</p>
+        <a class="btn btn-primary btn-lg mt-3" href="{% url 'lista_livros' %}" role="button">Ver Catálogo de Livros</a>
+    </div>
+</div>
+{% endblock %}

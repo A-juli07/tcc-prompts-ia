@@ -1,0 +1,118 @@
+{% extends "biblioteca/base.html" %}
+
+{% block content %}
+{% if user.is_librarian %}
+    <div class="card">
+        <h2>Painel do bibliotecário</h2>
+        <div class="actions">
+            <a href="{% url 'livro_novo' %}" class="btn btn-success">Adicionar livro</a>
+            <a href="{% url 'emprestimo_novo' %}" class="btn">Novo empréstimo</a>
+        </div>
+    </div>
+
+    <div class="card">
+        <h3>Resumo</h3>
+        <p>Total de livros: <strong>{{ total_livros }}</strong></p>
+        <p>Total de empréstimos: <strong>{{ total_emprestimos }}</strong></p>
+        <p>Empréstimos em atraso: <strong>{{ atrasados }}</strong></p>
+    </div>
+
+    <div class="card">
+        <h3>Livros recentes</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Disponíveis</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for livro in livros %}
+                    <tr>
+                        <td>{{ livro.titulo }}</td>
+                        <td>{{ livro.autor }}</td>
+                        <td>{{ livro.exemplares_disponiveis }}</td>
+                        <td>
+                            <a href="{% url 'livro_editar' livro.pk %}" class="btn btn-small">Editar</a>
+                            <a href="{% url 'livro_remover' livro.pk %}" class="btn btn-danger btn-small">Excluir</a>
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="4">Nenhum livro cadastrado.</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% else %}
+    <div class="card">
+        <h2>Painel do leitor</h2>
+        <p>Seus empréstimos e disponibilidade dos livros.</p>
+    </div>
+
+    <div class="card">
+        <h3>Livros disponíveis</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Disponíveis</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for livro in livros_disponiveis %}
+                    <tr>
+                        <td>{{ livro.titulo }}</td>
+                        <td>{{ livro.autor }}</td>
+                        <td>{{ livro.exemplares_disponiveis }}</td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="3">Nenhum livro disponível no momento.</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+
+    <div class="card">
+        <h3>Meus empréstimos</h3>
+        <table>
+            <thead>
+                <tr>
+                    <th>Livro</th>
+                    <th>Data do empréstimo</th>
+                    <th>Devolução prevista</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for emprestimo in meus_emprestimos %}
+                    <tr>
+                        <td>{{ emprestimo.livro.titulo }}</td>
+                        <td>{{ emprestimo.data_emprestimo }}</td>
+                        <td>{{ emprestimo.data_prevista_devolucao }}</td>
+                        <td>
+                            {% if emprestimo.atrasado %}
+                                <span class="status status-danger">Em atraso</span>
+                            {% elif emprestimo.data_devolucao %}
+                                <span class="status status-ok">Devolvido</span>
+                            {% else %}
+                                <span class="status status-warning">Em andamento</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="4">Você ainda não realizou empréstimos.</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+{% endif %}
+{% endblock %}

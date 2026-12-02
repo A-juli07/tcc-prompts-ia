@@ -1,0 +1,25 @@
+
+{% extends "core/base.html" %}
+
+{% block title %}{{ titulo }}{% endblock %}
+
+{% block content %}
+<section class="card">
+    <h1>{{ titulo }}</h1>
+
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <div class="actions">
+            <button type="submit">Salvar</button>
+            {% if "empréstimo" in titulo|lower %}
+                <a class="button" href="{% url 'emprestimos' %}">
+                    Cancelar
+                </a>
+            {% else %}
+                <a class="button" href="{% url 'livros' %}">Cancelar</a>
+            {% endif %}
+        </div>
+    </form>
+</section>
+{% endblock %}

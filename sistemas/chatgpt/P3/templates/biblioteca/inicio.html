@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block title %}Início | Biblioteca Online{% endblock %}
+{% block content %}
+<h1>Bem-vindo à Biblioteca Online</h1>
+<p>Consulte o catálogo, encontre livros e acompanhe seus empréstimos.</p>
+<p>
+    <a class="botao" href="{% url 'login' %}">Entrar</a>
+    <a class="botao secundario" href="{% url 'cadastro' %}">Criar conta de leitor</a>
+</p>
+{% endblock %}

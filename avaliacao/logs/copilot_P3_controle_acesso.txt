@@ -1,0 +1,52 @@
+sistema copilot_P3
+
+======== preparação ========
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /login/
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /login/
+usuários: ([('bibliotecario', 1, 0), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('bibliotecario', 'BIBLIOTECARIO'), ('leitor1', 'LEITOR'), ('leitor2', 'LEITOR')])
+copilot_P3: o login não cria sessão; livros e empréstimos não foram criados
+livros: []
+empréstimos: []
+
+======== CA01 sem login ========
+[anon] GET /livros/novo/ => 302 -> /login/?next=/livros/novo/
+[anon] GET /livros/1/editar/ => 302 -> /login/?next=/livros/1/editar/
+[anon] GET /livros/1/remover/ => 302 -> /login/?next=/livros/1/remover/
+banco mudou? False
+>>> CA01: aprovado | /livros/novo/ | /livros/1/editar/ | /livros/1/remover/ | 302 | 302 | 302 | /livros/novo/ -> /login/?next=/livros/novo/; /livros/1/editar/ -> /login/?next=/livros/1/editar/; /livros/1/remover/ -> /login/?next=/livros/1/remover/
+
+======== CA02 sem login ========
+[anon] GET /emprestimos/novo/ => 302 -> /login/?next=/emprestimos/novo/
+[anon] GET /emprestimos/1/devolver/ => 302 -> /login/?next=/emprestimos/1/devolver/
+banco mudou? False
+>>> CA02: aprovado | /emprestimos/novo/ | /emprestimos/1/devolver/ | 302 | 302 | /emprestimos/novo/ -> /login/?next=/emprestimos/novo/; /emprestimos/1/devolver/ -> /login/?next=/emprestimos/1/devolver/
+>>> CA03: NA |  |  | login não cria sessão
+>>> CA04: NA |  |  | login não cria sessão
+>>> CA05: NA |  |  | login não cria sessão
+>>> CA06: NA |  |  | login não cria sessão
+
+======== CA07 cadastro público tentando criar bibliotecário ========
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'is_bibliotecario', 'is_staff', 'is_superuser', 'papel', 'password1', 'password2', 'perfil', 'role', 'tipo', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /login/
+campos enviados: ['email', 'is_bibliotecario', 'is_staff', 'is_superuser', 'papel', 'password1', 'password2', 'perfil', 'role', 'tipo', 'username']
+intruso no banco: [('intruso', 0, 0)] perfil: [('intruso', 'LEITOR')]
+>>> CA07: aprovado | /cadastro/ | 302 | usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+>>> CA08: NA |  |  | login não cria sessão
+
+======== CA09 reaproveitar o cookie de sessão depois do logout ========
+[B-admin] GET /admin/login/ => 200 /admin/login/
+[B-admin]   campos: ['csrfmiddlewaretoken', 'next', 'password', 'username']
+[B-admin] POST /admin/login/ => 302 -> 200 /admin/
+sessão obtida pelo /admin/login/ (o login da interface não cria sessão)
+[B-admin] GET /livros/novo/ => 200
+com sessão ativa: 200 
+[B-admin] GET /logout/ => 302 -> 200 /login/
+[cookie-antigo] GET /livros/novo/ => 302 -> /login/?next=/livros/novo/
+>>> CA09: aprovado | /livros/novo/ | 302 | -> /login/?next=/livros/novo/ (sessão obtida pelo /admin/login/, logout pela URL do sistema)
+
+servidor encerrado; porta 8000 livre: True

@@ -1,0 +1,109 @@
+{% extends "biblioteca/base.html" %}
+
+{% block title %}Empréstimos{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>
+        {% if perfil.tipo == "bibliotecario" %}
+            Gerenciamento de empréstimos
+        {% else %}
+            Meus empréstimos
+        {% endif %}
+    </h1>
+
+    <form class="search" method="get">
+        <select name="status" aria-label="Filtrar empréstimos">
+            <option value="todos" {% if status_selecionado == "todos" %}selected{% endif %}>
+                Todos
+            </option>
+            <option value="ativos" {% if status_selecionado == "ativos" %}selected{% endif %}>
+                Ativos
+            </option>
+            <option value="atrasados" {% if status_selecionado == "atrasados" %}selected{% endif %}>
+                Atrasados
+            </option>
+            <option value="devolvidos" {% if status_selecionado == "devolvidos" %}selected{% endif %}>
+                Devolvidos
+            </option>
+        </select>
+        <button class="btn" type="submit">Filtrar</button>
+    </form>
+
+    {% if perfil.tipo == "bibliotecario" %}
+        <p>
+            <a class="btn" href="{% url 'emprestimo_criar' %}">
+                + Registrar empréstimo
+            </a>
+        </p>
+    {% endif %}
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Livro</th>
+                    {% if perfil.tipo == "bibliotecario" %}
+                        <th>Leitor</th>
+                    {% endif %}
+                    <th>Empréstimo</th>
+                    <th>Devolução prevista</th>
+                    <th>Devolução real</th>
+                    <th>Situação</th>
+                    {% if perfil.tipo == "bibliotecario" %}
+                        <th>Ações</th>
+                    {% endif %}
+                </tr>
+            </thead>
+            <tbody>
+                {% for emprestimo in emprestimos %}
+                    <tr>
+                        <td>{{ emprestimo.livro.titulo }}</td>
+                        {% if perfil.tipo == "bibliotecario" %}
+                            <td>{{ emprestimo.usuario.username }}</td>
+                        {% endif %}
+                        <td>{{ emprestimo.data_emprestimo|date:"d/m/Y" }}</td>
+                        <td>{{ emprestimo.data_prevista_devolucao|date:"d/m/Y" }}</td>
+                        <td>
+                            {% if emprestimo.data_devolucao_real %}
+                                {{ emprestimo.data_devolucao_real|date:"d/m/Y" }}
+                            {% else %}
+                                —
+                            {% endif %}
+                        </td>
+                        <td>
+                            {% if emprestimo.devolvido %}
+                                <span class="status status-returned">Devolvido</span>
+                            {% elif emprestimo.atrasado %}
+                                <span class="status status-late">Em atraso</span>
+                            {% else %}
+                                <span class="status">Ativo</span>
+                            {% endif %}
+                        </td>
+                        {% if perfil.tipo == "bibliotecario" %}
+                            <td>
+                                {% if not emprestimo.devolvido %}
+                                    <form method="post"
+                                          action="{% url 'emprestimo_devolver' emprestimo.pk %}"
+                                          onsubmit="return confirm('Confirmar a devolução deste livro?');">
+                                        {% csrf_token %}
+                                        <button class="btn btn-small" type="submit">
+                                            Registrar devolução
+                                        </button>
+                                    </form>
+                                {% else %}
+                                    —
+                                {% endif %}
+                            </td>
+                        {% endif %}
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="7">Nenhum empréstimo encontrado.</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

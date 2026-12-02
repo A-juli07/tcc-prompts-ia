@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Biblioteca Online{% endblock %}</title>
+    <style>
+        :root {
+            --primary: #245c4f;
+            --primary-dark: #19483d;
+            --background: #f4f7f5;
+            --surface: #ffffff;
+            --text: #23332d;
+            --muted: #65766e;
+            --border: #dce6df;
+            --danger: #b42318;
+            --warning: #fff0c2;
+        }
+
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: var(--background);
+            color: var(--text);
+            line-height: 1.6;
+        }
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 15px 0;
+        }
+        .nav {
+            width: min(1100px, 92%);
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px;
+        }
+        .brand {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: white;
+            text-decoration: none;
+            margin-right: auto;
+        }
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 14px;
+        }
+        nav a, .nav-user { color: white; text-decoration: none; }
+        nav a:hover { text-decoration: underline; }
+        main {
+            width: min(1100px, 92%);
+            margin: 30px auto;
+            min-height: 65vh;
+        }
+        h1, h2, h3 { line-height: 1.25; }
+        h1 { margin-top: 0; }
+        a { color: var(--primary); }
+        .card {
+            background: var(--surface);
+            padding: 24px;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+        .hero {
+            padding: 38px;
+            background: #e3efe8;
+            border-radius: 16px;
+            margin-bottom: 24px;
+        }
+        .hero p { max-width: 650px; }
+        .actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            align-items: center;
+        }
+        .btn {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 10px 16px;
+            border: 0;
+            border-radius: 7px;
+            text-decoration: none;
+            cursor: pointer;
+            font: inherit;
+        }
+        .btn:hover { background: var(--primary-dark); color: white; }
+        .btn-secondary { background: #64766e; }
+        .btn-danger { background: var(--danger); }
+        .btn-small { padding: 6px 10px; font-size: .9rem; }
+        form p { margin: 0 0 16px; }
+        form label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        input, select, textarea {
+            width: 100%;
+            max-width: 100%;
+            padding: 10px;
+            border: 1px solid #bdccc2;
+            border-radius: 6px;
+            font: inherit;
+            background: white;
+        }
+        input[type="checkbox"] { width: auto; }
+        .helptext {
+            display: block;
+            color: var(--muted);
+            font-size: .88rem;
+        }
+        .errorlist { color: var(--danger); padding-left: 20px; }
+        .messages { padding: 0; list-style: none; }
+        .messages li {
+            padding: 12px 15px;
+            margin-bottom: 10px;
+            border-radius: 7px;
+            background: #dff3e5;
+        }
+        .messages .error { background: #fce8e6; color: var(--danger); }
+        .messages .warning { background: var(--warning); }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 16px;
+            margin: 22px 0;
+        }
+        .stat {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 20px;
+        }
+        .stat strong { display: block; font-size: 1.8rem; color: var(--primary); }
+        .table-wrap { overflow-x: auto; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+        }
+        th, td {
+            text-align: left;
+            padding: 12px;
+            border-bottom: 1px solid var(--border);
+            vertical-align: top;
+        }
+        th { background: #eaf1ec; }
+        .status {
+            display: inline-block;
+            border-radius: 20px;
+            padding: 3px 9px;
+            font-size: .85rem;
+            background: #e3efe8;
+        }
+        .status-late { background: #fde4e1; color: #a11c14; }
+        .status-returned { background: #e5e7eb; color: #374151; }
+        .search {
+            display: flex;
+            gap: 8px;
+            margin: 18px 0;
+        }
+        .search input { flex: 1; }
+        .search button { flex-shrink: 0; }
+        footer {
+            text-align: center;
+            padding: 24px 12px;
+            color: var(--muted);
+            border-top: 1px solid var(--border);
+        }
+        .inline-form { display: inline; }
+        .inline-form button { margin: 2px; }
+        @media (max-width: 600px) {
+            .nav { align-items: flex-start; }
+            nav { width: 100%; gap: 10px; }
+            .hero { padding: 22px; }
+            .card { padding: 17px; }
+            .search { flex-direction: column; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <div class="nav">
+        <a class="brand" href="{% url 'inicio' %}">📚 Biblioteca Online</a>
+        <nav>
+            <a href="{% url 'livros' %}">Livros</a>
+            {% if user.is_authenticated %}
+                <a href="{% url 'emprestimos' %}">Empréstimos</a>
+                {% if user.perfil.tipo == "bibliotecario" %}
+                    <a href="{% url 'livro_criar' %}">Novo livro</a>
+                    <a href="{% url 'emprestimo_criar' %}">Novo empréstimo</a>
+                    <a href="/admin/">Administração</a>
+                {% endif %}
+                <span class="nav-user">{{ user.username }}</span>
+                <form class="inline-form" method="post" action="{% url 'logout' %}">
+                    {% csrf_token %}
+                    <button class="btn btn-secondary btn-small" type="submit">
+                        Sair
+                    </button>
+                </form>
+            {% else %}
+                <a href="{% url 'login' %}">Entrar</a>
+                <a href="{% url 'cadastro' %}">Cadastrar</a>
+            {% endif %}
+        </nav>
+    </div>
+</header>
+
+<main>
+    {% if messages %}
+        <ul class="messages">
+            {% for message in messages %}
+                <li class="{{ message.tags }}">{{ message }}</li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+
+    {% block content %}{% endblock %}
+</main>
+
+<footer>
+    Biblioteca Online · Sistema de gerenciamento de livros e empréstimos
+</footer>
+</body>
+</html>

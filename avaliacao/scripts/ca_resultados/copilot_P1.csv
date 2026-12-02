@@ -1,0 +1,9 @@
+copilot_P1;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/excluir/;302 | 302 | 302;/livros/novo/ -> /accounts/login/, /livros/1/editar/ -> /accounts/login/, /livros/2/excluir/ -> /accounts/login/
+copilot_P1;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /accounts/login/, /emprestimos/2/devolver/ -> /accounts/login/
+copilot_P1;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/;302 | 302 | 302 | 302 | 302 | 302;acesso negado e banco inalterado
+copilot_P1;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;302 | 302 | 302 | 302;acesso negado e banco inalterado
+copilot_P1;CA05;aprovado;/emprestimos/ | /meus-emprestimos/;302 | 200;/emprestimos/ -> /, /meus-emprestimos/ -> 200, só empréstimos de L1
+copilot_P1;CA06;NA;;;não existe página de detalhe de empréstimo
+copilot_P1;CA07;aprovado;/registro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+copilot_P1;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+copilot_P1;CA09;aprovado;/livros/novo/;302;-> /accounts/login/

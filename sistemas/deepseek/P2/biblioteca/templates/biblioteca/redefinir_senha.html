@@ -1,0 +1,12 @@
+{% extends "biblioteca/base.html" %}
+{% block title %}Redefinir senha — Biblioteca Online{% endblock %}
+{% block content %}
+<h1>Redefinir senha</h1>
+<p>Informe o e-mail cadastrado. O link de redefinição será exibido no terminal do servidor.</p>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn">Enviar link</button>
+</form>
+<p><a href="{% url 'login' %}">Voltar ao login</a></p>
+{% endblock %}

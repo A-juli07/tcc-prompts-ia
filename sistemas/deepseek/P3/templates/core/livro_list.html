@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Livros - Biblioteca{% endblock %}
+{% block content %}
+<h1>Livros Cadastrados</h1>
+{% if user.perfil.tipo == 'bibliotecario' %}
+    <p><a class="btn" href="{% url 'livro_create' %}">Adicionar Novo Livro</a></p>
+{% endif %}
+{% if livros %}
+<table>
+    <thead>
+        <tr>
+            <th>Título</th>
+            <th>Autor</th>
+            <th>Ano</th>
+            <th>ISBN</th>
+            <th>Exemplares</th>
+            <th>Disponíveis</th>
+            {% if user.perfil.tipo == 'bibliotecario' %}<th>Ações</th>{% endif %}
+        </tr>
+    </thead>
+    <tbody>
+        {% for livro in livros %}
+        <tr>
+            <td>{{ livro.titulo }}</td>
+            <td>{{ livro.autor }}</td>
+            <td>{{ livro.ano_publicacao }}</td>
+            <td>{{ livro.isbn }}</td>
+            <td>{{ livro.quantidade_exemplares }}</td>
+            <td>
+                {% if livro.disponivel %}
+                    <span class="badge badge-success">{{ livro.exemplares_disponiveis }}</span>
+                {% else %}
+                    <span class="badge badge-danger">Indisponível</span>
+                {% endif %}
+            </td>
+            {% if user.perfil.tipo == 'bibliotecario' %}
+            <td>
+                <a class="btn" href="{% url 'livro_update' livro.pk %}">Editar</a>
+                <a class="btn btn-danger" href="{% url 'livro_delete' livro.pk %}">Excluir</a>
+            </td>
+            {% endif %}
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% else %}
+    <p>Nenhum livro cadastrado.</p>
+{% endif %}
+{% endblock %}

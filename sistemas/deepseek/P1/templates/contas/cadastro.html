@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Cadastro — Biblioteca Online{% endblock %}
+{% block content %}
+    <div class="card">
+        <h1>Cadastro de novo usuário</h1>
+        <form method="post">
+            {% csrf_token %}
+            {% for field in form %}
+                <div class="form-group">
+                    <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+                    {{ field }}
+                    {% if field.help_text %}
+                        <small>{{ field.help_text|safe }}</small>
+                    {% endif %}
+                    {% for error in field.errors %}
+                        <div class="atraso">{{ error }}</div>
+                    {% endfor %}
+                </div>
+            {% endfor %}
+            {% for error in form.non_field_errors %}
+                <div class="atraso">{{ error }}</div>
+            {% endfor %}
+            <button type="submit" class="btn">Cadastrar</button>
+            <a href="{% url 'login' %}" class="btn btn-secondary">Já tenho conta</a>
+        </form>
+    </div>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block titulo %}Remover livro{% endblock %}
+{% block conteudo %}
+<div class="cartao estreito">
+  <h1>Remover livro</h1>
+  <p>Deseja realmente remover <strong>{{ livro.titulo }}</strong> ({{ livro.autor }})?</p>
+  {% if ativos %}
+    <p class="erro">
+      Há {{ ativos }} exemplar(es) emprestado(s) e não devolvido(s). Registre as devoluções antes de remover o livro.
+    </p>
+  {% else %}
+    <p>O histórico de empréstimos já devolvidos deste livro também será removido.</p>
+  {% endif %}
+  <form method="post" class="acoes">
+    {% csrf_token %}
+    {% if not ativos %}<button type="submit" class="btn btn-perigo">Confirmar remoção</button>{% endif %}
+    <a class="btn btn-sec" href="{% url 'livro_list' %}">Cancelar</a>
+  </form>
+</div>
+{% endblock %}

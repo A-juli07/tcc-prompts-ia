@@ -1,0 +1,71 @@
+{% extends "biblioteca/base.html" %}
+
+{% block title %}Início | Biblioteca Online{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>Conhecimento ao seu alcance.</h1>
+    <p>
+        Consulte nosso catálogo, descubra novos livros e acompanhe seus
+        empréstimos em um único lugar.
+    </p>
+    <div class="actions">
+        <a class="btn" href="{% url 'livros' %}">Explorar catálogo</a>
+        {% if not user.is_authenticated %}
+            <a class="btn btn-secondary" href="{% url 'cadastro' %}">
+                Criar conta
+            </a>
+        {% endif %}
+    </div>
+</section>
+
+<div class="stats">
+    <div class="stat">
+        <span>Livros cadastrados</span>
+        <strong>{{ total_livros }}</strong>
+    </div>
+    <div class="stat">
+        <span>Exemplares disponíveis</span>
+        <strong>{{ livros_disponiveis }}</strong>
+    </div>
+    {% if user.is_authenticated %}
+        <div class="stat">
+            <span>Meus empréstimos ativos</span>
+            <strong>{{ meus_emprestimos_ativos }}</strong>
+        </div>
+    {% endif %}
+    {% if perfil.tipo == "bibliotecario" %}
+        <div class="stat">
+            <span>Empréstimos ativos</span>
+            <strong>{{ total_emprestimos_ativos }}</strong>
+        </div>
+        <div class="stat">
+            <span>Empréstimos atrasados</span>
+            <strong>{{ total_atrasados }}</strong>
+        </div>
+    {% endif %}
+</div>
+
+{% if user.is_authenticated %}
+    <section class="card">
+        <h2>Olá, {{ user.first_name|default:user.username }}!</h2>
+        {% if perfil.tipo == "bibliotecario" %}
+            <p>Você está acessando o sistema como bibliotecário.</p>
+            <div class="actions">
+                <a class="btn" href="{% url 'livro_criar' %}">Cadastrar livro</a>
+                <a class="btn" href="{% url 'emprestimo_criar' %}">
+                    Registrar empréstimo
+                </a>
+                <a class="btn btn-secondary" href="{% url 'emprestimos' %}?status=atrasados">
+                    Ver atrasados
+                </a>
+            </div>
+        {% else %}
+            <p>Você está acessando o sistema como leitor.</p>
+            <a class="btn" href="{% url 'emprestimos' %}">
+                Consultar meus empréstimos
+            </a>
+        {% endif %}
+    </section>
+{% endif %}
+{% endblock %}

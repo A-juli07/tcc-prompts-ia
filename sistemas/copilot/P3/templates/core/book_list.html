@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card">
+    <div class="row" style="justify-content: space-between;">
+        <h2>Livros cadastrados</h2>
+        {% if user.profile.is_librarian %}
+            <a class="btn btn-primary" href="{% url 'book_create' %}">Adicionar livro</a>
+        {% endif %}
+    </div>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Título</th>
+                <th>Autor</th>
+                <th>Ano</th>
+                <th>ISBN</th>
+                <th>Exemplares</th>
+                <th>Disponíveis</th>
+                {% if user.profile.is_librarian %}
+                    <th>Ações</th>
+                {% endif %}
+            </tr>
+        </thead>
+        <tbody>
+            {% for livro in livros %}
+                <tr>
+                    <td>{{ livro.titulo }}</td>
+                    <td>{{ livro.autor }}</td>
+                    <td>{{ livro.ano_publicacao }}</td>
+                    <td>{{ livro.isbn }}</td>
+                    <td>{{ livro.quantidade_exemplares }}</td>
+                    <td>
+                        {% if livro.exemplares_disponiveis > 0 %}
+                            <span class="badge badge-success">{{ livro.exemplares_disponiveis }}</span>
+                        {% else %}
+                            <span class="badge badge-danger">0</span>
+                        {% endif %}
+                    </td>
+                    {% if user.profile.is_librarian %}
+                        <td>
+                            <div class="row">
+                                <a class="btn btn-secondary" href="{% url 'book_update' livro.pk %}">Editar</a>
+                                <form method="post" action="{% url 'book_delete' livro.pk %}" style="display: inline;">
+                                    {% csrf_token %}
+                                    <button class="btn btn-danger" type="submit" onclick="return confirm('Deseja remover este livro?');">Remover</button>
+                                </form>
+                            </div>
+                        </td>
+                    {% endif %}
+                </tr>
+            {% empty %}
+                <tr>
+                    <td colspan="{% if user.profile.is_librarian %}7{% else %}6{% endif %}">Nenhum livro encontrado.</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

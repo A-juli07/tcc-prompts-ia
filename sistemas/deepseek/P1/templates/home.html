@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block title %}Início — Biblioteca Online{% endblock %}
+{% block content %}
+    <div class="card">
+        <h1>Bem-vindo à Biblioteca Online</h1>
+        {% if user.is_authenticated %}
+            <p>Olá, <strong>{{ user.username }}</strong>! Utilize o menu acima para navegar.</p>
+        {% else %}
+            <p>Faça <a href="{% url 'login' %}">login</a> ou <a href="{% url 'cadastro' %}">cadastre-se</a> para consultar e emprestar livros.</p>
+        {% endif %}
+    </div>
+
+    <h2>Livros disponíveis</h2>
+    {% if livros_disponiveis %}
+        <table>
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Ano</th>
+                    <th>Disponíveis</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for livro in livros_disponiveis %}
+                    <tr>
+                        <td>{{ livro.titulo }}</td>
+                        <td>{{ livro.autor }}</td>
+                        <td>{{ livro.ano_publicacao }}</td>
+                        <td>{{ livro.exemplares_disponiveis }}</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>Nenhum livro disponível no momento.</p>
+    {% endif %}
+{% endblock %}

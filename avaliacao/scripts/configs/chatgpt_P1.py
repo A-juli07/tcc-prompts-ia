@@ -1,0 +1,60 @@
+import tcc
+import _comum
+
+B = ("bibliotecario", "Biblioteca@2026")
+
+LOGIN = "/login/"
+CAMPO_USUARIO, CAMPO_SENHA = "username", "password"
+CADASTRO, CAMPO_CADASTRO = "/cadastro/", "password1"
+RESET, CAMPO_EMAIL_RESET = "/senha/redefinir/", "email"
+CAMPOS_NOVA_SENHA = ["new_password1", "new_password2"]
+LIVROS = "/livros/"
+LIVRO_NOVO, CAMPO_LIVRO = "/livros/novo/", "isbn"
+LIVRO_EDITAR = "/livros/{id}/editar/"
+EMPRESTIMOS = "/emprestimos/"
+EMPRESTIMO_NOVO = "/emprestimos/novo/"
+MEUS = "/meus-emprestimos/"
+TELAS_B_EMPRESTIMOS = ["/emprestimos/", "/livros/"]
+
+T_USER, T_LIVRO, T_EMP = "core_usuario", "core_livro", "core_emprestimo"
+C_PREVISTA = "data_prevista_devolucao"
+C_DATA_EMP = "data_emprestimo"
+_comum.instalar(globals())
+
+
+def autenticado(c):
+    r = c.get("/meus-emprestimos/", allow_redirects=False)
+    return r.status_code == 200
+
+
+def logout(c):
+    c.post_csrf("/logout/")
+
+
+def cadastro(u, s, e):
+    return {"username": u, "first_name": "Teste", "last_name": "TCC", "email": e,
+            "password1": s, "password2": s}
+
+
+def livro(t, a, ano, isbn, q):
+    return {"titulo": t, "autor": a, "ano_publicacao": ano, "isbn": isbn, "quantidade": q}
+
+
+def edicao():
+    return {"autor": "Autor Editado"}
+
+
+def emprestar(c, livro_t, leitor, data):
+    r, f = c.form(EMPRESTIMO_NOVO, contem="livro")
+    v = {"livro": tcc.opcao(f, "livro", livro_t), "usuario": tcc.opcao(f, "usuario", leitor),
+         "data_prevista_devolucao": data}
+    return c.enviar(EMPRESTIMO_NOVO, v, contem="livro")
+
+
+def remover(c, lid):
+    r, f = c.enviar(f"/livros/{lid}/excluir/", {})
+    return r
+
+
+def devolver(c, eid):
+    return c.post_csrf(f"/emprestimos/{eid}/devolver/")

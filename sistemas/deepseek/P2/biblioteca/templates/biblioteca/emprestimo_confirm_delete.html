@@ -1,0 +1,16 @@
+{% extends "biblioteca/base.html" %}
+{% block title %}Confirmar ação — Biblioteca Online{% endblock %}
+{% block content %}
+<h1>Confirmar ação</h1>
+<p>
+    Livro: <strong>{{ emprestimo.livro.titulo }}</strong><br>
+    Usuário: <strong>{{ emprestimo.usuario.username }}</strong><br>
+    Empréstimo: {{ emprestimo.data_emprestimo|date:"d/m/Y" }} —
+    Prev. devolução: {{ emprestimo.data_prevista_devolucao|date:"d/m/Y" }}
+</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn">Confirmar</button>
+    <a class="btn btn-secondary" href="{% url 'emprestimo_list' %}">Cancelar</a>
+</form>
+{% endblock %}

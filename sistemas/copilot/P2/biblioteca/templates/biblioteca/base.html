@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Online</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f5f7fa;
+            color: #222;
+        }
+        nav {
+            background: #1f3a5f;
+            color: white;
+            padding: 14px 30px;
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 16px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        th, td {
+            border-bottom: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+        }
+        th {
+            background: #eef4ff;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 16px;
+            border-radius: 6px;
+            color: white;
+            background: #1f3a5f;
+            text-decoration: none;
+            border: none;
+            cursor: pointer;
+        }
+        .btn-danger {
+            background: #b22222;
+        }
+        .btn-success {
+            background: #2e7d32;
+        }
+        .btn-small {
+            padding: 6px 10px;
+            font-size: 0.9rem;
+        }
+        .messages {
+            list-style: none;
+            padding: 0;
+            margin: 0 0 20px;
+        }
+        .messages li {
+            padding: 10px 15px;
+            border-radius: 6px;
+            margin-bottom: 10px;
+            background: #e8f5e9;
+            color: #1b5e20;
+        }
+        .messages li.warning {
+            background: #fff3cd;
+            color: #7a5600;
+        }
+        .messages li.error {
+            background: #fdecea;
+            color: #b3261e;
+        }
+        .messages li.info {
+            background: #e8f0fe;
+            color: #0b57d0;
+        }
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        input, select {
+            padding: 10px 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 1rem;
+        }
+        label {
+            font-weight: bold;
+        }
+        .actions {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .status {
+            display: inline-block;
+            padding: 4px 8px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: bold;
+        }
+        .status-ok {
+            background: #dfeee2;
+            color: #2e7d32;
+        }
+        .status-warning {
+            background: #fff4d6;
+            color: #9a6a00;
+        }
+        .status-danger {
+            background: #f9d9d9;
+            color: #9d1d1d;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="{% url 'home' %}">Biblioteca Online</a>
+
+        {% if user.is_authenticated %}
+            {% if user.is_librarian %}
+                <a href="{% url 'dashboard' %}">Dashboard</a>
+                <a href="{% url 'livro_list' %}">Livros</a>
+                <a href="{% url 'emprestimo_list' %}">Empréstimos</a>
+            {% else %}
+                <a href="{% url 'dashboard' %}">Dashboard</a>
+                <a href="{% url 'meus_emprestimos' %}">Meus empréstimos</a>
+            {% endif %}
+            <span>Olá, {{ user.username }}</span>
+            <a href="{% url 'logout' %}">Sair</a>
+        {% else %}
+            <a href="{% url 'login' %}">Login</a>
+            <a href="{% url 'register' %}">Cadastro</a>
+        {% endif %}
+    </nav>
+
+    <div class="container">
+        {% if messages %}
+            <ul class="messages">
+                {% for message in messages %}
+                    <li class="{{ message.tags }}">{{ message }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+
+        {% block content %}{% endblock %}
+    </div>
+</body>
+</html>

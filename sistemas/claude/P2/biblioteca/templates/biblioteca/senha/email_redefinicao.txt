@@ -1,0 +1,10 @@
+{% autoescape off %}
+Olá, {{ user.get_username }}!
+
+Recebemos um pedido para redefinir a senha da sua conta na Biblioteca Online.
+Acesse o link abaixo para escolher uma nova senha:
+
+{{ protocol }}://{{ domain }}{% url 'senha_redefinir_confirmar' uidb64=uid token=token %}
+
+Se você não fez esse pedido, ignore esta mensagem.
+{% endautoescape %}

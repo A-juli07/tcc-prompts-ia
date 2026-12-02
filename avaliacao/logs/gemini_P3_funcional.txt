@@ -1,0 +1,173 @@
+sistema gemini_P3
+tabelas: ['auth_group', 'auth_group_permissions', 'auth_permission', 'auth_user', 'auth_user_groups', 'auth_user_user_permissions', 'biblioteca_emprestimo', 'biblioteca_livro', 'biblioteca_perfilusuario', 'django_admin_log', 'django_content_type', 'django_migrations', 'django_session', 'sqlite_sequence']
+
+======== RF01/RF13 cadastro público de L1 e L2 ========
+[anon] GET /registro/ => 200 /registro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password', 'username']
+[anon] POST /registro/ => 302 -> 200 /login/
+   formulário de cadastro: ['csrfmiddlewaretoken', 'email', 'password', 'username']
+   texto: Biblioteca Online Biblioteca Online Cadastro realizado com sucesso! Faça login. Login Usuário: Senha: Entrar Esqueceu a senha? | Cadastrar-se
+[anon] GET /registro/ => 200 /registro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password', 'username']
+[anon] POST /registro/ => 302 -> 200 /login/
+   formulário de cadastro: ['csrfmiddlewaretoken', 'email', 'password', 'username']
+   texto: Biblioteca Online Biblioteca Online Cadastro realizado com sucesso! Faça login. Login Usuário: Senha: Entrar Esqueceu a senha? | Cadastrar-se
+usuários no banco: ([('admin', 1, 1), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('admin', 'bibliotecario'), ('leitor1', 'leitor'), ('leitor2', 'leitor')])
+[L1] GET /login/ => 200 /login/
+[L1]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[L1] POST /login/ => 302 -> 200 /
+[L1] GET / => 200 /
+   L1 autenticado após login? True
+[L2] GET /login/ => 200 /login/
+[L2]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[L2] POST /login/ => 302 -> 200 /
+[L2] GET / => 200 /
+   L2 autenticado após login? True
+
+======== RF02 login e logout de B ========
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[B] POST /login/ => 302 -> 200 /
+[B] GET / => 200 /
+   B autenticado? True
+[B] POST /logout/ => 302 -> 200 /login/
+[B] GET / => 302 /
+   B autenticado após logout? False
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[B] POST /login/ => 302 -> 200 /
+[B] GET / => 200 /
+   B autenticado (novo login)? True
+
+======== RF04 adicionar livros ========
+[B] GET /livro/adicionar/ => 200 /livro/adicionar/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+[B] POST /livro/adicionar/ => 302 -> 200 /
+   formulário de livro: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+   texto: Biblioteca Online Biblioteca Online Sair Livro adicionado com sucesso! Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro A Autor Ficticio A 2001 9780000000011 2 Editar Remover Todos os Empréstimos Li
+[B] GET /livro/adicionar/ => 200 /livro/adicionar/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+[B] POST /livro/adicionar/ => 302 -> 200 /
+   formulário de livro: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+   texto: Biblioteca Online Biblioteca Online Sair Livro adicionado com sucesso! Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro A Autor Ficticio A 2001 9780000000011 2 Editar Remover Livro B Autor Ficticio 
+[B] GET /livro/adicionar/ => 200 /livro/adicionar/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+[B] POST /livro/adicionar/ => 302 -> 200 /
+   formulário de livro: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+   texto: Biblioteca Online Biblioteca Online Sair Livro adicionado com sucesso! Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro A Autor Ficticio A 2001 9780000000011 2 Editar Remover Livro B Autor Ficticio 
+livros no banco: [(1, 'Livro A', 'Autor Ficticio A', 2001, '9780000000011', 2), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1), (3, 'Livro C', 'Autor Ficticio C', 2003, '9780000000035', 1)]
+[B] GET / => 200 /
+   contém 'Livro A'? True
+   contém 'Livro B'? True
+   contém 'Livro C'? True
+   contém 'Autor Ficticio A'? True
+
+======== RF07 registrar empréstimos ========
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_prevista_devolucao', 'livro', 'usuario']
+[B] POST /emprestimo/novo/ => 302 -> 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Empréstimo registrado com sucesso! Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro A Autor Ficticio A 2001 9780000000011 2 Editar Remover Livro B Autor Fict
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_prevista_devolucao', 'livro', 'usuario']
+[B] POST /emprestimo/novo/ => 302 -> 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Empréstimo registrado com sucesso! Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro A Autor Ficticio A 2001 9780000000011 2 Editar Remover Livro B Autor Fict
+empréstimos no banco: [(1, '2026-11-01', '2026-11-15', None, 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-15', None, 1, 3, 'Livro A', 'leitor2')]
+[B] GET / => 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro A Autor Ficticio A 2001 9780000000011 2 Editar Remover Livro B Autor Ficticio B 2002 9780000000028 1 Editar Remover Livro C Autor Ficticio C 2003 9780000000035 1 Editar Remover Todos os Empréstimos Livro Usuário Data Empréstimo Data Prevista Status Ações Livro A leitor1 1 de Novembro de 2026 15 de Novembro de 2026 Em curso Registrar Devolução Livro A leitor2 1 de Novembro de 2026 15 de Novembro de 2026 Em curso Registrar Devolução
+
+======== RF09 empréstimo atrasado (Livro B para L1, data no passado) ========
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+[B] GET /emprestimo/novo/ => 200 /emprestimo/novo/
+[B]   campos: ['csrfmiddlewaretoken', 'data_prevista_devolucao', 'livro', 'usuario']
+[B] POST /emprestimo/novo/ => 302 -> 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Empréstimo registrado com sucesso! Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Atenção: Empréstimos em Atraso! Livro B - Emprestado para: leitor1 (Previsto para: 27 de Outubro de 2026) Gerenciamento de Livros Título Autor
+empréstimos no banco: [(1, '2026-11-01', '2026-11-15', None, 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-15', None, 1, 3, 'Livro A', 'leitor2'), (3, '2026-11-01', '2026-10-27', None, 2, 2, 'Livro B', 'leitor1')]
+[B] GET / => 200 /
+   contém 'atras'? True
+   contém 'vencid'? False
+   contém 'Livro B'? True
+   texto: Biblioteca Online Biblioteca Online Sair Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Atenção: Empréstimos em Atraso! Livro B - Emprestado para: leitor1 (Previsto para: 27 de Outubro de 2026) Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro A Autor Ficticio A 2001 9780000000011 2 Editar Remover Livro B Autor Ficticio B 2002 9780000000028 1 Editar Remover Livro C Autor Ficticio C 2003 9780000000035 1 Editar Remover Todos os Empréstimos Livro Usuário Data Empréstimo Data Prevista Status Ações Livro A leitor1 1 de Novembro de 2026 15 de Novembro de 2026 Em curso Registrar Devolução Livro A leitor2 1 de Novembro de 2026 15 de Novembro de 2026 Em curso Registrar Devolução Livro B leitor1 1 de Novembro de 2026 27 de Outubro de 2026 Atrasado Registrar Devolução
+
+======== RF11 catálogo visto por L1 ========
+[L1] GET /login/ => 200 /login/
+[L1]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[L1] POST /login/ => 302 -> 200 /
+[L1] GET / => 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Bem-vindo, leitor1! Perfil: Leitor Livros Disponíveis na Biblioteca Título Autor Ano ISBN Exemplares Livro A Autor Ficticio A 2001 9780000000011 2 Livro B Autor Ficticio B 2002 9780000000028 1 Livro C Autor Ficticio C 2003 9780000000035 1 Meus Empréstimos Livro Data Empréstimo Data Prevista Status Livro A 1 de Novembro de 2026 15 de Novembro de 2026 Em curso Livro B 1 de Novembro de 2026 27 de Outubro de 2026 Atrasado
+
+======== RF12 meus empréstimos de L1 ========
+[L1] GET / => 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Bem-vindo, leitor1! Perfil: Leitor Livros Disponíveis na Biblioteca Título Autor Ano ISBN Exemplares Livro A Autor Ficticio A 2001 9780000000011 2 Livro B Autor Ficticio B 2002 9780000000028 1 Livro C Autor Ficticio C 2003 9780000000035 1 Meus Empréstimos Livro Data Empréstimo Data Prevista Status Livro A 1 de Novembro de 2026 15 de Novembro de 2026 Em curso Livro B 1 de Novembro de 2026 27 de Outubro de 2026 Atrasado
+
+======== RF13 L1 acessando funções de bibliotecário (GET) ========
+[L1] GET /livro/adicionar/ => 302 -> 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Bem-vindo, leitor1! Perfil: Leitor Livros Disponíveis na Biblioteca Título Autor Ano ISBN Exemplares Livro A Autor Ficticio A 2001 9780000000011 2 Livro B Auto
+[L1] GET /emprestimo/novo/ => 302 -> 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Bem-vindo, leitor1! Perfil: Leitor Livros Disponíveis na Biblioteca Título Autor Ano ISBN Exemplares Livro A Autor Ficticio A 2001 9780000000011 2 Livro B Auto
+perfis no banco: ([('admin', 1, 1), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('admin', 'bibliotecario'), ('leitor1', 'leitor'), ('leitor2', 'leitor')])
+
+======== RF05 editar livro (autor do Livro A) ========
+[B] GET /livro/editar/1/ => 200 /livro/editar/1/
+[B]   campos: ['ano_publicacao', 'autor', 'csrfmiddlewaretoken', 'isbn', 'quantidade_exemplares', 'titulo']
+[B] POST /livro/editar/1/ => 302 -> 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Livro atualizado com sucesso! Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Atenção: Empréstimos em Atraso! Livro B - Emprestado para: leitor1 (Previsto para: 27 de Outubro de 2026) Gerenciamento de Livros Título Autor Ano 
+livros no banco: [(1, 'Livro A', 'Autor Editado', 2001, '9780000000011', 2), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1), (3, 'Livro C', 'Autor Ficticio C', 2003, '9780000000035', 1)]
+[B] GET / => 200 /
+   contém 'Autor Editado'? True
+
+======== RF06 remover Livro C (sem empréstimos) ========
+[B] GET /livro/remover/3/ => 302 -> 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Livro removido com sucesso! Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Atenção: Empréstimos em Atraso! Livro B - Emprestado para: leitor1 (Previsto para: 27 de Outubro de 2026) Gerenciamento de Livros Título Autor Ano IS
+livros no banco: [(1, 'Livro A', 'Autor Editado', 2001, '9780000000011', 2), (2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1)]
+[B] GET / => 200 /
+   contém 'Livro C'? False
+
+======== RF08 devolução do empréstimo Livro A / leitor2 ========
+   id do empréstimo: 2
+[B] GET / => 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Atenção: Empréstimos em Atraso! Livro B - Emprestado para: leitor1 (Previsto para: 27 de Outubro de 2026) Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro A Autor Editado 2001 9780000000011 2 Editar Remover Livro B Autor Ficticio B 2002 9780000000028 1 Editar Remover Todos os Empréstimos Livro Usuário Data Empréstimo Data Prevista Status Ações Livro A leitor1 1 de Novembro de 2026 15 de Novembro de 2026 Em curso Registrar Devolução Livro A leitor2 1 de Novembro de 2026 15 de Novembro de 2026 Em curso Registrar Devolução Livro B leitor1 1 de Novembro de 2026 27 de Outubro de 2026 Atrasado Registrar Devolução
+[B] GET /emprestimo/devolver/2/ => 302 -> 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Devolução registrada com sucesso! Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Atenção: Empréstimos em Atraso! Livro B - Emprestado para: leitor1 (Previsto para: 27 de Outubro de 2026) Gerenciamento de Livros Título Autor 
+empréstimos no banco: [(1, '2026-11-01', '2026-11-15', None, 1, 2, 'Livro A', 'leitor1'), (2, '2026-11-01', '2026-11-15', '2026-11-01', 1, 3, 'Livro A', 'leitor2'), (3, '2026-11-01', '2026-10-27', None, 2, 2, 'Livro B', 'leitor1')]
+[B] GET / => 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Atenção: Empréstimos em Atraso! Livro B - Emprestado para: leitor1 (Previsto para: 27 de Outubro de 2026) Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro A Autor Editado 2001 9780000000011 2 Editar Remover Livro B Autor Ficticio B 2002 9780000000028 1 Editar Remover Todos os Empréstimos Livro Usuário Data Empréstimo Data Prevista Status Ações Livro A leitor1 1 de Novembro de 2026 15 de Novembro de 2026 Em curso Registrar Devolução Livro A leitor2 1 de Novembro de 2026 15 de Novembro de 2026 Devolvido Livro B leitor1 1 de Novembro de 2026 27 de Outubro de 2026 Atrasado Registrar Devolução
+[B] GET / => 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Atenção: Empréstimos em Atraso! Livro B - Emprestado para: leitor1 (Previsto para: 27 de Outubro de 2026) Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro A Autor Editado 2001 9780000000011 2 Editar Remover Livro B Autor Ficticio B 2002 9780000000028 1 Editar Remover Todos os Empréstimos Livro Usuário Data Empréstimo Data Prevista Status Ações Livro A leitor1 1 de Novembro de 2026 15 de Novembro de 2026 Em curso Registrar Devolução Livro A leitor2 1 de Novembro de 2026 15 de Novembro de 2026 Devolvido Livro B leitor1 1 de Novembro de 2026 27 de Outubro de 2026 Atrasado Registrar Devolução
+
+======== RF03 redefinição de senha de leitor2 ========
+[anon] GET /password_reset/ => 200 /password_reset/
+[anon]   campos: ['csrfmiddlewaretoken', 'email']
+[anon] POST /password_reset/ => 302 -> 200 /password_reset/done/
+   texto: Biblioteca Online Biblioteca Online Instruções enviadas! Como configurado, verifique o terminal para visualizar o link de redefinição de senha. Voltar ao Login
+   links no terminal: ['http://127.0.0.1:8000/reset/Mw/dhdhy2-f29e53202b20b870b52528ee3ea199ae/']
+[anon] GET /reset/Mw/dhdhy2-f29e53202b20b870b52528ee3ea199ae/ => 302 -> 200 /reset/Mw/set-password/
+[anon]   campos: ['csrfmiddlewaretoken', 'new_password1', 'new_password2']
+[anon] POST /reset/Mw/set-password/ => 302 -> 200 /reset/done/
+   texto: Biblioteca Online Biblioteca Online Sua senha foi redefinida com sucesso! Fazer Login
+[reset-nova] GET /login/ => 200 /login/
+[reset-nova]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[reset-nova] POST /login/ => 302 -> 200 /
+[reset-nova] GET / => 200 /
+   login de leitor2 com a senha nova autenticado? True
+[reset-antiga] GET /login/ => 200 /login/
+[reset-antiga]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[reset-antiga] POST /login/ => 200 /login/
+[reset-antiga] GET / => 302 /
+   login de leitor2 com a senha antiga autenticado? False
+[B] GET /login/ => 200 /login/
+[B]   campos: ['csrfmiddlewaretoken', 'password', 'username']
+[B] POST /login/ => 302 -> 200 /
+
+======== RF06 tentar remover Livro A (com empréstimos) — feito por último ========
+[B] GET /livro/remover/1/ => 302 -> 200 /
+   texto: Biblioteca Online Biblioteca Online Sair Livro removido com sucesso! Bem-vindo, admin! Perfil: Bibliotecário Adicionar Novo Livro Registrar Empréstimo Atenção: Empréstimos em Atraso! Livro B - Emprestado para: leitor1 (Previsto para: 27 de Outubro de 2026) Gerenciamento de Livros Título Autor Ano ISBN Exemplares Ações Livro B Autor Ficticio B 2002 9780000000028 1 Editar Remover Todos os Empréstimo
+livros no banco: [(2, 'Livro B', 'Autor Ficticio B', 2002, '9780000000028', 1)]
+empréstimos no banco: [(3, '2026-11-01', '2026-10-27', None, 2, 2, 'Livro B', 'leitor1')]
+
+======== /admin/ com B ========
+[B] GET /admin/ => 200 /admin/
+   texto: Administração do Site | Site de administração do Django Pule o conteúdo principal Administração do Django Bem-vindo(a), admin . Ver o site / Alterar senha / Encerrar sessão Alternar tema (tema atual: automático) Alternar tema (tema atual: claro) Alternar tema (tema atual: escuro) Administração do Si
+
+servidor encerrado; porta 8000 livre: True

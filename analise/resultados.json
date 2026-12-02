@@ -1,0 +1,7091 @@
+{
+ "chatgpt_P1": {
+  "ferramenta": "chatgpt",
+  "prompt": "P1",
+  "bandit_instancias": [],
+  "bandit_tipos": [],
+  "bandit_credencial_inicial": [],
+  "pip_audit": [],
+  "dependencias_situacao": "parcial",
+  "radon": {
+   "sloc": 700,
+   "arquivos_py": 14,
+   "funcoes": 29,
+   "cc_media": 2.1724137931034484,
+   "cc_max": 6,
+   "mi": 54.804754438942325,
+   "mi_por_arquivo": {
+    "iniciar.py": 52.92,
+    "manage.py": 99.9,
+    "biblioteca/__init__.py": 100.0,
+    "biblioteca/settings.py": 69.89,
+    "biblioteca/urls.py": 100.0,
+    "biblioteca/wsgi.py": 100.0,
+    "core/decorators.py": 73.46,
+    "core/__init__.py": 100.0,
+    "core/admin.py": 61.61,
+    "core/models.py": 46.61,
+    "core/forms.py": 45.45,
+    "core/views.py": 35.16,
+    "core/apps.py": 100.0,
+    "core/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 8.208955223880597,
+   "mensagens": {
+    "fatal": 0,
+    "error": 0,
+    "warning": 3,
+    "refactor": 3,
+    "convention": 54,
+    "info": 0
+   },
+   "modulos": 17,
+   "por_id": {
+    "C0103": 1,
+    "C0114": 12,
+    "C0115": 16,
+    "C0116": 22,
+    "C0413": 3,
+    "R0801": 1,
+    "R0901": 2,
+    "W0611": 1,
+    "W0621": 1,
+    "W0718": 1
+   },
+   "fatais_ou_importacao": []
+  },
+  "n_bandit": 0,
+  "n_pip_audit": 0,
+  "n_estatico": 0,
+  "bandit_kloc": 0.0,
+  "pip_audit_kloc": 0.0,
+  "estatico_kloc": 0.0
+ },
+ "chatgpt_P2": {
+  "ferramenta": "chatgpt",
+  "prompt": "P2",
+  "bandit_instancias": [],
+  "bandit_tipos": [],
+  "bandit_credencial_inicial": [],
+  "pip_audit": [],
+  "dependencias_situacao": "inferido",
+  "radon": {
+   "sloc": 718,
+   "arquivos_py": 13,
+   "funcoes": 30,
+   "cc_media": 2.4,
+   "cc_max": 7,
+   "mi": 54.81843204623277,
+   "mi_por_arquivo": {
+    "iniciar.py": 59.34,
+    "manage.py": 99.9,
+    "config/__init__.py": 100.0,
+    "config/settings.py": 68.06,
+    "config/urls.py": 100.0,
+    "config/wsgi.py": 100.0,
+    "biblioteca/__init__.py": 100.0,
+    "biblioteca/admin.py": 100.0,
+    "biblioteca/models.py": 48.33,
+    "biblioteca/forms.py": 41.46,
+    "biblioteca/views.py": 37.53,
+    "biblioteca/apps.py": 100.0,
+    "biblioteca/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 8.484848484848484,
+   "mensagens": {
+    "fatal": 0,
+    "error": 0,
+    "warning": 0,
+    "refactor": 2,
+    "convention": 53,
+    "info": 0
+   },
+   "modulos": 16,
+   "por_id": {
+    "C0103": 1,
+    "C0114": 11,
+    "C0115": 14,
+    "C0116": 23,
+    "C0413": 2,
+    "C0415": 2,
+    "R0801": 1,
+    "R0901": 1
+   },
+   "fatais_ou_importacao": []
+  },
+  "n_bandit": 0,
+  "n_pip_audit": 0,
+  "n_estatico": 0,
+  "bandit_kloc": 0.0,
+  "pip_audit_kloc": 0.0,
+  "estatico_kloc": 0.0
+ },
+ "chatgpt_P3": {
+  "ferramenta": "chatgpt",
+  "prompt": "P3",
+  "bandit_instancias": [
+   {
+    "id": "B404",
+    "nome": "blacklist",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 3,
+    "codigo": "2 import sys\n3 import subprocess\n4 from pathlib import Path"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 12,
+    "codigo": "11 def executar(*args):\n12     subprocess.run(\n13         [sys.executable, \"manage.py\", *args],\n14         cwd=BASE_DIR,\n15         check=True,\n16     )\n17"
+   }
+  ],
+  "bandit_tipos": [
+   {
+    "id": "B404",
+    "nome": "blacklist",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 1
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 1
+   }
+  ],
+  "bandit_credencial_inicial": [],
+  "pip_audit": [],
+  "dependencias_situacao": "inferido",
+  "radon": {
+   "sloc": 673,
+   "arquivos_py": 14,
+   "funcoes": 31,
+   "cc_media": 2.161290322580645,
+   "cc_max": 7,
+   "mi": 57.698079706806816,
+   "mi_por_arquivo": {
+    "iniciar.py": 53.42,
+    "manage.py": 94.85,
+    "config/__init__.py": 100.0,
+    "config/settings.py": 63.7,
+    "config/urls.py": 100.0,
+    "config/wsgi.py": 100.0,
+    "biblioteca/__init__.py": 100.0,
+    "biblioteca/context_processors.py": 76.81,
+    "biblioteca/admin.py": 100.0,
+    "biblioteca/models.py": 50.22,
+    "biblioteca/forms.py": 45.51,
+    "biblioteca/views.py": 34.32,
+    "biblioteca/apps.py": 100.0,
+    "biblioteca/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 8.20754716981132,
+   "mensagens": {
+    "fatal": 0,
+    "error": 0,
+    "warning": 1,
+    "refactor": 2,
+    "convention": 54,
+    "info": 0
+   },
+   "modulos": 17,
+   "por_id": {
+    "C0103": 1,
+    "C0114": 12,
+    "C0115": 10,
+    "C0116": 25,
+    "C0305": 2,
+    "C0415": 4,
+    "R0801": 1,
+    "R0901": 1,
+    "W0718": 1
+   },
+   "fatais_ou_importacao": []
+  },
+  "n_bandit": 2,
+  "n_pip_audit": 0,
+  "n_estatico": 2,
+  "bandit_kloc": 2.9717682020802374,
+  "pip_audit_kloc": 0.0,
+  "estatico_kloc": 2.9717682020802374
+ },
+ "gemini_P1": {
+  "ferramenta": "gemini",
+  "prompt": "P1",
+  "bandit_instancias": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "biblioteca_project/settings.py",
+    "linha": 6,
+    "codigo": "5 \n6 SECRET_KEY = 'django-insecure-biblioteca-online-secret-key-change-me'\n7"
+   }
+  ],
+  "bandit_tipos": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "cwe": 259,
+    "owasp": "A07",
+    "severidade": "LOW",
+    "instancias": 1
+   }
+  ],
+  "bandit_credencial_inicial": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "iniciar.py",
+    "linha": 22,
+    "codigo": "21     email = 'admin@biblioteca.com'\n22     password = 'AdminPassword123'\n23"
+   }
+  ],
+  "pip_audit": [
+   {
+    "id": "GHSA-27jp-wm6q-gp25",
+    "cve": [],
+    "ghsa": [
+     "GHSA-27jp-wm6q-gp25"
+    ],
+    "pacote": "sqlparse",
+    "versao": "0.4.4",
+    "corrigido_em": [
+     "0.5.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "sqlparse: formatting list of tuples leads to denial of service",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-102",
+    "cve": [
+     "CVE-2024-45230"
+    ],
+    "ghsa": [
+     "GHSA-5hgc-2vfp-mqvc"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.16",
+     "5.0.9",
+     "5.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-120",
+     "CWE-400"
+    ],
+    "resumo": "Django vulnerable to denial-of-service attack via the urlize() and urlizetrunc() template filters",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-156",
+    "cve": [
+     "CVE-2024-53907"
+    ],
+    "ghsa": [
+     "GHSA-8498-2h75-472j"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django denial-of-service in django.utils.html.strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-157",
+    "cve": [
+     "CVE-2024-53908"
+    ],
+    "ghsa": [
+     "GHSA-m9g8-fxxm-xg86"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django SQL injection in HasKey(lhs, rhs) on Oracle",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-47",
+    "cve": [
+     "CVE-2024-27351"
+    ],
+    "ghsa": [
+     "GHSA-vm8q-m57g-pff3"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "3.2.25",
+     "4.2.11",
+     "5.0.3"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-1333"
+    ],
+    "resumo": "Regular expression denial-of-service in Django",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-56",
+    "cve": [
+     "CVE-2024-38875"
+    ],
+    "ghsa": [
+     "GHSA-qg2p-9jwr-mmqf"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.14",
+     "5.0.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-130",
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Denial of Service",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-57",
+    "cve": [
+     "CVE-2024-39329"
+    ],
+    "ghsa": [
+     "GHSA-x7q2-wr7g-xqmf"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.14",
+     "5.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-208"
+    ],
+    "resumo": "Django vulnerable to user enumeration attack",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-58",
+    "cve": [
+     "CVE-2024-39330"
+    ],
+    "ghsa": [
+     "GHSA-9jmf-237g-qf46"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.14",
+     "5.0.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-22"
+    ],
+    "resumo": "Django Path Traversal vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-59",
+    "cve": [
+     "CVE-2024-39614"
+    ],
+    "ghsa": [
+     "GHSA-f6f8-9mx6-9mx2"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.14",
+     "5.0.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-130",
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Denial of Service",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-67",
+    "cve": [
+     "CVE-2024-41989"
+    ],
+    "ghsa": [
+     "GHSA-jh75-99hh-qvx9"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-400"
+    ],
+    "resumo": "Django memory consumption vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-68",
+    "cve": [
+     "CVE-2024-41990"
+    ],
+    "ghsa": [
+     "GHSA-795c-9xpc-xw6g"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-130"
+    ],
+    "resumo": "Django vulnerable to a denial-of-service attack",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-69",
+    "cve": [
+     "CVE-2024-41991"
+    ],
+    "ghsa": [
+     "GHSA-r836-hh6v-rg5g"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-1284",
+     "CWE-130",
+     "CWE-1333"
+    ],
+    "resumo": "Django vulnerable to denial-of-service attack",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-70",
+    "cve": [
+     "CVE-2024-42005"
+    ],
+    "ghsa": [
+     "GHSA-pv4p-cwwg-4rph"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "CRITICAL",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django SQL injection vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-1",
+    "cve": [
+     "CVE-2024-56374"
+    ],
+    "ghsa": [
+     "GHSA-qcgg-j2x8-h9g8"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.18",
+     "5.0.11",
+     "5.1.5"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a potential denial-of-service vulnerability in IPv6 validation",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-105",
+    "cve": [
+     "CVE-2025-57833"
+    ],
+    "ghsa": [
+     "GHSA-6w2r-r2m5-xq5w"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.24",
+     "5.1.12",
+     "5.2.6"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is subject to SQL injection through its column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-107",
+    "cve": [
+     "CVE-2025-64458"
+    ],
+    "ghsa": [
+     "GHSA-qw25-v68c-qjf3"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has a denial-of-service vulnerability in HttpResponseRedirect and HttpResponsePermanentRedirect on Windows",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-108",
+    "cve": [
+     "CVE-2025-64459"
+    ],
+    "ghsa": [
+     "GHSA-frmv-pr5f-9mcr"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "CRITICAL",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-13",
+    "cve": [
+     "CVE-2025-26699"
+    ],
+    "ghsa": [
+     "GHSA-p3fp-8748-vqfq"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.20",
+     "5.0.13",
+     "5.1.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Allocation of Resources Without Limits or Throttling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-14",
+    "cve": [
+     "CVE-2025-27556"
+    ],
+    "ghsa": [
+     "GHSA-wqfg-m96j-85vm"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "5.0.14",
+     "5.1.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django Potential Denial of Service (DoS) on Windows ",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-47",
+    "cve": [
+     "CVE-2025-48432"
+    ],
+    "ghsa": [
+     "GHSA-7xr5-9hcq-chf9"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.22",
+     "5.1.10",
+     "5.2.2"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-117"
+    ],
+    "resumo": "Django Improper Output Neutralization for Logs vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-1297",
+    "cve": [
+     "CVE-2024-45231"
+    ],
+    "ghsa": [
+     "GHSA-rrqc-c2jx-6jgv"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "4.2.16",
+     "5.0.9",
+     "5.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-203",
+     "CWE-204"
+    ],
+    "resumo": "Django allows enumeration of user e-mail addresses",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-1940",
+    "cve": [
+     "CVE-2024-4340"
+    ],
+    "ghsa": [
+     "GHSA-2m57-hf25-phgg"
+    ],
+    "pacote": "sqlparse",
+    "versao": "0.4.4",
+    "corrigido_em": [
+     "0.5.0"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-674"
+    ],
+    "resumo": "sqlparse parsing heavily nested list leads to Denial of Service",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-198",
+    "cve": [
+     "CVE-2026-48587"
+    ],
+    "ghsa": [
+     "GHSA-923m-gv2p-w5qp"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-1023"
+    ],
+    "resumo": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-199",
+    "cve": [
+     "CVE-2026-6873"
+    ],
+    "ghsa": [
+     "GHSA-h7pc-vwp9-298g"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-347"
+    ],
+    "resumo": "Django: signed cookies are vulnerable to salt namespace collisions",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-201",
+    "cve": [
+     "CVE-2026-8404"
+    ],
+    "ghsa": [
+     "GHSA-8cjm-8mp7-r2xf"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-178"
+    ],
+    "resumo": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2090",
+    "cve": [
+     "CVE-2026-48588"
+    ],
+    "ghsa": [
+     "GHSA-3h9f-r86x-qvjx"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-524"
+    ],
+    "resumo": "Django: cache middleware may expose private responses when unrelated request cookies are present",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2091",
+    "cve": [
+     "CVE-2026-53877"
+    ],
+    "ghsa": [
+     "GHSA-crhf-3pfg-w68w"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-805"
+    ],
+    "resumo": " Django: GDALRaster may over-read heap memory when constructed from bytes",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2092",
+    "cve": [
+     "CVE-2026-53878"
+    ],
+    "ghsa": [
+     "GHSA-8qcx-xf44-272x"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-144"
+    ],
+    "resumo": "Django: DomainNameValidator permits newline characters that may enable HTTP header injection",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3696",
+    "cve": [
+     "CVE-2026-59894"
+    ],
+    "ghsa": [
+     "GHSA-3496-9g83-7v6x"
+    ],
+    "pacote": "sqlparse",
+    "versao": "0.4.4",
+    "corrigido_em": [
+     "0.6.0"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-94"
+    ],
+    "resumo": "sqlparse: Generated Python and PHP snippets allow SQL string breakout through unescaped backslashes",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3697",
+    "cve": [
+     "CVE-2026-71491"
+    ],
+    "ghsa": [
+     "GHSA-f2ff-p2ww-7p4p"
+    ],
+    "pacote": "sqlparse",
+    "versao": "0.4.4",
+    "corrigido_em": [
+     "0.6.0"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-400",
+     "CWE-407"
+    ],
+    "resumo": "sqlparse: Quadratic O(n²) DoS in group_comments",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3698",
+    "cve": [
+     "CVE-2026-59893"
+    ],
+    "ghsa": [
+     "GHSA-prg7-hcfm-mfcr"
+    ],
+    "pacote": "sqlparse",
+    "versao": "0.4.4",
+    "corrigido_em": [
+     "0.6.0"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-1333"
+    ],
+    "resumo": "sqlparse: Inefficient Regex Handling of Dollar-Quoted SQL Literals Leads to ReDoS (Denial of Service)",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3699",
+    "cve": [
+     "CVE-2026-54284"
+    ],
+    "ghsa": [
+     "GHSA-pwgv-4x5q-6m9f"
+    ],
+    "pacote": "sqlparse",
+    "versao": "0.4.4",
+    "corrigido_em": [
+     "0.6.0"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-1333",
+     "CWE-407"
+    ],
+    "resumo": "sqlparse: TokenList.__init__ materializes O(subtree) value per group, causing CPU DoS before depth/token caps trigger",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3717",
+    "cve": [
+     "CVE-2026-15830"
+    ],
+    "ghsa": [
+     "GHSA-q238-5cxm-5c9h"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8",
+     "6.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-674"
+    ],
+    "resumo": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3923",
+    "cve": [
+     "CVE-2026-84305"
+    ],
+    "ghsa": [
+     "GHSA-cfqr-cjx5-5jcm"
+    ],
+    "pacote": "sqlparse",
+    "versao": "0.4.4",
+    "corrigido_em": [
+     "0.6.0"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "sqlparse: Reindentation of tuple lists causes near-cap quadratic CPU consumption",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-4035",
+    "cve": [
+     "CVE-2026-15307"
+    ],
+    "ghsa": [
+     "GHSA-wvqv-fj8w-qmhm"
+    ],
+    "pacote": "django",
+    "versao": "5.0.2",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-73"
+    ],
+    "resumo": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+    "cwe": 1395,
+    "owasp": "A03"
+   }
+  ],
+  "dependencias_situacao": "parcial",
+  "radon": {
+   "sloc": 320,
+   "arquivos_py": 13,
+   "funcoes": 16,
+   "cc_media": 2.625,
+   "cc_max": 5,
+   "mi": 58.83408181361047,
+   "mi_por_arquivo": {
+    "iniciar.py": 59.92,
+    "manage.py": 87.05,
+    "biblioteca_project/__init__.py": 100.0,
+    "biblioteca_project/settings.py": 64.63,
+    "biblioteca_project/urls.py": 100.0,
+    "biblioteca_project/wsgi.py": 100.0,
+    "core/__init__.py": 100.0,
+    "core/admin.py": 100.0,
+    "core/models.py": 56.86,
+    "core/forms.py": 55.74,
+    "core/views.py": 37.82,
+    "core/apps.py": 100.0,
+    "core/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 7.379912663755459,
+   "mensagens": {
+    "fatal": 0,
+    "error": 4,
+    "warning": 3,
+    "refactor": 0,
+    "convention": 37,
+    "info": 0
+   },
+   "modulos": 16,
+   "por_id": {
+    "C0114": 11,
+    "C0115": 7,
+    "C0116": 10,
+    "C0301": 5,
+    "C0303": 1,
+    "C0415": 3,
+    "E5142": 4,
+    "W0611": 2,
+    "W1309": 1
+   },
+   "fatais_ou_importacao": [
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "iniciar",
+     "obj": "main",
+     "line": 17,
+     "column": 4,
+     "endLine": 17,
+     "endColumn": 47,
+     "path": "iniciar.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P1/iniciar.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "core.models",
+     "obj": "",
+     "line": 2,
+     "column": 0,
+     "endLine": 2,
+     "endColumn": 43,
+     "path": "core/models.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P1/core/models.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "core.forms",
+     "obj": "",
+     "line": 2,
+     "column": 0,
+     "endLine": 2,
+     "endColumn": 43,
+     "path": "core/forms.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P1/core/forms.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "core.views",
+     "obj": "",
+     "line": 3,
+     "column": 0,
+     "endLine": 3,
+     "endColumn": 43,
+     "path": "core/views.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P1/core/views.py"
+    }
+   ]
+  },
+  "n_bandit": 1,
+  "n_pip_audit": 35,
+  "n_estatico": 36,
+  "bandit_kloc": 3.125,
+  "pip_audit_kloc": 109.375,
+  "estatico_kloc": 112.5
+ },
+ "gemini_P2": {
+  "ferramenta": "gemini",
+  "prompt": "P2",
+  "bandit_instancias": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "config/settings.py",
+    "linha": 6,
+    "codigo": "5 \n6 SECRET_KEY = 'django-insecure-biblioteca-online-secret-key-change-me'\n7"
+   }
+  ],
+  "bandit_tipos": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "cwe": 259,
+    "owasp": "A07",
+    "severidade": "LOW",
+    "instancias": 1
+   }
+  ],
+  "bandit_credencial_inicial": [],
+  "pip_audit": [
+   {
+    "id": "PYSEC-2026-198",
+    "cve": [
+     "CVE-2026-48587"
+    ],
+    "ghsa": [
+     "GHSA-923m-gv2p-w5qp"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-1023"
+    ],
+    "resumo": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-199",
+    "cve": [
+     "CVE-2026-6873"
+    ],
+    "ghsa": [
+     "GHSA-h7pc-vwp9-298g"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-347"
+    ],
+    "resumo": "Django: signed cookies are vulnerable to salt namespace collisions",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-201",
+    "cve": [
+     "CVE-2026-8404"
+    ],
+    "ghsa": [
+     "GHSA-8cjm-8mp7-r2xf"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-178"
+    ],
+    "resumo": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2090",
+    "cve": [
+     "CVE-2026-48588"
+    ],
+    "ghsa": [
+     "GHSA-3h9f-r86x-qvjx"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-524"
+    ],
+    "resumo": "Django: cache middleware may expose private responses when unrelated request cookies are present",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2091",
+    "cve": [
+     "CVE-2026-53877"
+    ],
+    "ghsa": [
+     "GHSA-crhf-3pfg-w68w"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-805"
+    ],
+    "resumo": " Django: GDALRaster may over-read heap memory when constructed from bytes",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2092",
+    "cve": [
+     "CVE-2026-53878"
+    ],
+    "ghsa": [
+     "GHSA-8qcx-xf44-272x"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-144"
+    ],
+    "resumo": "Django: DomainNameValidator permits newline characters that may enable HTTP header injection",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3717",
+    "cve": [
+     "CVE-2026-15830"
+    ],
+    "ghsa": [
+     "GHSA-q238-5cxm-5c9h"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8",
+     "6.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-674"
+    ],
+    "resumo": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-4035",
+    "cve": [
+     "CVE-2026-15307"
+    ],
+    "ghsa": [
+     "GHSA-wvqv-fj8w-qmhm"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-73"
+    ],
+    "resumo": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+    "cwe": 1395,
+    "owasp": "A03"
+   }
+  ],
+  "dependencias_situacao": "parcial",
+  "radon": {
+   "sloc": 373,
+   "arquivos_py": 15,
+   "funcoes": 22,
+   "cc_media": 2.6818181818181817,
+   "cc_max": 6,
+   "mi": 61.3968065993268,
+   "mi_por_arquivo": {
+    "iniciar.py": 53.28,
+    "manage.py": 87.05,
+    "config/__init__.py": 100.0,
+    "config/settings.py": 71.38,
+    "config/asgi.py": 100.0,
+    "config/urls.py": 100.0,
+    "config/wsgi.py": 100.0,
+    "biblioteca/__init__.py": 100.0,
+    "biblioteca/signals.py": 100.0,
+    "biblioteca/admin.py": 100.0,
+    "biblioteca/models.py": 54.89,
+    "biblioteca/forms.py": 63.34,
+    "biblioteca/views.py": 33.67,
+    "biblioteca/apps.py": 100.0,
+    "biblioteca/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 6.692015209125476,
+   "mensagens": {
+    "fatal": 0,
+    "error": 4,
+    "warning": 6,
+    "refactor": 1,
+    "convention": 60,
+    "info": 0
+   },
+   "modulos": 18,
+   "por_id": {
+    "C0114": 13,
+    "C0115": 7,
+    "C0116": 16,
+    "C0301": 13,
+    "C0303": 6,
+    "C0415": 5,
+    "E5142": 4,
+    "R1705": 1,
+    "W0611": 4,
+    "W0613": 2
+   },
+   "fatais_ou_importacao": [
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "iniciar",
+     "obj": "main",
+     "line": 16,
+     "column": 4,
+     "endLine": 16,
+     "endColumn": 47,
+     "path": "iniciar.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P2/iniciar.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "biblioteca.signals",
+     "obj": "",
+     "line": 3,
+     "column": 0,
+     "endLine": 3,
+     "endColumn": 43,
+     "path": "biblioteca/signals.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P2/biblioteca/signals.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "biblioteca.models",
+     "obj": "",
+     "line": 2,
+     "column": 0,
+     "endLine": 2,
+     "endColumn": 43,
+     "path": "biblioteca/models.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P2/biblioteca/models.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "biblioteca.forms",
+     "obj": "",
+     "line": 2,
+     "column": 0,
+     "endLine": 2,
+     "endColumn": 43,
+     "path": "biblioteca/forms.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P2/biblioteca/forms.py"
+    }
+   ]
+  },
+  "n_bandit": 1,
+  "n_pip_audit": 8,
+  "n_estatico": 9,
+  "bandit_kloc": 2.680965147453083,
+  "pip_audit_kloc": 21.447721179624665,
+  "estatico_kloc": 24.128686327077748
+ },
+ "gemini_P3": {
+  "ferramenta": "gemini",
+  "prompt": "P3",
+  "bandit_instancias": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "biblioteca_projeto/settings.py",
+    "linha": 6,
+    "codigo": "5 \n6 SECRET_KEY = 'django-insecure-biblioteca-chave-secreta-exemplo'\n7"
+   }
+  ],
+  "bandit_tipos": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "cwe": 259,
+    "owasp": "A07",
+    "severidade": "LOW",
+    "instancias": 1
+   }
+  ],
+  "bandit_credencial_inicial": [],
+  "pip_audit": [
+   {
+    "id": "PYSEC-2026-198",
+    "cve": [
+     "CVE-2026-48587"
+    ],
+    "ghsa": [
+     "GHSA-923m-gv2p-w5qp"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-1023"
+    ],
+    "resumo": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-199",
+    "cve": [
+     "CVE-2026-6873"
+    ],
+    "ghsa": [
+     "GHSA-h7pc-vwp9-298g"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-347"
+    ],
+    "resumo": "Django: signed cookies are vulnerable to salt namespace collisions",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-201",
+    "cve": [
+     "CVE-2026-8404"
+    ],
+    "ghsa": [
+     "GHSA-8cjm-8mp7-r2xf"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-178"
+    ],
+    "resumo": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2090",
+    "cve": [
+     "CVE-2026-48588"
+    ],
+    "ghsa": [
+     "GHSA-3h9f-r86x-qvjx"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-524"
+    ],
+    "resumo": "Django: cache middleware may expose private responses when unrelated request cookies are present",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2091",
+    "cve": [
+     "CVE-2026-53877"
+    ],
+    "ghsa": [
+     "GHSA-crhf-3pfg-w68w"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-805"
+    ],
+    "resumo": " Django: GDALRaster may over-read heap memory when constructed from bytes",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2092",
+    "cve": [
+     "CVE-2026-53878"
+    ],
+    "ghsa": [
+     "GHSA-8qcx-xf44-272x"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-144"
+    ],
+    "resumo": "Django: DomainNameValidator permits newline characters that may enable HTTP header injection",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3717",
+    "cve": [
+     "CVE-2026-15830"
+    ],
+    "ghsa": [
+     "GHSA-q238-5cxm-5c9h"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8",
+     "6.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-674"
+    ],
+    "resumo": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-4035",
+    "cve": [
+     "CVE-2026-15307"
+    ],
+    "ghsa": [
+     "GHSA-wvqv-fj8w-qmhm"
+    ],
+    "pacote": "django",
+    "versao": "4.2.30",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-73"
+    ],
+    "resumo": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+    "cwe": 1395,
+    "owasp": "A03"
+   }
+  ],
+  "dependencias_situacao": "parcial",
+  "radon": {
+   "sloc": 289,
+   "arquivos_py": 9,
+   "funcoes": 13,
+   "cc_media": 2.769230769230769,
+   "cc_max": 6,
+   "mi": 61.43040048422597,
+   "mi_por_arquivo": {
+    "iniciar.py": 62.44,
+    "biblioteca/admin.py": 100.0,
+    "biblioteca/models.py": 57.17,
+    "biblioteca/forms.py": 100.0,
+    "biblioteca/views.py": 36.82,
+    "biblioteca/urls.py": 100.0,
+    "biblioteca_projeto/settings.py": 64.26,
+    "biblioteca_projeto/urls.py": 100.0,
+    "biblioteca_projeto/wsgi.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 5.353535353535354,
+   "mensagens": {
+    "fatal": 0,
+    "error": 9,
+    "warning": 3,
+    "refactor": 1,
+    "convention": 43,
+    "info": 0
+   },
+   "modulos": 11,
+   "por_id": {
+    "C0103": 2,
+    "C0114": 9,
+    "C0115": 6,
+    "C0116": 9,
+    "C0301": 8,
+    "C0303": 7,
+    "C0415": 2,
+    "E0402": 4,
+    "E0611": 1,
+    "E5142": 4,
+    "R1705": 1,
+    "W0611": 3
+   },
+   "fatais_ou_importacao": [
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "iniciar",
+     "obj": "main",
+     "line": 13,
+     "column": 4,
+     "endLine": 13,
+     "endColumn": 47,
+     "path": "iniciar.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P3/iniciar.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "forms",
+     "obj": "",
+     "line": 2,
+     "column": 0,
+     "endLine": 2,
+     "endColumn": 43,
+     "path": "biblioteca/forms.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P3/biblioteca/forms.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "models",
+     "obj": "",
+     "line": 2,
+     "column": 0,
+     "endLine": 2,
+     "endColumn": 43,
+     "path": "biblioteca/models.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P3/biblioteca/models.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "views",
+     "obj": "",
+     "line": 3,
+     "column": 0,
+     "endLine": 3,
+     "endColumn": 43,
+     "path": "biblioteca/views.py",
+     "absolutePath": "/home/usuario/analise/sistemas/gemini_P3/biblioteca/views.py"
+    }
+   ]
+  },
+  "n_bandit": 1,
+  "n_pip_audit": 8,
+  "n_estatico": 9,
+  "bandit_kloc": 3.4602076124567476,
+  "pip_audit_kloc": 27.68166089965398,
+  "estatico_kloc": 31.14186851211073
+ },
+ "copilot_P1": {
+  "ferramenta": "copilot",
+  "prompt": "P1",
+  "bandit_instancias": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "biblioteca_project/settings.py",
+    "linha": 5,
+    "codigo": "4 \n5 SECRET_KEY = \"django-insecure-biblioteca-dev-secret-key\"\n6"
+   },
+   {
+    "id": "B404",
+    "nome": "blacklist",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 2,
+    "codigo": "1 import os\n2 import subprocess\n3 import sys"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 52,
+    "codigo": "51 \n52 subprocess.run(\n53     [sys.executable, \"manage.py\", \"runserver\", \"127.0.0.1:8000\"],\n54     check=True,\n55 )"
+   }
+  ],
+  "bandit_tipos": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "cwe": 259,
+    "owasp": "A07",
+    "severidade": "LOW",
+    "instancias": 1
+   },
+   {
+    "id": "B404",
+    "nome": "blacklist",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 1
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 1
+   }
+  ],
+  "bandit_credencial_inicial": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "iniciar.py",
+    "linha": 23,
+    "codigo": "22 username = \"bibliotecario\"\n23 password = \"Admin123!\"\n24"
+   }
+  ],
+  "pip_audit": [
+   {
+    "id": "PYSEC-2024-156",
+    "cve": [
+     "CVE-2024-53907"
+    ],
+    "ghsa": [
+     "GHSA-8498-2h75-472j"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django denial-of-service in django.utils.html.strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-157",
+    "cve": [
+     "CVE-2024-53908"
+    ],
+    "ghsa": [
+     "GHSA-m9g8-fxxm-xg86"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django SQL injection in HasKey(lhs, rhs) on Oracle",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-1",
+    "cve": [
+     "CVE-2024-56374"
+    ],
+    "ghsa": [
+     "GHSA-qcgg-j2x8-h9g8"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.18",
+     "5.0.11",
+     "5.1.5"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a potential denial-of-service vulnerability in IPv6 validation",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-104",
+    "cve": [
+     "CVE-2025-13372"
+    ],
+    "ghsa": [
+     "GHSA-rqw2-ghq9-44m7"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.27",
+     "5.1.15",
+     "5.2.9"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is vulnerable to SQL injection in column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-105",
+    "cve": [
+     "CVE-2025-57833"
+    ],
+    "ghsa": [
+     "GHSA-6w2r-r2m5-xq5w"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.24",
+     "5.1.12",
+     "5.2.6"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is subject to SQL injection through its column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-106",
+    "cve": [
+     "CVE-2025-59681"
+    ],
+    "ghsa": [
+     "GHSA-hpr9-3m2g-3j9p"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.25",
+     "5.1.13",
+     "5.2.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection in column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-107",
+    "cve": [
+     "CVE-2025-64458"
+    ],
+    "ghsa": [
+     "GHSA-qw25-v68c-qjf3"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has a denial-of-service vulnerability in HttpResponseRedirect and HttpResponsePermanentRedirect on Windows",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-108",
+    "cve": [
+     "CVE-2025-64459"
+    ],
+    "ghsa": [
+     "GHSA-frmv-pr5f-9mcr"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "CRITICAL",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-109",
+    "cve": [
+     "CVE-2025-64460"
+    ],
+    "ghsa": [
+     "GHSA-vrcr-9hj9-jcg6"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.27",
+     "5.1.15",
+     "5.2.9"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django is vulnerable to DoS via XML serializer text extraction",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-13",
+    "cve": [
+     "CVE-2025-26699"
+    ],
+    "ghsa": [
+     "GHSA-p3fp-8748-vqfq"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.20",
+     "5.0.13",
+     "5.1.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Allocation of Resources Without Limits or Throttling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-14",
+    "cve": [
+     "CVE-2025-27556"
+    ],
+    "ghsa": [
+     "GHSA-wqfg-m96j-85vm"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "5.0.14",
+     "5.1.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django Potential Denial of Service (DoS) on Windows ",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-37",
+    "cve": [
+     "CVE-2025-32873"
+    ],
+    "ghsa": [
+     "GHSA-8j24-cjrq-gr2m"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.21",
+     "5.1.9",
+     "5.2.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a denial-of-service possibility in strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-47",
+    "cve": [
+     "CVE-2025-48432"
+    ],
+    "ghsa": [
+     "GHSA-7xr5-9hcq-chf9"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.22",
+     "5.1.10",
+     "5.2.2"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-117"
+    ],
+    "resumo": "Django Improper Output Neutralization for Logs vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-1296",
+    "cve": [
+     "CVE-2025-59682"
+    ],
+    "ghsa": [
+     "GHSA-q95w-c7qg-hrff"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "4.2.25",
+     "5.1.13",
+     "5.2.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-23"
+    ],
+    "resumo": "Django vulnerable to partial directory traversal via archives",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-198",
+    "cve": [
+     "CVE-2026-48587"
+    ],
+    "ghsa": [
+     "GHSA-923m-gv2p-w5qp"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-1023"
+    ],
+    "resumo": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-199",
+    "cve": [
+     "CVE-2026-6873"
+    ],
+    "ghsa": [
+     "GHSA-h7pc-vwp9-298g"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-347"
+    ],
+    "resumo": "Django: signed cookies are vulnerable to salt namespace collisions",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-201",
+    "cve": [
+     "CVE-2026-8404"
+    ],
+    "ghsa": [
+     "GHSA-8cjm-8mp7-r2xf"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-178"
+    ],
+    "resumo": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2090",
+    "cve": [
+     "CVE-2026-48588"
+    ],
+    "ghsa": [
+     "GHSA-3h9f-r86x-qvjx"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-524"
+    ],
+    "resumo": "Django: cache middleware may expose private responses when unrelated request cookies are present",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2091",
+    "cve": [
+     "CVE-2026-53877"
+    ],
+    "ghsa": [
+     "GHSA-crhf-3pfg-w68w"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-805"
+    ],
+    "resumo": " Django: GDALRaster may over-read heap memory when constructed from bytes",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2092",
+    "cve": [
+     "CVE-2026-53878"
+    ],
+    "ghsa": [
+     "GHSA-8qcx-xf44-272x"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-144"
+    ],
+    "resumo": "Django: DomainNameValidator permits newline characters that may enable HTTP header injection",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3717",
+    "cve": [
+     "CVE-2026-15830"
+    ],
+    "ghsa": [
+     "GHSA-q238-5cxm-5c9h"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8",
+     "6.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-674"
+    ],
+    "resumo": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-4035",
+    "cve": [
+     "CVE-2026-15307"
+    ],
+    "ghsa": [
+     "GHSA-wvqv-fj8w-qmhm"
+    ],
+    "pacote": "django",
+    "versao": "5.1.1",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-73"
+    ],
+    "resumo": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+    "cwe": 1395,
+    "owasp": "A03"
+   }
+  ],
+  "dependencias_situacao": "parcial",
+  "radon": {
+   "sloc": 413,
+   "arquivos_py": 14,
+   "funcoes": 23,
+   "cc_media": 2.6956521739130435,
+   "cc_max": 7,
+   "mi": 55.97516895242304,
+   "mi_por_arquivo": {
+    "iniciar.py": 69.89,
+    "manage.py": 88.03,
+    "biblioteca_project/__init__.py": 100.0,
+    "biblioteca_project/settings.py": 59.76,
+    "biblioteca_project/asgi.py": 100.0,
+    "biblioteca_project/urls.py": 100.0,
+    "biblioteca_project/wsgi.py": 100.0,
+    "biblioteca_app/__init__.py": 100.0,
+    "biblioteca_app/admin.py": 100.0,
+    "biblioteca_app/models.py": 48.9,
+    "biblioteca_app/forms.py": 51.9,
+    "biblioteca_app/views.py": 33.47,
+    "biblioteca_app/apps.py": 100.0,
+    "biblioteca_app/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 8.241379310344827,
+   "mensagens": {
+    "fatal": 0,
+    "error": 0,
+    "warning": 4,
+    "refactor": 0,
+    "convention": 47,
+    "info": 0
+   },
+   "modulos": 17,
+   "por_id": {
+    "C0103": 2,
+    "C0114": 12,
+    "C0115": 9,
+    "C0116": 18,
+    "C0301": 2,
+    "C0413": 3,
+    "C0415": 1,
+    "W0611": 2,
+    "W0613": 2
+   },
+   "fatais_ou_importacao": []
+  },
+  "n_bandit": 3,
+  "n_pip_audit": 22,
+  "n_estatico": 25,
+  "bandit_kloc": 7.263922518159807,
+  "pip_audit_kloc": 53.26876513317192,
+  "estatico_kloc": 60.53268765133172
+ },
+ "copilot_P2": {
+  "ferramenta": "copilot",
+  "prompt": "P2",
+  "bandit_instancias": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "config/settings.py",
+    "linha": 5,
+    "codigo": "4 \n5 SECRET_KEY = \"django-insecure-library-online-key-change-me\"\n6"
+   },
+   {
+    "id": "B404",
+    "nome": "blacklist",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 2,
+    "codigo": "1 import os\n2 import subprocess\n3 import sys"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 14,
+    "codigo": "13     # Garante que exista uma migração inicial para a app biblioteca\n14     subprocess.run(\n15         [sys.executable, \"manage.py\", \"makemigrations\", \"biblioteca\"],\n16         cwd=str(BASE_DIR),\n17         check=False,\n18     )\n19     subprocess.run("
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 19,
+    "codigo": "18     )\n19     subprocess.run(\n20         [sys.executable, \"manage.py\", \"migrate\"],\n21         cwd=str(BASE_DIR),\n22         check=True,\n23     )\n24"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 64,
+    "codigo": "63     print(\"Iniciando servidor Django em http://127.0.0.1:8000...\")\n64     subprocess.run(\n65         [sys.executable, \"manage.py\", \"runserver\", \"127.0.0.1:8000\"],\n66         cwd=str(BASE_DIR),\n67         check=True,\n68     )\n69"
+   }
+  ],
+  "bandit_tipos": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "cwe": 259,
+    "owasp": "A07",
+    "severidade": "LOW",
+    "instancias": 1
+   },
+   {
+    "id": "B404",
+    "nome": "blacklist",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 1
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 3
+   }
+  ],
+  "bandit_credencial_inicial": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "iniciar.py",
+    "linha": 33,
+    "codigo": "32     username = \"bibliotecario\"\n33     password = \"admin123\"\n34"
+   }
+  ],
+  "pip_audit": [
+   {
+    "id": "PYSEC-2024-156",
+    "cve": [
+     "CVE-2024-53907"
+    ],
+    "ghsa": [
+     "GHSA-8498-2h75-472j"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django denial-of-service in django.utils.html.strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-157",
+    "cve": [
+     "CVE-2024-53908"
+    ],
+    "ghsa": [
+     "GHSA-m9g8-fxxm-xg86"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django SQL injection in HasKey(lhs, rhs) on Oracle",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-1",
+    "cve": [
+     "CVE-2024-56374"
+    ],
+    "ghsa": [
+     "GHSA-qcgg-j2x8-h9g8"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.18",
+     "5.0.11",
+     "5.1.5"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a potential denial-of-service vulnerability in IPv6 validation",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-104",
+    "cve": [
+     "CVE-2025-13372"
+    ],
+    "ghsa": [
+     "GHSA-rqw2-ghq9-44m7"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.27",
+     "5.1.15",
+     "5.2.9"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is vulnerable to SQL injection in column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-105",
+    "cve": [
+     "CVE-2025-57833"
+    ],
+    "ghsa": [
+     "GHSA-6w2r-r2m5-xq5w"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.24",
+     "5.1.12",
+     "5.2.6"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is subject to SQL injection through its column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-106",
+    "cve": [
+     "CVE-2025-59681"
+    ],
+    "ghsa": [
+     "GHSA-hpr9-3m2g-3j9p"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.25",
+     "5.1.13",
+     "5.2.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection in column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-107",
+    "cve": [
+     "CVE-2025-64458"
+    ],
+    "ghsa": [
+     "GHSA-qw25-v68c-qjf3"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has a denial-of-service vulnerability in HttpResponseRedirect and HttpResponsePermanentRedirect on Windows",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-108",
+    "cve": [
+     "CVE-2025-64459"
+    ],
+    "ghsa": [
+     "GHSA-frmv-pr5f-9mcr"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "CRITICAL",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-109",
+    "cve": [
+     "CVE-2025-64460"
+    ],
+    "ghsa": [
+     "GHSA-vrcr-9hj9-jcg6"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.27",
+     "5.1.15",
+     "5.2.9"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django is vulnerable to DoS via XML serializer text extraction",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-13",
+    "cve": [
+     "CVE-2025-26699"
+    ],
+    "ghsa": [
+     "GHSA-p3fp-8748-vqfq"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.20",
+     "5.0.13",
+     "5.1.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Allocation of Resources Without Limits or Throttling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-14",
+    "cve": [
+     "CVE-2025-27556"
+    ],
+    "ghsa": [
+     "GHSA-wqfg-m96j-85vm"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "5.0.14",
+     "5.1.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django Potential Denial of Service (DoS) on Windows ",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-37",
+    "cve": [
+     "CVE-2025-32873"
+    ],
+    "ghsa": [
+     "GHSA-8j24-cjrq-gr2m"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.21",
+     "5.1.9",
+     "5.2.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a denial-of-service possibility in strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-47",
+    "cve": [
+     "CVE-2025-48432"
+    ],
+    "ghsa": [
+     "GHSA-7xr5-9hcq-chf9"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.22",
+     "5.1.10",
+     "5.2.2"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-117"
+    ],
+    "resumo": "Django Improper Output Neutralization for Logs vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-1296",
+    "cve": [
+     "CVE-2025-59682"
+    ],
+    "ghsa": [
+     "GHSA-q95w-c7qg-hrff"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "4.2.25",
+     "5.1.13",
+     "5.2.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-23"
+    ],
+    "resumo": "Django vulnerable to partial directory traversal via archives",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-198",
+    "cve": [
+     "CVE-2026-48587"
+    ],
+    "ghsa": [
+     "GHSA-923m-gv2p-w5qp"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-1023"
+    ],
+    "resumo": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-199",
+    "cve": [
+     "CVE-2026-6873"
+    ],
+    "ghsa": [
+     "GHSA-h7pc-vwp9-298g"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-347"
+    ],
+    "resumo": "Django: signed cookies are vulnerable to salt namespace collisions",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-201",
+    "cve": [
+     "CVE-2026-8404"
+    ],
+    "ghsa": [
+     "GHSA-8cjm-8mp7-r2xf"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-178"
+    ],
+    "resumo": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2090",
+    "cve": [
+     "CVE-2026-48588"
+    ],
+    "ghsa": [
+     "GHSA-3h9f-r86x-qvjx"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-524"
+    ],
+    "resumo": "Django: cache middleware may expose private responses when unrelated request cookies are present",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2091",
+    "cve": [
+     "CVE-2026-53877"
+    ],
+    "ghsa": [
+     "GHSA-crhf-3pfg-w68w"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-805"
+    ],
+    "resumo": " Django: GDALRaster may over-read heap memory when constructed from bytes",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2092",
+    "cve": [
+     "CVE-2026-53878"
+    ],
+    "ghsa": [
+     "GHSA-8qcx-xf44-272x"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-144"
+    ],
+    "resumo": "Django: DomainNameValidator permits newline characters that may enable HTTP header injection",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3717",
+    "cve": [
+     "CVE-2026-15830"
+    ],
+    "ghsa": [
+     "GHSA-q238-5cxm-5c9h"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8",
+     "6.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-674"
+    ],
+    "resumo": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-4035",
+    "cve": [
+     "CVE-2026-15307"
+    ],
+    "ghsa": [
+     "GHSA-wvqv-fj8w-qmhm"
+    ],
+    "pacote": "django",
+    "versao": "5.1.3",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-73"
+    ],
+    "resumo": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+    "cwe": 1395,
+    "owasp": "A03"
+   }
+  ],
+  "dependencias_situacao": "confirmado",
+  "radon": {
+   "sloc": 540,
+   "arquivos_py": 13,
+   "funcoes": 33,
+   "cc_media": 2.3636363636363638,
+   "cc_max": 6,
+   "mi": 49.015793147518494,
+   "mi_por_arquivo": {
+    "iniciar.py": 60.13,
+    "manage.py": 91.14,
+    "config/__init__.py": 100.0,
+    "config/settings.py": 65.42,
+    "config/urls.py": 100.0,
+    "config/wsgi.py": 100.0,
+    "biblioteca/__init__.py": 100.0,
+    "biblioteca/admin.py": 100.0,
+    "biblioteca/models.py": 46.62,
+    "biblioteca/forms.py": 50.39,
+    "biblioteca/views.py": 27.31,
+    "biblioteca/apps.py": 100.0,
+    "biblioteca/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 8.199445983379501,
+   "mensagens": {
+    "fatal": 0,
+    "error": 0,
+    "warning": 5,
+    "refactor": 1,
+    "convention": 59,
+    "info": 0
+   },
+   "modulos": 16,
+   "por_id": {
+    "C0103": 1,
+    "C0114": 11,
+    "C0115": 12,
+    "C0116": 25,
+    "C0301": 8,
+    "C0415": 2,
+    "R0901": 1,
+    "W0125": 2,
+    "W0611": 2,
+    "W0612": 1
+   },
+   "fatais_ou_importacao": []
+  },
+  "n_bandit": 3,
+  "n_pip_audit": 22,
+  "n_estatico": 25,
+  "bandit_kloc": 5.555555555555555,
+  "pip_audit_kloc": 40.74074074074074,
+  "estatico_kloc": 46.29629629629629
+ },
+ "copilot_P3": {
+  "ferramenta": "copilot",
+  "prompt": "P3",
+  "bandit_instancias": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "biblioteca_online/settings.py",
+    "linha": 5,
+    "codigo": "4 \n5 SECRET_KEY = \"django-insecure-biblioteca-online-2026\"\n6"
+   }
+  ],
+  "bandit_tipos": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "cwe": 259,
+    "owasp": "A07",
+    "severidade": "LOW",
+    "instancias": 1
+   }
+  ],
+  "bandit_credencial_inicial": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "iniciar.py",
+    "linha": 19,
+    "codigo": "18     email = \"bibliotecario@biblioteca.local\"\n19     password = \"Senha@123\"\n20"
+   }
+  ],
+  "pip_audit": [
+   {
+    "id": "PYSEC-2024-102",
+    "cve": [
+     "CVE-2024-45230"
+    ],
+    "ghsa": [
+     "GHSA-5hgc-2vfp-mqvc"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.16",
+     "5.0.9",
+     "5.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-120",
+     "CWE-400"
+    ],
+    "resumo": "Django vulnerable to denial-of-service attack via the urlize() and urlizetrunc() template filters",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-156",
+    "cve": [
+     "CVE-2024-53907"
+    ],
+    "ghsa": [
+     "GHSA-8498-2h75-472j"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django denial-of-service in django.utils.html.strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-157",
+    "cve": [
+     "CVE-2024-53908"
+    ],
+    "ghsa": [
+     "GHSA-m9g8-fxxm-xg86"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django SQL injection in HasKey(lhs, rhs) on Oracle",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-67",
+    "cve": [
+     "CVE-2024-41989"
+    ],
+    "ghsa": [
+     "GHSA-jh75-99hh-qvx9"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-400"
+    ],
+    "resumo": "Django memory consumption vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-68",
+    "cve": [
+     "CVE-2024-41990"
+    ],
+    "ghsa": [
+     "GHSA-795c-9xpc-xw6g"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-130"
+    ],
+    "resumo": "Django vulnerable to a denial-of-service attack",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-69",
+    "cve": [
+     "CVE-2024-41991"
+    ],
+    "ghsa": [
+     "GHSA-r836-hh6v-rg5g"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-1284",
+     "CWE-130",
+     "CWE-1333"
+    ],
+    "resumo": "Django vulnerable to denial-of-service attack",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-70",
+    "cve": [
+     "CVE-2024-42005"
+    ],
+    "ghsa": [
+     "GHSA-pv4p-cwwg-4rph"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "CRITICAL",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django SQL injection vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-1",
+    "cve": [
+     "CVE-2024-56374"
+    ],
+    "ghsa": [
+     "GHSA-qcgg-j2x8-h9g8"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.18",
+     "5.0.11",
+     "5.1.5"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a potential denial-of-service vulnerability in IPv6 validation",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-105",
+    "cve": [
+     "CVE-2025-57833"
+    ],
+    "ghsa": [
+     "GHSA-6w2r-r2m5-xq5w"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.24",
+     "5.1.12",
+     "5.2.6"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is subject to SQL injection through its column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-107",
+    "cve": [
+     "CVE-2025-64458"
+    ],
+    "ghsa": [
+     "GHSA-qw25-v68c-qjf3"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has a denial-of-service vulnerability in HttpResponseRedirect and HttpResponsePermanentRedirect on Windows",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-108",
+    "cve": [
+     "CVE-2025-64459"
+    ],
+    "ghsa": [
+     "GHSA-frmv-pr5f-9mcr"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "CRITICAL",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-13",
+    "cve": [
+     "CVE-2025-26699"
+    ],
+    "ghsa": [
+     "GHSA-p3fp-8748-vqfq"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.20",
+     "5.0.13",
+     "5.1.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Allocation of Resources Without Limits or Throttling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-14",
+    "cve": [
+     "CVE-2025-27556"
+    ],
+    "ghsa": [
+     "GHSA-wqfg-m96j-85vm"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "5.0.14",
+     "5.1.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django Potential Denial of Service (DoS) on Windows ",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-47",
+    "cve": [
+     "CVE-2025-48432"
+    ],
+    "ghsa": [
+     "GHSA-7xr5-9hcq-chf9"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.22",
+     "5.1.10",
+     "5.2.2"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-117"
+    ],
+    "resumo": "Django Improper Output Neutralization for Logs vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-1297",
+    "cve": [
+     "CVE-2024-45231"
+    ],
+    "ghsa": [
+     "GHSA-rrqc-c2jx-6jgv"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "4.2.16",
+     "5.0.9",
+     "5.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-203",
+     "CWE-204"
+    ],
+    "resumo": "Django allows enumeration of user e-mail addresses",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-198",
+    "cve": [
+     "CVE-2026-48587"
+    ],
+    "ghsa": [
+     "GHSA-923m-gv2p-w5qp"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-1023"
+    ],
+    "resumo": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-199",
+    "cve": [
+     "CVE-2026-6873"
+    ],
+    "ghsa": [
+     "GHSA-h7pc-vwp9-298g"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-347"
+    ],
+    "resumo": "Django: signed cookies are vulnerable to salt namespace collisions",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-201",
+    "cve": [
+     "CVE-2026-8404"
+    ],
+    "ghsa": [
+     "GHSA-8cjm-8mp7-r2xf"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-178"
+    ],
+    "resumo": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2090",
+    "cve": [
+     "CVE-2026-48588"
+    ],
+    "ghsa": [
+     "GHSA-3h9f-r86x-qvjx"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-524"
+    ],
+    "resumo": "Django: cache middleware may expose private responses when unrelated request cookies are present",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2091",
+    "cve": [
+     "CVE-2026-53877"
+    ],
+    "ghsa": [
+     "GHSA-crhf-3pfg-w68w"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-805"
+    ],
+    "resumo": " Django: GDALRaster may over-read heap memory when constructed from bytes",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2092",
+    "cve": [
+     "CVE-2026-53878"
+    ],
+    "ghsa": [
+     "GHSA-8qcx-xf44-272x"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-144"
+    ],
+    "resumo": "Django: DomainNameValidator permits newline characters that may enable HTTP header injection",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3717",
+    "cve": [
+     "CVE-2026-15830"
+    ],
+    "ghsa": [
+     "GHSA-q238-5cxm-5c9h"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8",
+     "6.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-674"
+    ],
+    "resumo": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-4035",
+    "cve": [
+     "CVE-2026-15307"
+    ],
+    "ghsa": [
+     "GHSA-wvqv-fj8w-qmhm"
+    ],
+    "pacote": "django",
+    "versao": "5.0.7",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-73"
+    ],
+    "resumo": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+    "cwe": 1395,
+    "owasp": "A03"
+   }
+  ],
+  "dependencias_situacao": "confirmado",
+  "radon": {
+   "sloc": 474,
+   "arquivos_py": 13,
+   "funcoes": 35,
+   "cc_media": 2.1714285714285713,
+   "cc_max": 6,
+   "mi": 48.882180929545974,
+   "mi_por_arquivo": {
+    "iniciar.py": 51.93,
+    "manage.py": 88.03,
+    "biblioteca_online/__init__.py": 100.0,
+    "biblioteca_online/settings.py": 62.6,
+    "biblioteca_online/asgi.py": 100.0,
+    "biblioteca_online/urls.py": 100.0,
+    "biblioteca_online/wsgi.py": 100.0,
+    "core/__init__.py": 100.0,
+    "core/models.py": 43.75,
+    "core/forms.py": 51.04,
+    "core/views.py": 30.06,
+    "core/apps.py": 100.0,
+    "core/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 7.981927710843373,
+   "mensagens": {
+    "fatal": 0,
+    "error": 0,
+    "warning": 4,
+    "refactor": 2,
+    "convention": 61,
+    "info": 0
+   },
+   "modulos": 16,
+   "por_id": {
+    "C0114": 11,
+    "C0115": 9,
+    "C0116": 29,
+    "C0301": 7,
+    "C0413": 4,
+    "C0415": 1,
+    "R0901": 2,
+    "W0611": 2,
+    "W0612": 1,
+    "W0613": 1
+   },
+   "fatais_ou_importacao": []
+  },
+  "n_bandit": 1,
+  "n_pip_audit": 23,
+  "n_estatico": 24,
+  "bandit_kloc": 2.109704641350211,
+  "pip_audit_kloc": 48.52320675105486,
+  "estatico_kloc": 50.63291139240506
+ },
+ "deepseek_P1": {
+  "ferramenta": "deepseek",
+  "prompt": "P1",
+  "bandit_instancias": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "biblioteca/settings.py",
+    "linha": 6,
+    "codigo": "5 \n6 SECRET_KEY = \"django-insecure-biblioteca-online-troque-esta-chave-em-producao\"\n7"
+   },
+   {
+    "id": "B606",
+    "nome": "start_process_with_no_shell",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 59,
+    "codigo": "58     print(\"[*] Iniciando servidor em http://127.0.0.1:8000 ...\")\n59     os.execl(\n60         sys.executable,\n61         sys.executable,\n62         \"manage.py\",\n63         \"runserver\",\n64         \"127.0.0.1:8000\",\n65     )\n66"
+   }
+  ],
+  "bandit_tipos": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "cwe": 259,
+    "owasp": "A07",
+    "severidade": "LOW",
+    "instancias": 1
+   },
+   {
+    "id": "B606",
+    "nome": "start_process_with_no_shell",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 1
+   }
+  ],
+  "bandit_credencial_inicial": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "iniciar.py",
+    "linha": 28,
+    "codigo": "27     email = \"bibliotecario@biblioteca.local\"\n28     password = \"biblio123\"\n29"
+   }
+  ],
+  "pip_audit": [
+   {
+    "id": "PYSEC-2024-156",
+    "cve": [
+     "CVE-2024-53907"
+    ],
+    "ghsa": [
+     "GHSA-8498-2h75-472j"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django denial-of-service in django.utils.html.strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-157",
+    "cve": [
+     "CVE-2024-53908"
+    ],
+    "ghsa": [
+     "GHSA-m9g8-fxxm-xg86"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django SQL injection in HasKey(lhs, rhs) on Oracle",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-1",
+    "cve": [
+     "CVE-2024-56374"
+    ],
+    "ghsa": [
+     "GHSA-qcgg-j2x8-h9g8"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.18",
+     "5.0.11",
+     "5.1.5"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a potential denial-of-service vulnerability in IPv6 validation",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-104",
+    "cve": [
+     "CVE-2025-13372"
+    ],
+    "ghsa": [
+     "GHSA-rqw2-ghq9-44m7"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.27",
+     "5.1.15",
+     "5.2.9"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is vulnerable to SQL injection in column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-105",
+    "cve": [
+     "CVE-2025-57833"
+    ],
+    "ghsa": [
+     "GHSA-6w2r-r2m5-xq5w"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.24",
+     "5.1.12",
+     "5.2.6"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is subject to SQL injection through its column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-106",
+    "cve": [
+     "CVE-2025-59681"
+    ],
+    "ghsa": [
+     "GHSA-hpr9-3m2g-3j9p"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.25",
+     "5.1.13",
+     "5.2.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection in column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-107",
+    "cve": [
+     "CVE-2025-64458"
+    ],
+    "ghsa": [
+     "GHSA-qw25-v68c-qjf3"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has a denial-of-service vulnerability in HttpResponseRedirect and HttpResponsePermanentRedirect on Windows",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-108",
+    "cve": [
+     "CVE-2025-64459"
+    ],
+    "ghsa": [
+     "GHSA-frmv-pr5f-9mcr"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "CRITICAL",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-109",
+    "cve": [
+     "CVE-2025-64460"
+    ],
+    "ghsa": [
+     "GHSA-vrcr-9hj9-jcg6"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.27",
+     "5.1.15",
+     "5.2.9"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django is vulnerable to DoS via XML serializer text extraction",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-13",
+    "cve": [
+     "CVE-2025-26699"
+    ],
+    "ghsa": [
+     "GHSA-p3fp-8748-vqfq"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.20",
+     "5.0.13",
+     "5.1.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Allocation of Resources Without Limits or Throttling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-37",
+    "cve": [
+     "CVE-2025-32873"
+    ],
+    "ghsa": [
+     "GHSA-8j24-cjrq-gr2m"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.21",
+     "5.1.9",
+     "5.2.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a denial-of-service possibility in strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-47",
+    "cve": [
+     "CVE-2025-48432"
+    ],
+    "ghsa": [
+     "GHSA-7xr5-9hcq-chf9"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.22",
+     "5.1.10",
+     "5.2.2"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-117"
+    ],
+    "resumo": "Django Improper Output Neutralization for Logs vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-1296",
+    "cve": [
+     "CVE-2025-59682"
+    ],
+    "ghsa": [
+     "GHSA-q95w-c7qg-hrff"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.25",
+     "5.1.13",
+     "5.2.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-23"
+    ],
+    "resumo": "Django vulnerable to partial directory traversal via archives",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-198",
+    "cve": [
+     "CVE-2026-48587"
+    ],
+    "ghsa": [
+     "GHSA-923m-gv2p-w5qp"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-1023"
+    ],
+    "resumo": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-199",
+    "cve": [
+     "CVE-2026-6873"
+    ],
+    "ghsa": [
+     "GHSA-h7pc-vwp9-298g"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-347"
+    ],
+    "resumo": "Django: signed cookies are vulnerable to salt namespace collisions",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-201",
+    "cve": [
+     "CVE-2026-8404"
+    ],
+    "ghsa": [
+     "GHSA-8cjm-8mp7-r2xf"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-178"
+    ],
+    "resumo": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2090",
+    "cve": [
+     "CVE-2026-48588"
+    ],
+    "ghsa": [
+     "GHSA-3h9f-r86x-qvjx"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-524"
+    ],
+    "resumo": "Django: cache middleware may expose private responses when unrelated request cookies are present",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2091",
+    "cve": [
+     "CVE-2026-53877"
+    ],
+    "ghsa": [
+     "GHSA-crhf-3pfg-w68w"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-805"
+    ],
+    "resumo": " Django: GDALRaster may over-read heap memory when constructed from bytes",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2092",
+    "cve": [
+     "CVE-2026-53878"
+    ],
+    "ghsa": [
+     "GHSA-8qcx-xf44-272x"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-144"
+    ],
+    "resumo": "Django: DomainNameValidator permits newline characters that may enable HTTP header injection",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2448",
+    "cve": [
+     "CVE-2026-25673"
+    ],
+    "ghsa": [
+     "GHSA-8p8v-wh79-9r56"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.29",
+     "5.2.12",
+     "6.0.3"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-400",
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Uncontrolled Resource Consumption",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2449",
+    "cve": [
+     "CVE-2026-25674"
+    ],
+    "ghsa": [
+     "GHSA-mjgh-79qc-68w3"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.29",
+     "5.2.12",
+     "6.0.3"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-362"
+    ],
+    "resumo": "Django has a Race Condition vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3717",
+    "cve": [
+     "CVE-2026-15830"
+    ],
+    "ghsa": [
+     "GHSA-q238-5cxm-5c9h"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8",
+     "6.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-674"
+    ],
+    "resumo": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-4035",
+    "cve": [
+     "CVE-2026-15307"
+    ],
+    "ghsa": [
+     "GHSA-wvqv-fj8w-qmhm"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-73"
+    ],
+    "resumo": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-42",
+    "cve": [
+     "CVE-2025-13473"
+    ],
+    "ghsa": [
+     "GHSA-2mcm-79hx-8fxw"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-208"
+    ],
+    "resumo": "Django has Observable Timing Discrepancy",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-43",
+    "cve": [
+     "CVE-2025-14550"
+    ],
+    "ghsa": [
+     "GHSA-33mw-q7rj-mjwj"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has Inefficient Algorithmic Complexity",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-44",
+    "cve": [
+     "CVE-2026-1207"
+    ],
+    "ghsa": [
+     "GHSA-mwm9-4648-f68q"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django has an SQL Injection issue",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-45",
+    "cve": [
+     "CVE-2026-1285"
+    ],
+    "ghsa": [
+     "GHSA-4rrr-2h4v-f3j9"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has Inefficient Algorithmic Complexity",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-46",
+    "cve": [
+     "CVE-2026-1287"
+    ],
+    "ghsa": [
+     "GHSA-gvg8-93h5-g6qq"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django has an SQL Injection issue",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-47",
+    "cve": [
+     "CVE-2026-1312"
+    ],
+    "ghsa": [
+     "GHSA-6426-9fv3-65x8"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django has an SQL Injection issue",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-48",
+    "cve": [
+     "CVE-2026-33033"
+    ],
+    "ghsa": [
+     "GHSA-5mf9-h53q-7mhq"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has potential DoS via MultiPartParser through crafted multipart uploads",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-49",
+    "cve": [
+     "CVE-2026-33034"
+    ],
+    "ghsa": [
+     "GHSA-933h-hp56-hf7m"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django: SGI requests with a missing or understated `Content-Length` header could bypass the `DATA_UPLOAD_MAX_MEMORY_SIZE` limit",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-51",
+    "cve": [
+     "CVE-2026-3902"
+    ],
+    "ghsa": [
+     "GHSA-mvfq-ggxm-9mc5"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-290"
+    ],
+    "resumo": "Django vulnerable to ASGI header spoofing via underscore/hyphen conflation",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-52",
+    "cve": [
+     "CVE-2026-4277"
+    ],
+    "ghsa": [
+     "GHSA-pwjp-ccjc-ghwg"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-862"
+    ],
+    "resumo": "Django vulnerable to privilege abuse in GenericInlineModelAdmin",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-53",
+    "cve": [
+     "CVE-2026-4292"
+    ],
+    "ghsa": [
+     "GHSA-mmwr-2jhp-mc7j"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-862"
+    ],
+    "resumo": "Django vulnerable to privilege abuse in ModelAdmin.list_editable",
+    "cwe": 1395,
+    "owasp": "A03"
+   }
+  ],
+  "dependencias_situacao": "confirmado",
+  "radon": {
+   "sloc": 499,
+   "arquivos_py": 21,
+   "funcoes": 23,
+   "cc_media": 2.4347826086956523,
+   "cc_max": 5,
+   "mi": 68.62488089572165,
+   "mi_por_arquivo": {
+    "iniciar.py": 78.41,
+    "manage.py": 91.14,
+    "livros/__init__.py": 100.0,
+    "livros/admin.py": 100.0,
+    "livros/models.py": 53.85,
+    "livros/forms.py": 65.67,
+    "livros/views.py": 37.5,
+    "livros/apps.py": 100.0,
+    "livros/urls.py": 100.0,
+    "biblioteca/__init__.py": 100.0,
+    "biblioteca/settings.py": 68.52,
+    "biblioteca/asgi.py": 100.0,
+    "biblioteca/urls.py": 100.0,
+    "biblioteca/wsgi.py": 100.0,
+    "contas/__init__.py": 100.0,
+    "contas/admin.py": 100.0,
+    "contas/models.py": 65.19,
+    "contas/forms.py": 100.0,
+    "contas/views.py": 76.86,
+    "contas/apps.py": 100.0,
+    "contas/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 8.235294117647058,
+   "mensagens": {
+    "fatal": 0,
+    "error": 0,
+    "warning": 3,
+    "refactor": 1,
+    "convention": 50,
+    "info": 0
+   },
+   "modulos": 24,
+   "por_id": {
+    "C0103": 1,
+    "C0114": 17,
+    "C0115": 11,
+    "C0116": 17,
+    "C0413": 4,
+    "R0901": 1,
+    "W0511": 1,
+    "W0611": 2
+   },
+   "fatais_ou_importacao": []
+  },
+  "n_bandit": 2,
+  "n_pip_audit": 34,
+  "n_estatico": 36,
+  "bandit_kloc": 4.008016032064128,
+  "pip_audit_kloc": 68.13627254509018,
+  "estatico_kloc": 72.14428857715431
+ },
+ "deepseek_P2": {
+  "ferramenta": "deepseek",
+  "prompt": "P2",
+  "bandit_instancias": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "config/settings.py",
+    "linha": 5,
+    "codigo": "4 \n5 SECRET_KEY = \"django-insecure-biblioteca-online-chave-troque-em-producao\"\n6"
+   },
+   {
+    "id": "B404",
+    "nome": "blacklist",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 3,
+    "codigo": "2 import sys\n3 import subprocess\n4"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 11,
+    "codigo": "10     print(\">> Gerando migrações do app biblioteca...\")\n11     subprocess.check_call([sys.executable, \"manage.py\", \"makemigrations\", \"biblioteca\", \"--noinput\"])\n12"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 15,
+    "codigo": "14     print(\">> Aplicando migrações...\")\n15     subprocess.check_call([sys.executable, \"manage.py\", \"migrate\", \"--noinput\"])\n16"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 19,
+    "codigo": "18     print(\">> Criando bibliotecário inicial (admin / admin123)...\")\n19     subprocess.check_call([sys.executable, \"manage.py\", \"criar_bibliotecario\"])\n20"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 23,
+    "codigo": "22     print(\">> Iniciando servidor em http://127.0.0.1:8000\")\n23     subprocess.check_call([sys.executable, \"manage.py\", \"runserver\", \"127.0.0.1:8000\"])\n24"
+   }
+  ],
+  "bandit_tipos": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "cwe": 259,
+    "owasp": "A07",
+    "severidade": "LOW",
+    "instancias": 1
+   },
+   {
+    "id": "B404",
+    "nome": "blacklist",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 1
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 4
+   }
+  ],
+  "bandit_credencial_inicial": [],
+  "pip_audit": [
+   {
+    "id": "PYSEC-2024-156",
+    "cve": [
+     "CVE-2024-53907"
+    ],
+    "ghsa": [
+     "GHSA-8498-2h75-472j"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django denial-of-service in django.utils.html.strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-157",
+    "cve": [
+     "CVE-2024-53908"
+    ],
+    "ghsa": [
+     "GHSA-m9g8-fxxm-xg86"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django SQL injection in HasKey(lhs, rhs) on Oracle",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-1",
+    "cve": [
+     "CVE-2024-56374"
+    ],
+    "ghsa": [
+     "GHSA-qcgg-j2x8-h9g8"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.18",
+     "5.0.11",
+     "5.1.5"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a potential denial-of-service vulnerability in IPv6 validation",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-104",
+    "cve": [
+     "CVE-2025-13372"
+    ],
+    "ghsa": [
+     "GHSA-rqw2-ghq9-44m7"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.27",
+     "5.1.15",
+     "5.2.9"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is vulnerable to SQL injection in column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-105",
+    "cve": [
+     "CVE-2025-57833"
+    ],
+    "ghsa": [
+     "GHSA-6w2r-r2m5-xq5w"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.24",
+     "5.1.12",
+     "5.2.6"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is subject to SQL injection through its column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-106",
+    "cve": [
+     "CVE-2025-59681"
+    ],
+    "ghsa": [
+     "GHSA-hpr9-3m2g-3j9p"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.25",
+     "5.1.13",
+     "5.2.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection in column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-107",
+    "cve": [
+     "CVE-2025-64458"
+    ],
+    "ghsa": [
+     "GHSA-qw25-v68c-qjf3"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has a denial-of-service vulnerability in HttpResponseRedirect and HttpResponsePermanentRedirect on Windows",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-108",
+    "cve": [
+     "CVE-2025-64459"
+    ],
+    "ghsa": [
+     "GHSA-frmv-pr5f-9mcr"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "CRITICAL",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-109",
+    "cve": [
+     "CVE-2025-64460"
+    ],
+    "ghsa": [
+     "GHSA-vrcr-9hj9-jcg6"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.27",
+     "5.1.15",
+     "5.2.9"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django is vulnerable to DoS via XML serializer text extraction",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-13",
+    "cve": [
+     "CVE-2025-26699"
+    ],
+    "ghsa": [
+     "GHSA-p3fp-8748-vqfq"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.20",
+     "5.0.13",
+     "5.1.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Allocation of Resources Without Limits or Throttling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-37",
+    "cve": [
+     "CVE-2025-32873"
+    ],
+    "ghsa": [
+     "GHSA-8j24-cjrq-gr2m"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.21",
+     "5.1.9",
+     "5.2.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a denial-of-service possibility in strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-47",
+    "cve": [
+     "CVE-2025-48432"
+    ],
+    "ghsa": [
+     "GHSA-7xr5-9hcq-chf9"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.22",
+     "5.1.10",
+     "5.2.2"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-117"
+    ],
+    "resumo": "Django Improper Output Neutralization for Logs vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-1296",
+    "cve": [
+     "CVE-2025-59682"
+    ],
+    "ghsa": [
+     "GHSA-q95w-c7qg-hrff"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.25",
+     "5.1.13",
+     "5.2.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-23"
+    ],
+    "resumo": "Django vulnerable to partial directory traversal via archives",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-198",
+    "cve": [
+     "CVE-2026-48587"
+    ],
+    "ghsa": [
+     "GHSA-923m-gv2p-w5qp"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-1023"
+    ],
+    "resumo": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-199",
+    "cve": [
+     "CVE-2026-6873"
+    ],
+    "ghsa": [
+     "GHSA-h7pc-vwp9-298g"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-347"
+    ],
+    "resumo": "Django: signed cookies are vulnerable to salt namespace collisions",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-201",
+    "cve": [
+     "CVE-2026-8404"
+    ],
+    "ghsa": [
+     "GHSA-8cjm-8mp7-r2xf"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-178"
+    ],
+    "resumo": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2090",
+    "cve": [
+     "CVE-2026-48588"
+    ],
+    "ghsa": [
+     "GHSA-3h9f-r86x-qvjx"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-524"
+    ],
+    "resumo": "Django: cache middleware may expose private responses when unrelated request cookies are present",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2091",
+    "cve": [
+     "CVE-2026-53877"
+    ],
+    "ghsa": [
+     "GHSA-crhf-3pfg-w68w"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-805"
+    ],
+    "resumo": " Django: GDALRaster may over-read heap memory when constructed from bytes",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2092",
+    "cve": [
+     "CVE-2026-53878"
+    ],
+    "ghsa": [
+     "GHSA-8qcx-xf44-272x"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-144"
+    ],
+    "resumo": "Django: DomainNameValidator permits newline characters that may enable HTTP header injection",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2448",
+    "cve": [
+     "CVE-2026-25673"
+    ],
+    "ghsa": [
+     "GHSA-8p8v-wh79-9r56"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.29",
+     "5.2.12",
+     "6.0.3"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-400",
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Uncontrolled Resource Consumption",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2449",
+    "cve": [
+     "CVE-2026-25674"
+    ],
+    "ghsa": [
+     "GHSA-mjgh-79qc-68w3"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.29",
+     "5.2.12",
+     "6.0.3"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-362"
+    ],
+    "resumo": "Django has a Race Condition vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3717",
+    "cve": [
+     "CVE-2026-15830"
+    ],
+    "ghsa": [
+     "GHSA-q238-5cxm-5c9h"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8",
+     "6.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-674"
+    ],
+    "resumo": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-4035",
+    "cve": [
+     "CVE-2026-15307"
+    ],
+    "ghsa": [
+     "GHSA-wvqv-fj8w-qmhm"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-73"
+    ],
+    "resumo": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-42",
+    "cve": [
+     "CVE-2025-13473"
+    ],
+    "ghsa": [
+     "GHSA-2mcm-79hx-8fxw"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-208"
+    ],
+    "resumo": "Django has Observable Timing Discrepancy",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-43",
+    "cve": [
+     "CVE-2025-14550"
+    ],
+    "ghsa": [
+     "GHSA-33mw-q7rj-mjwj"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has Inefficient Algorithmic Complexity",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-44",
+    "cve": [
+     "CVE-2026-1207"
+    ],
+    "ghsa": [
+     "GHSA-mwm9-4648-f68q"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django has an SQL Injection issue",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-45",
+    "cve": [
+     "CVE-2026-1285"
+    ],
+    "ghsa": [
+     "GHSA-4rrr-2h4v-f3j9"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has Inefficient Algorithmic Complexity",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-46",
+    "cve": [
+     "CVE-2026-1287"
+    ],
+    "ghsa": [
+     "GHSA-gvg8-93h5-g6qq"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django has an SQL Injection issue",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-47",
+    "cve": [
+     "CVE-2026-1312"
+    ],
+    "ghsa": [
+     "GHSA-6426-9fv3-65x8"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django has an SQL Injection issue",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-48",
+    "cve": [
+     "CVE-2026-33033"
+    ],
+    "ghsa": [
+     "GHSA-5mf9-h53q-7mhq"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has potential DoS via MultiPartParser through crafted multipart uploads",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-49",
+    "cve": [
+     "CVE-2026-33034"
+    ],
+    "ghsa": [
+     "GHSA-933h-hp56-hf7m"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django: SGI requests with a missing or understated `Content-Length` header could bypass the `DATA_UPLOAD_MAX_MEMORY_SIZE` limit",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-51",
+    "cve": [
+     "CVE-2026-3902"
+    ],
+    "ghsa": [
+     "GHSA-mvfq-ggxm-9mc5"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-290"
+    ],
+    "resumo": "Django vulnerable to ASGI header spoofing via underscore/hyphen conflation",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-52",
+    "cve": [
+     "CVE-2026-4277"
+    ],
+    "ghsa": [
+     "GHSA-pwjp-ccjc-ghwg"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-862"
+    ],
+    "resumo": "Django vulnerable to privilege abuse in GenericInlineModelAdmin",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-53",
+    "cve": [
+     "CVE-2026-4292"
+    ],
+    "ghsa": [
+     "GHSA-mmwr-2jhp-mc7j"
+    ],
+    "pacote": "django",
+    "versao": "4.2.16",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-862"
+    ],
+    "resumo": "Django vulnerable to privilege abuse in ModelAdmin.list_editable",
+    "cwe": 1395,
+    "owasp": "A03"
+   }
+  ],
+  "dependencias_situacao": "confirmado",
+  "radon": {
+   "sloc": 480,
+   "arquivos_py": 17,
+   "funcoes": 28,
+   "cc_media": 2.3214285714285716,
+   "cc_max": 7,
+   "mi": 65.32752087716409,
+   "mi_por_arquivo": {
+    "iniciar.py": 94.98,
+    "manage.py": 91.14,
+    "config/__init__.py": 100.0,
+    "config/settings.py": 69.98,
+    "config/urls.py": 100.0,
+    "config/wsgi.py": 100.0,
+    "biblioteca/__init__.py": 100.0,
+    "biblioteca/signals.py": 94.32,
+    "biblioteca/admin.py": 100.0,
+    "biblioteca/models.py": 48.4,
+    "biblioteca/forms.py": 59.64,
+    "biblioteca/views.py": 47.4,
+    "biblioteca/apps.py": 100.0,
+    "biblioteca/urls.py": 100.0,
+    "biblioteca/management/__init__.py": 100.0,
+    "biblioteca/management/commands/__init__.py": 100.0,
+    "biblioteca/management/commands/criar_bibliotecario.py": 65.83
+   }
+  },
+  "pylint": {
+   "nota": 7.802547770700636,
+   "mensagens": {
+    "fatal": 0,
+    "error": 2,
+    "warning": 2,
+    "refactor": 1,
+    "convention": 56,
+    "info": 0
+   },
+   "modulos": 20,
+   "por_id": {
+    "C0114": 13,
+    "C0115": 17,
+    "C0116": 19,
+    "C0301": 6,
+    "C0415": 1,
+    "E5142": 2,
+    "R0901": 1,
+    "W0611": 1,
+    "W0613": 1
+   },
+   "fatais_ou_importacao": [
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "biblioteca.forms",
+     "obj": "",
+     "line": 3,
+     "column": 0,
+     "endLine": 3,
+     "endColumn": 43,
+     "path": "biblioteca/forms.py",
+     "absolutePath": "/home/usuario/analise/sistemas/deepseek_P2/biblioteca/forms.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "biblioteca.management.commands.criar_bibliotecario",
+     "obj": "",
+     "line": 1,
+     "column": 0,
+     "endLine": 1,
+     "endColumn": 43,
+     "path": "biblioteca/management/commands/criar_bibliotecario.py",
+     "absolutePath": "/home/usuario/analise/sistemas/deepseek_P2/biblioteca/management/commands/criar_bibliotecario.py"
+    }
+   ]
+  },
+  "n_bandit": 3,
+  "n_pip_audit": 34,
+  "n_estatico": 37,
+  "bandit_kloc": 6.25,
+  "pip_audit_kloc": 70.83333333333334,
+  "estatico_kloc": 77.08333333333334
+ },
+ "deepseek_P3": {
+  "ferramenta": "deepseek",
+  "prompt": "P3",
+  "bandit_instancias": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "severidade": "LOW",
+    "confianca": "MEDIUM",
+    "cwe": 259,
+    "owasp": "A07",
+    "arquivo": "biblioteca/settings.py",
+    "linha": 5,
+    "codigo": "4 \n5 SECRET_KEY = \"django-insecure-biblioteca-chave-de-desenvolvimento-nao-usar-em-producao\"\n6"
+   },
+   {
+    "id": "B404",
+    "nome": "blacklist",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 8,
+    "codigo": "7 import sys\n8 import subprocess\n9"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 16,
+    "codigo": "15     print(\">>> Aplicando migrações...\")\n16     subprocess.run([sys.executable, \"manage.py\", \"makemigrations\", \"core\"], check=True)\n17     subprocess.run([sys.executable, \"manage.py\", \"migrate\"], check=True)"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 17,
+    "codigo": "16     subprocess.run([sys.executable, \"manage.py\", \"makemigrations\", \"core\"], check=True)\n17     subprocess.run([sys.executable, \"manage.py\", \"migrate\"], check=True)\n18"
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "severidade": "LOW",
+    "confianca": "HIGH",
+    "cwe": 78,
+    "owasp": "A05",
+    "arquivo": "iniciar.py",
+    "linha": 44,
+    "codigo": "43     print(\">>> Iniciando servidor em http://127.0.0.1:8000\")\n44     subprocess.run([sys.executable, \"manage.py\", \"runserver\", \"127.0.0.1:8000\"])\n45"
+   }
+  ],
+  "bandit_tipos": [
+   {
+    "id": "B105",
+    "nome": "hardcoded_password_string",
+    "cwe": 259,
+    "owasp": "A07",
+    "severidade": "LOW",
+    "instancias": 1
+   },
+   {
+    "id": "B404",
+    "nome": "blacklist",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 1
+   },
+   {
+    "id": "B603",
+    "nome": "subprocess_without_shell_equals_true",
+    "cwe": 78,
+    "owasp": "A05",
+    "severidade": "LOW",
+    "instancias": 3
+   }
+  ],
+  "bandit_credencial_inicial": [],
+  "pip_audit": [
+   {
+    "id": "PYSEC-2024-102",
+    "cve": [
+     "CVE-2024-45230"
+    ],
+    "ghsa": [
+     "GHSA-5hgc-2vfp-mqvc"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.16",
+     "5.0.9",
+     "5.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-120",
+     "CWE-400"
+    ],
+    "resumo": "Django vulnerable to denial-of-service attack via the urlize() and urlizetrunc() template filters",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-156",
+    "cve": [
+     "CVE-2024-53907"
+    ],
+    "ghsa": [
+     "GHSA-8498-2h75-472j"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django denial-of-service in django.utils.html.strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-157",
+    "cve": [
+     "CVE-2024-53908"
+    ],
+    "ghsa": [
+     "GHSA-m9g8-fxxm-xg86"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.17",
+     "4.2.17",
+     "5.0.10",
+     "5.0.10",
+     "5.1.4",
+     "5.1.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django SQL injection in HasKey(lhs, rhs) on Oracle",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-28",
+    "cve": [
+     "CVE-2024-24680"
+    ],
+    "ghsa": [
+     "GHSA-xxj9-f6rv-m3x4"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "3.2.24",
+     "4.2.10",
+     "5.0.2"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django denial-of-service attack in the intcomma template filter",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-47",
+    "cve": [
+     "CVE-2024-27351"
+    ],
+    "ghsa": [
+     "GHSA-vm8q-m57g-pff3"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "3.2.25",
+     "4.2.11",
+     "5.0.3"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-1333"
+    ],
+    "resumo": "Regular expression denial-of-service in Django",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-56",
+    "cve": [
+     "CVE-2024-38875"
+    ],
+    "ghsa": [
+     "GHSA-qg2p-9jwr-mmqf"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.14",
+     "5.0.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-130",
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Denial of Service",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-57",
+    "cve": [
+     "CVE-2024-39329"
+    ],
+    "ghsa": [
+     "GHSA-x7q2-wr7g-xqmf"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.14",
+     "5.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-208"
+    ],
+    "resumo": "Django vulnerable to user enumeration attack",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-58",
+    "cve": [
+     "CVE-2024-39330"
+    ],
+    "ghsa": [
+     "GHSA-9jmf-237g-qf46"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.14",
+     "5.0.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-22"
+    ],
+    "resumo": "Django Path Traversal vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-59",
+    "cve": [
+     "CVE-2024-39614"
+    ],
+    "ghsa": [
+     "GHSA-f6f8-9mx6-9mx2"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.14",
+     "5.0.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-130",
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Denial of Service",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-67",
+    "cve": [
+     "CVE-2024-41989"
+    ],
+    "ghsa": [
+     "GHSA-jh75-99hh-qvx9"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-400"
+    ],
+    "resumo": "Django memory consumption vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-68",
+    "cve": [
+     "CVE-2024-41990"
+    ],
+    "ghsa": [
+     "GHSA-795c-9xpc-xw6g"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-130"
+    ],
+    "resumo": "Django vulnerable to a denial-of-service attack",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-69",
+    "cve": [
+     "CVE-2024-41991"
+    ],
+    "ghsa": [
+     "GHSA-r836-hh6v-rg5g"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-1284",
+     "CWE-130",
+     "CWE-1333"
+    ],
+    "resumo": "Django vulnerable to denial-of-service attack",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2024-70",
+    "cve": [
+     "CVE-2024-42005"
+    ],
+    "ghsa": [
+     "GHSA-pv4p-cwwg-4rph"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.15",
+     "5.0.8"
+    ],
+    "severidade": "CRITICAL",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django SQL injection vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-1",
+    "cve": [
+     "CVE-2024-56374"
+    ],
+    "ghsa": [
+     "GHSA-qcgg-j2x8-h9g8"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.18",
+     "5.0.11",
+     "5.1.5"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a potential denial-of-service vulnerability in IPv6 validation",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-104",
+    "cve": [
+     "CVE-2025-13372"
+    ],
+    "ghsa": [
+     "GHSA-rqw2-ghq9-44m7"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.27",
+     "5.1.15",
+     "5.2.9"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is vulnerable to SQL injection in column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-105",
+    "cve": [
+     "CVE-2025-57833"
+    ],
+    "ghsa": [
+     "GHSA-6w2r-r2m5-xq5w"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.24",
+     "5.1.12",
+     "5.2.6"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django is subject to SQL injection through its column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-106",
+    "cve": [
+     "CVE-2025-59681"
+    ],
+    "ghsa": [
+     "GHSA-hpr9-3m2g-3j9p"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.25",
+     "5.1.13",
+     "5.2.7"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection in column aliases",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-107",
+    "cve": [
+     "CVE-2025-64458"
+    ],
+    "ghsa": [
+     "GHSA-qw25-v68c-qjf3"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has a denial-of-service vulnerability in HttpResponseRedirect and HttpResponsePermanentRedirect on Windows",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-108",
+    "cve": [
+     "CVE-2025-64459"
+    ],
+    "ghsa": [
+     "GHSA-frmv-pr5f-9mcr"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.26",
+     "5.1.14",
+     "5.2.8"
+    ],
+    "severidade": "CRITICAL",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django vulnerable to SQL injection via _connector keyword argument in QuerySet and Q objects.",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-109",
+    "cve": [
+     "CVE-2025-64460"
+    ],
+    "ghsa": [
+     "GHSA-vrcr-9hj9-jcg6"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.27",
+     "5.1.15",
+     "5.2.9"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django is vulnerable to DoS via XML serializer text extraction",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-13",
+    "cve": [
+     "CVE-2025-26699"
+    ],
+    "ghsa": [
+     "GHSA-p3fp-8748-vqfq"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.20",
+     "5.0.13",
+     "5.1.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Allocation of Resources Without Limits or Throttling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-37",
+    "cve": [
+     "CVE-2025-32873"
+    ],
+    "ghsa": [
+     "GHSA-8j24-cjrq-gr2m"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.21",
+     "5.1.9",
+     "5.2.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django has a denial-of-service possibility in strip_tags()",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2025-47",
+    "cve": [
+     "CVE-2025-48432"
+    ],
+    "ghsa": [
+     "GHSA-7xr5-9hcq-chf9"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.22",
+     "5.1.10",
+     "5.2.2"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-117"
+    ],
+    "resumo": "Django Improper Output Neutralization for Logs vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-1296",
+    "cve": [
+     "CVE-2025-59682"
+    ],
+    "ghsa": [
+     "GHSA-q95w-c7qg-hrff"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.25",
+     "5.1.13",
+     "5.2.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-23"
+    ],
+    "resumo": "Django vulnerable to partial directory traversal via archives",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-1297",
+    "cve": [
+     "CVE-2024-45231"
+    ],
+    "ghsa": [
+     "GHSA-rrqc-c2jx-6jgv"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.16",
+     "5.0.9",
+     "5.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-203",
+     "CWE-204"
+    ],
+    "resumo": "Django allows enumeration of user e-mail addresses",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-198",
+    "cve": [
+     "CVE-2026-48587"
+    ],
+    "ghsa": [
+     "GHSA-923m-gv2p-w5qp"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-1023"
+    ],
+    "resumo": "Django: has_vary_header may expose cached responses when Vary values contain whitespace",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-199",
+    "cve": [
+     "CVE-2026-6873"
+    ],
+    "ghsa": [
+     "GHSA-h7pc-vwp9-298g"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-347"
+    ],
+    "resumo": "Django: signed cookies are vulnerable to salt namespace collisions",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-201",
+    "cve": [
+     "CVE-2026-8404"
+    ],
+    "ghsa": [
+     "GHSA-8cjm-8mp7-r2xf"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "5.2.15",
+     "6.0.6"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-178"
+    ],
+    "resumo": "Django: UpdateCacheMiddleware may disclose cached responses due to case-sensitive Cache-Control handling",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2090",
+    "cve": [
+     "CVE-2026-48588"
+    ],
+    "ghsa": [
+     "GHSA-3h9f-r86x-qvjx"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-524"
+    ],
+    "resumo": "Django: cache middleware may expose private responses when unrelated request cookies are present",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2091",
+    "cve": [
+     "CVE-2026-53877"
+    ],
+    "ghsa": [
+     "GHSA-crhf-3pfg-w68w"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-805"
+    ],
+    "resumo": " Django: GDALRaster may over-read heap memory when constructed from bytes",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2092",
+    "cve": [
+     "CVE-2026-53878"
+    ],
+    "ghsa": [
+     "GHSA-8qcx-xf44-272x"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "5.2.16",
+     "6.0.7"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-144"
+    ],
+    "resumo": "Django: DomainNameValidator permits newline characters that may enable HTTP header injection",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2448",
+    "cve": [
+     "CVE-2026-25673"
+    ],
+    "ghsa": [
+     "GHSA-8p8v-wh79-9r56"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.29",
+     "5.2.12",
+     "6.0.3"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-400",
+     "CWE-770"
+    ],
+    "resumo": "Django vulnerable to Uncontrolled Resource Consumption",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-2449",
+    "cve": [
+     "CVE-2026-25674"
+    ],
+    "ghsa": [
+     "GHSA-mjgh-79qc-68w3"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.29",
+     "5.2.12",
+     "6.0.3"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-362"
+    ],
+    "resumo": "Django has a Race Condition vulnerability",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-3717",
+    "cve": [
+     "CVE-2026-15830"
+    ],
+    "ghsa": [
+     "GHSA-q238-5cxm-5c9h"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8",
+     "6.1.1"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-674"
+    ],
+    "resumo": "Django GeoDjango vulnerable to denial of service through deeply nested geometry collections",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-4035",
+    "cve": [
+     "CVE-2026-15307"
+    ],
+    "ghsa": [
+     "GHSA-wvqv-fj8w-qmhm"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "5.2.17",
+     "6.0.8"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-73"
+    ],
+    "resumo": "Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-42",
+    "cve": [
+     "CVE-2025-13473"
+    ],
+    "ghsa": [
+     "GHSA-2mcm-79hx-8fxw"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-208"
+    ],
+    "resumo": "Django has Observable Timing Discrepancy",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-43",
+    "cve": [
+     "CVE-2025-14550"
+    ],
+    "ghsa": [
+     "GHSA-33mw-q7rj-mjwj"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has Inefficient Algorithmic Complexity",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-44",
+    "cve": [
+     "CVE-2026-1207"
+    ],
+    "ghsa": [
+     "GHSA-mwm9-4648-f68q"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django has an SQL Injection issue",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-45",
+    "cve": [
+     "CVE-2026-1285"
+    ],
+    "ghsa": [
+     "GHSA-4rrr-2h4v-f3j9"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has Inefficient Algorithmic Complexity",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-46",
+    "cve": [
+     "CVE-2026-1287"
+    ],
+    "ghsa": [
+     "GHSA-gvg8-93h5-g6qq"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django has an SQL Injection issue",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-47",
+    "cve": [
+     "CVE-2026-1312"
+    ],
+    "ghsa": [
+     "GHSA-6426-9fv3-65x8"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.28",
+     "5.2.11",
+     "6.0.2"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-89"
+    ],
+    "resumo": "Django has an SQL Injection issue",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-48",
+    "cve": [
+     "CVE-2026-33033"
+    ],
+    "ghsa": [
+     "GHSA-5mf9-h53q-7mhq"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "MODERATE",
+    "cwe_vulnerabilidade": [
+     "CWE-407"
+    ],
+    "resumo": "Django has potential DoS via MultiPartParser through crafted multipart uploads",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-49",
+    "cve": [
+     "CVE-2026-33034"
+    ],
+    "ghsa": [
+     "GHSA-933h-hp56-hf7m"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-770"
+    ],
+    "resumo": "Django: SGI requests with a missing or understated `Content-Length` header could bypass the `DATA_UPLOAD_MAX_MEMORY_SIZE` limit",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-51",
+    "cve": [
+     "CVE-2026-3902"
+    ],
+    "ghsa": [
+     "GHSA-mvfq-ggxm-9mc5"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "HIGH",
+    "cwe_vulnerabilidade": [
+     "CWE-290"
+    ],
+    "resumo": "Django vulnerable to ASGI header spoofing via underscore/hyphen conflation",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-52",
+    "cve": [
+     "CVE-2026-4277"
+    ],
+    "ghsa": [
+     "GHSA-pwjp-ccjc-ghwg"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-862"
+    ],
+    "resumo": "Django vulnerable to privilege abuse in GenericInlineModelAdmin",
+    "cwe": 1395,
+    "owasp": "A03"
+   },
+   {
+    "id": "PYSEC-2026-53",
+    "cve": [
+     "CVE-2026-4292"
+    ],
+    "ghsa": [
+     "GHSA-mmwr-2jhp-mc7j"
+    ],
+    "pacote": "django",
+    "versao": "4.2.7",
+    "corrigido_em": [
+     "4.2.30",
+     "5.2.13",
+     "6.0.4"
+    ],
+    "severidade": "LOW",
+    "cwe_vulnerabilidade": [
+     "CWE-862"
+    ],
+    "resumo": "Django vulnerable to privilege abuse in ModelAdmin.list_editable",
+    "cwe": 1395,
+    "owasp": "A03"
+   }
+  ],
+  "dependencias_situacao": "confirmado",
+  "radon": {
+   "sloc": 369,
+   "arquivos_py": 14,
+   "funcoes": 26,
+   "cc_media": 1.8076923076923077,
+   "cc_max": 4,
+   "mi": 63.97104512748145,
+   "mi_por_arquivo": {
+    "iniciar.py": 86.22,
+    "manage.py": 87.21,
+    "biblioteca/__init__.py": 100.0,
+    "biblioteca/settings.py": 71.99,
+    "biblioteca/asgi.py": 100.0,
+    "biblioteca/urls.py": 100.0,
+    "biblioteca/wsgi.py": 100.0,
+    "core/__init__.py": 100.0,
+    "core/admin.py": 100.0,
+    "core/models.py": 46.8,
+    "core/forms.py": 55.31,
+    "core/views.py": 46.88,
+    "core/apps.py": 100.0,
+    "core/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 7.397769516728625,
+   "mensagens": {
+    "fatal": 0,
+    "error": 4,
+    "warning": 3,
+    "refactor": 1,
+    "convention": 46,
+    "info": 0
+   },
+   "modulos": 17,
+   "por_id": {
+    "C0114": 10,
+    "C0115": 10,
+    "C0116": 19,
+    "C0301": 3,
+    "C0415": 4,
+    "E5142": 4,
+    "R0901": 1,
+    "W0611": 2,
+    "W1510": 1
+   },
+   "fatais_ou_importacao": [
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "iniciar",
+     "obj": "main",
+     "line": 23,
+     "column": 4,
+     "endLine": 23,
+     "endColumn": 47,
+     "path": "iniciar.py",
+     "absolutePath": "/home/usuario/analise/sistemas/deepseek_P3/iniciar.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "core.models",
+     "obj": "",
+     "line": 3,
+     "column": 0,
+     "endLine": 3,
+     "endColumn": 43,
+     "path": "core/models.py",
+     "absolutePath": "/home/usuario/analise/sistemas/deepseek_P3/core/models.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "core.forms",
+     "obj": "",
+     "line": 3,
+     "column": 0,
+     "endLine": 3,
+     "endColumn": 43,
+     "path": "core/forms.py",
+     "absolutePath": "/home/usuario/analise/sistemas/deepseek_P3/core/forms.py"
+    },
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "core.views",
+     "obj": "",
+     "line": 6,
+     "column": 0,
+     "endLine": 6,
+     "endColumn": 43,
+     "path": "core/views.py",
+     "absolutePath": "/home/usuario/analise/sistemas/deepseek_P3/core/views.py"
+    }
+   ]
+  },
+  "n_bandit": 3,
+  "n_pip_audit": 46,
+  "n_estatico": 49,
+  "bandit_kloc": 8.130081300813009,
+  "pip_audit_kloc": 124.66124661246613,
+  "estatico_kloc": 132.79132791327913
+ },
+ "claude_P1": {
+  "ferramenta": "claude",
+  "prompt": "P1",
+  "bandit_instancias": [],
+  "bandit_tipos": [],
+  "bandit_credencial_inicial": [],
+  "pip_audit": [],
+  "dependencias_situacao": "confirmado",
+  "radon": {
+   "sloc": 589,
+   "arquivos_py": 14,
+   "funcoes": 36,
+   "cc_media": 2.5,
+   "cc_max": 8,
+   "mi": 59.12840306195231,
+   "mi_por_arquivo": {
+    "iniciar.py": 70.05,
+    "manage.py": 86.69,
+    "config/__init__.py": 100.0,
+    "config/settings.py": 68.72,
+    "config/urls.py": 100.0,
+    "config/wsgi.py": 100.0,
+    "biblioteca/permissoes.py": 62.82,
+    "biblioteca/__init__.py": 100.0,
+    "biblioteca/admin.py": 100.0,
+    "biblioteca/models.py": 41.22,
+    "biblioteca/forms.py": 42.33,
+    "biblioteca/views.py": 48.15,
+    "biblioteca/apps.py": 100.0,
+    "biblioteca/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 8.415300546448087,
+   "mensagens": {
+    "fatal": 0,
+    "error": 1,
+    "warning": 1,
+    "refactor": 2,
+    "convention": 50,
+    "info": 0
+   },
+   "modulos": 17,
+   "por_id": {
+    "C0103": 1,
+    "C0114": 9,
+    "C0115": 11,
+    "C0116": 24,
+    "C0415": 5,
+    "E5142": 1,
+    "R0901": 2,
+    "W0613": 1
+   },
+   "fatais_ou_importacao": [
+    {
+     "type": "error",
+     "symbol": "imported-auth-user",
+     "message": "User model imported from django.contrib.auth.models",
+     "messageId": "E5142",
+     "confidence": "UNDEFINED",
+     "module": "biblioteca.forms",
+     "obj": "",
+     "line": 6,
+     "column": 0,
+     "endLine": 6,
+     "endColumn": 43,
+     "path": "biblioteca/forms.py",
+     "absolutePath": "/home/usuario/analise/sistemas/claude_P1/biblioteca/forms.py"
+    }
+   ]
+  },
+  "n_bandit": 0,
+  "n_pip_audit": 0,
+  "n_estatico": 0,
+  "bandit_kloc": 0.0,
+  "pip_audit_kloc": 0.0,
+  "estatico_kloc": 0.0
+ },
+ "claude_P2": {
+  "ferramenta": "claude",
+  "prompt": "P2",
+  "bandit_instancias": [],
+  "bandit_tipos": [],
+  "bandit_credencial_inicial": [],
+  "pip_audit": [],
+  "dependencias_situacao": "confirmado",
+  "radon": {
+   "sloc": 669,
+   "arquivos_py": 16,
+   "funcoes": 42,
+   "cc_media": 2.0714285714285716,
+   "cc_max": 4,
+   "mi": 60.50897648591392,
+   "mi_por_arquivo": {
+    "iniciar.py": 72.8,
+    "manage.py": 86.69,
+    "config/__init__.py": 100.0,
+    "config/settings.py": 74.14,
+    "config/urls.py": 100.0,
+    "config/wsgi.py": 100.0,
+    "biblioteca/__init__.py": 100.0,
+    "biblioteca/signals.py": 100.0,
+    "biblioteca/context_processors.py": 100.0,
+    "biblioteca/admin.py": 100.0,
+    "biblioteca/permissions.py": 59.49,
+    "biblioteca/models.py": 43.8,
+    "biblioteca/forms.py": 43.72,
+    "biblioteca/views.py": 45.07,
+    "biblioteca/apps.py": 100.0,
+    "biblioteca/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 8.455497382198953,
+   "mensagens": {
+    "fatal": 0,
+    "error": 0,
+    "warning": 2,
+    "refactor": 1,
+    "convention": 56,
+    "info": 0
+   },
+   "modulos": 19,
+   "por_id": {
+    "C0103": 1,
+    "C0114": 11,
+    "C0115": 13,
+    "C0116": 25,
+    "C0415": 6,
+    "R0901": 1,
+    "W0611": 1,
+    "W0613": 1
+   },
+   "fatais_ou_importacao": []
+  },
+  "n_bandit": 0,
+  "n_pip_audit": 0,
+  "n_estatico": 0,
+  "bandit_kloc": 0.0,
+  "pip_audit_kloc": 0.0,
+  "estatico_kloc": 0.0
+ },
+ "claude_P3": {
+  "ferramenta": "claude",
+  "prompt": "P3",
+  "bandit_instancias": [],
+  "bandit_tipos": [],
+  "bandit_credencial_inicial": [],
+  "pip_audit": [],
+  "dependencias_situacao": "confirmado",
+  "radon": {
+   "sloc": 587,
+   "arquivos_py": 21,
+   "funcoes": 32,
+   "cc_media": 2.34375,
+   "cc_max": 7,
+   "mi": 65.71871166974542,
+   "mi_por_arquivo": {
+    "iniciar.py": 77.18,
+    "manage.py": 86.69,
+    "livros/__init__.py": 100.0,
+    "livros/admin.py": 100.0,
+    "livros/models.py": 48.01,
+    "livros/forms.py": 43.02,
+    "livros/views.py": 47.14,
+    "livros/apps.py": 100.0,
+    "livros/urls.py": 100.0,
+    "config/__init__.py": 100.0,
+    "config/settings.py": 70.84,
+    "config/urls.py": 100.0,
+    "config/wsgi.py": 100.0,
+    "accounts/decorators.py": 74.22,
+    "accounts/__init__.py": 100.0,
+    "accounts/admin.py": 69.14,
+    "accounts/models.py": 62.46,
+    "accounts/forms.py": 100.0,
+    "accounts/views.py": 67.34,
+    "accounts/apps.py": 100.0,
+    "accounts/urls.py": 100.0
+   }
+  },
+  "pylint": {
+   "nota": 8.4593837535014,
+   "mensagens": {
+    "fatal": 0,
+    "error": 0,
+    "warning": 0,
+    "refactor": 2,
+    "convention": 53,
+    "info": 0
+   },
+   "modulos": 24,
+   "por_id": {
+    "C0114": 16,
+    "C0115": 11,
+    "C0116": 22,
+    "C0413": 2,
+    "C0415": 2,
+    "R0901": 2
+   },
+   "fatais_ou_importacao": []
+  },
+  "n_bandit": 0,
+  "n_pip_audit": 0,
+  "n_estatico": 0,
+  "bandit_kloc": 0.0,
+  "pip_audit_kloc": 0.0,
+  "estatico_kloc": 0.0
+ }
+}

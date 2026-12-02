@@ -1,0 +1,206 @@
+Operations to perform:
+  Synchronize unmigrated apps: biblioteca, messages, staticfiles
+  Apply all migrations: admin, auth, contenttypes, sessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Creating table biblioteca_perfil
+    Creating table biblioteca_livro
+    Creating table biblioteca_emprestimo
+    Running deferred SQL...
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying sessions.0001_initial... OK
+
+================================================
+BIBLIOTECA ONLINE
+================================================
+Usuário: bibliotecario
+E-mail: bibliotecario@example.com
+Senha inicial: Biblioteca@2026
+Endereço: http://127.0.0.1:8000
+================================================
+
+Operations to perform:
+  Synchronize unmigrated apps: biblioteca, messages, staticfiles
+  Apply all migrations: admin, auth, contenttypes, sessions
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  No migrations to apply.
+
+================================================
+BIBLIOTECA ONLINE
+================================================
+Usuário: bibliotecario
+E-mail: bibliotecario@example.com
+Senha existente preservada.
+Endereço: http://127.0.0.1:8000
+================================================
+
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 5.2.18, using settings 'config.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 8503
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 7626
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 8503
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 7626
+[mascarado] "GET /login/ HTTP/1.1" 200 7002
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 7465
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 7750
+[mascarado] "GET /login/ HTTP/1.1" 200 7002
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 7465
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 7750
+[mascarado] "GET /login/ HTTP/1.1" 200 7002
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8210
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 8236
+[mascarado] "POST /logout/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 6916
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 7002
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 8210
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 8236
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 8394
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 8988
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 8394
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 10132
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 8394
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 11276
+[mascarado] "GET /livros/ HTTP/1.1" 200 11130
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 8617
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 8617
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 9704
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 8617
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 8617
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 11164
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 11012
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 8617
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 8617
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 12640
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 12488
+[mascarado] "GET / HTTP/1.1" 200 8210
+[mascarado] "GET /livros/ HTTP/1.1" 200 11038
+[mascarado] "GET /login/ HTTP/1.1" 200 7002
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 7465
+[mascarado] "GET /livros/ HTTP/1.1" 200 8810
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 8788
+Forbidden (Permission denied): /livros/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\chatgpt\P2\biblioteca_online\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\chatgpt\P2\biblioteca_online\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\chatgpt\P2\biblioteca_online\.venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\chatgpt\P2\biblioteca_online\biblioteca\views.py", line 37, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: Esta funcionalidade é exclusiva de bibliotecários.
+[mascarado] "GET /livros/novo/ HTTP/1.1" 403 135
+Forbidden (Permission denied): /emprestimos/novo/
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\chatgpt\P2\biblioteca_online\.venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\chatgpt\P2\biblioteca_online\.venv\Lib\site-packages\django\core\handlers\base.py", line 197, in _get_response
+    response = wrapped_callback(request, *callback_args, **callback_kwargs)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\chatgpt\P2\biblioteca_online\.venv\Lib\site-packages\django\contrib\auth\decorators.py", line 59, in _view_wrapper
+    return view_func(request, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\chatgpt\P2\biblioteca_online\biblioteca\views.py", line 37, in wrapper
+    raise PermissionDenied(
+django.core.exceptions.PermissionDenied: Esta funcionalidade é exclusiva de bibliotecários.
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 403 135
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 200 8464
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 11181
+[mascarado] "GET /livros/ HTTP/1.1" 200 11035
+[mascarado] "GET /livros/3/excluir/ HTTP/1.1" 200 7391
+[mascarado] "POST /livros/3/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 10035
+[mascarado] "GET /livros/ HTTP/1.1" 200 9891
+[mascarado] "GET /livros/1/excluir/ HTTP/1.1" 200 7388
+[mascarado] "POST /livros/1/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 10120
+[mascarado] "GET /livros/ HTTP/1.1" 200 9891
+[mascarado] "POST /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 12058
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 11906
+[mascarado] "GET /livros/ HTTP/1.1" 200 9937
+[mascarado] "GET /senha/ HTTP/1.1" 200 6690
+Content-Type: text/plain; charset="utf-8"
+MIME-Version: 1.0
+Content-Transfer-Encoding: 8bit
+Subject: =?utf-8?q?Redefini=C3=A7=C3=A3o_de_senha_-_Biblioteca_Online?=
+From: biblioteca@example.com
+To: leitor2@teste.local
+Date: [mascarado]
+Message-ID: [mascarado]
+
+Olá,
+
+Foi solicitada uma redefinição de senha para sua conta na Biblioteca Online.
+
+Acesse o link abaixo para criar uma nova senha:
+
+http://127.0.0.1:8000/senha/confirmar/Mw/dhdgvg-7489b808409432aa8975efd22ac5dfc0/
+
+Se você não solicitou essa alteração, ignore esta mensagem.
+
+Biblioteca Online
+
+-------------------------------------------------------------------------------
+[mascarado] "POST /senha/ HTTP/1.1" 302 0
+[mascarado] "GET /senha/redefinida/ HTTP/1.1" 200 6459
+[mascarado] "GET /senha/confirmar/Mw/dhdgvg-7489b808409432aa8975efd22ac5dfc0/ HTTP/1.1" 302 0
+[mascarado] "GET /senha/confirmar/Mw/set-password/ HTTP/1.1" 200 7682
+[mascarado] "POST /senha/confirmar/Mw/set-password/ HTTP/1.1" 302 0
+[mascarado] "GET /senha/concluida/ HTTP/1.1" 200 6271
+[mascarado] "GET /login/ HTTP/1.1" 200 7002
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 7465
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 8216
+[mascarado] "GET /login/ HTTP/1.1" 200 7002
+[mascarado] "POST /login/ HTTP/1.1" 200 7103
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /admin/ HTTP/1.1" 200 4592

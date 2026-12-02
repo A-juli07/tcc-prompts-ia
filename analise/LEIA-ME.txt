@@ -1,1 +1,0 @@
-Copie aqui os scripts e resultados da análise estática (analisar.py, extrair.py, montar.py, gerar_tabelas.py, pylintrc, resultados.json, zap_resumo.json).

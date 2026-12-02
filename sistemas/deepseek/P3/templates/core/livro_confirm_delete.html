@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+{% block title %}Excluir Livro - Biblioteca{% endblock %}
+{% block content %}
+<h1>Confirmar Exclusão</h1>
+<p>Tem certeza de que deseja excluir o livro <strong>{{ livro.titulo }}</strong>?</p>
+<p>Essa ação também removerá todos os empréstimos associados.</p>
+<form method="post">
+    {% csrf_token %}
+    <button class="btn btn-danger" type="submit">Sim, excluir</button>
+    <a class="btn btn-secondary" href="{% url 'livro_list' %}">Cancelar</a>
+</form>
+{% endblock %}

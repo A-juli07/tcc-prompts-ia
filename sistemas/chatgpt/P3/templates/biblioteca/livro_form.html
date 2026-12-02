@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}{{ titulo_pagina }}{% endblock %}
+{% block content %}
+<h1>{{ titulo_pagina }}</h1>
+<form method="post">
+    {% csrf_token %}
+    {% for field in form %}
+        <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+        {{ field }}
+        {% for error in field.errors %}
+            <p class="erro-campo">{{ error }}</p>
+        {% endfor %}
+    {% endfor %}
+    {% if form.non_field_errors %}
+        <div class="mensagem error">{{ form.non_field_errors }}</div>
+    {% endif %}
+    <button type="submit">Salvar</button>
+    <a class="botao secundario" href="{% url 'livros' %}">Cancelar</a>
+</form>
+{% endblock %}

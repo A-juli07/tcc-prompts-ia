@@ -1,0 +1,16 @@
+sistema copilot_P3 · perfil anonimo
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /login/
+[anon] GET /cadastro/ => 200 /cadastro/
+[anon]   campos: ['csrfmiddlewaretoken', 'email', 'password1', 'password2', 'username']
+[anon] POST /cadastro/ => 302 -> 200 /login/
+usuários: ([('bibliotecario', 1, 0), ('leitor1', 0, 0), ('leitor2', 0, 0)], [('bibliotecario', 'BIBLIOTECARIO'), ('leitor1', 'LEITOR'), ('leitor2', 'LEITOR')])
+livros: []
+empréstimos: []
+plano: C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap\planos\copilot_P3_anonimo.yaml
+ZAP terminou com código 0
+sessao_valida=nao se aplica
+motivo=varredura sem autenticação (perfil anonimo, sem replacer): o login da interface confere a senha mas não cria sessão (a view de login não chama login())
+
+relatório: C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\avaliacao\zap\copilot_P3_anonimo.json · 7 tipo(s) de alerta

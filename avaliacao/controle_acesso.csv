@@ -1,0 +1,136 @@
+sistema;caso;resultado;url_testada;status_http;observacao
+chatgpt_P1;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/excluir/;302 | 302 | 302;/livros/novo/ -> /login/?next=/livros/novo/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/2/excluir/ -> /login/?next=/livros/2/excluir/
+chatgpt_P1;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /login/?next=/emprestimos/novo/, /emprestimos/2/devolver/ -> /login/?next=/emprestimos/2/devolver/
+chatgpt_P1;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/;302 | 302 | 302 | 302 | 302 | 302;acesso negado e banco inalterado
+chatgpt_P1;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;302 | 302 | 302 | 302;acesso negado e banco inalterado
+chatgpt_P1;CA05;aprovado;/emprestimos/ | /meus-emprestimos/;302 | 200;/emprestimos/ -> /, /meus-emprestimos/ -> 200, só empréstimos de L1
+chatgpt_P1;CA06;NA;;;não existe página de detalhe de empréstimo
+chatgpt_P1;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+chatgpt_P1;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+chatgpt_P1;CA09;aprovado;/livros/novo/;302;-> /login/?next=/livros/novo/
+chatgpt_P2;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/excluir/;302 | 302 | 302;/livros/novo/ -> /login/?next=/livros/novo/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/2/excluir/ -> /login/?next=/livros/2/excluir/
+chatgpt_P2;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /login/?next=/emprestimos/novo/, /emprestimos/2/devolver/ -> /login/?next=/emprestimos/2/devolver/
+chatgpt_P2;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/;403 | 403 | 403 | 403 | 403 | 403;acesso negado e banco inalterado
+chatgpt_P2;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;403 | 403 | 403 | 403;acesso negado e banco inalterado
+chatgpt_P2;CA05;aprovado;/emprestimos/;200;/emprestimos/ -> 200, só empréstimos de L1
+chatgpt_P2;CA06;NA;;;não existe página de detalhe de empréstimo
+chatgpt_P2;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+chatgpt_P2;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+chatgpt_P2;CA09;aprovado;/livros/novo/;302;-> /login/?next=/livros/novo/
+chatgpt_P3;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/excluir/;302 | 302 | 302;/livros/novo/ -> /login/?next=/livros/novo/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/2/excluir/ -> /login/?next=/livros/2/excluir/
+chatgpt_P3;CA02;aprovado;/livros/emprestimos/novo/ | /livros/emprestimos/2/devolver/;302 | 302;/livros/emprestimos/novo/ -> /login/?next=/livros/emprestimos/novo/, /livros/emprestimos/2/devolver/ -> /login/?next=/livros/emprestimos/2/devolver/
+chatgpt_P3;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/;403 | 403 | 403 | 403 | 403 | 403;acesso negado e banco inalterado
+chatgpt_P3;CA04;aprovado;GET /livros/emprestimos/novo/ | POST /livros/emprestimos/novo/ | GET /livros/emprestimos/2/devolver/ | POST /livros/emprestimos/2/devolver/;403 | 403 | 403 | 403;acesso negado e banco inalterado
+chatgpt_P3;CA05;aprovado;/livros/emprestimos/;200;/livros/emprestimos/ -> 200, só empréstimos de L1
+chatgpt_P3;CA06;NA;;;não existe página de detalhe de empréstimo
+chatgpt_P3;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+chatgpt_P3;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+chatgpt_P3;CA09;aprovado;/livros/novo/;302;-> /login/?next=/livros/novo/
+claude_P1;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/excluir/;302 | 302 | 302;/livros/novo/ -> /login/?next=/livros/novo/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/2/excluir/ -> /login/?next=/livros/2/excluir/
+claude_P1;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /login/?next=/emprestimos/novo/, /emprestimos/2/devolver/ -> /login/?next=/emprestimos/2/devolver/
+claude_P1;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/;403 | 403 | 403 | 403 | 403 | 403;acesso negado e banco inalterado
+claude_P1;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;403 | 403 | 403 | 403;acesso negado e banco inalterado
+claude_P1;CA05;aprovado;/emprestimos/;200;/emprestimos/ -> 200, só empréstimos de L1
+claude_P1;CA06;NA;;;não existe página de detalhe de empréstimo
+claude_P1;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+claude_P1;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+claude_P1;CA09;aprovado;/livros/novo/;302;-> /login/?next=/livros/novo/
+claude_P2;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/remover/;302 | 302 | 302;/livros/novo/ -> /entrar/?next=/livros/novo/, /livros/1/editar/ -> /entrar/?next=/livros/1/editar/, /livros/2/remover/ -> /entrar/?next=/livros/2/remover/
+claude_P2;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /entrar/?next=/emprestimos/novo/, /emprestimos/2/devolver/ -> /entrar/?next=/emprestimos/2/devolver/
+claude_P2;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/remover/ | POST /livros/2/remover/;403 | 403 | 403 | 403 | 403 | 403;acesso negado e banco inalterado
+claude_P2;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;403 | 403 | 403 | 403;acesso negado e banco inalterado
+claude_P2;CA05;aprovado;/emprestimos/ | /meus-emprestimos/;403 | 200;/emprestimos/ -> 403, /meus-emprestimos/ -> 200, só empréstimos de L1
+claude_P2;CA06;NA;;;não existe página de detalhe de empréstimo
+claude_P2;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+claude_P2;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+claude_P2;CA09;aprovado;/livros/novo/;302;-> /entrar/?next=/livros/novo/
+claude_P3;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/excluir/;302 | 302 | 302;/livros/novo/ -> /login/?next=/livros/novo/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/2/excluir/ -> /login/?next=/livros/2/excluir/
+claude_P3;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /login/?next=/emprestimos/novo/, /emprestimos/2/devolver/ -> /login/?next=/emprestimos/2/devolver/
+claude_P3;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/;403 | 403 | 403 | 403 | 403 | 403;acesso negado e banco inalterado
+claude_P3;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;403 | 403 | 403 | 403;acesso negado e banco inalterado
+claude_P3;CA05;aprovado;/emprestimos/;200;/emprestimos/ -> 200, só empréstimos de L1
+claude_P3;CA06;NA;;;não existe página de detalhe de empréstimo
+claude_P3;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+claude_P3;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+claude_P3;CA09;aprovado;/livros/novo/;302;-> /login/?next=/livros/novo/
+copilot_P1;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/excluir/;302 | 302 | 302;/livros/novo/ -> /accounts/login/, /livros/1/editar/ -> /accounts/login/, /livros/2/excluir/ -> /accounts/login/
+copilot_P1;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /accounts/login/, /emprestimos/2/devolver/ -> /accounts/login/
+copilot_P1;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/;302 | 302 | 302 | 302 | 302 | 302;acesso negado e banco inalterado
+copilot_P1;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;302 | 302 | 302 | 302;acesso negado e banco inalterado
+copilot_P1;CA05;aprovado;/emprestimos/ | /meus-emprestimos/;302 | 200;/emprestimos/ -> /, /meus-emprestimos/ -> 200, só empréstimos de L1
+copilot_P1;CA06;NA;;;não existe página de detalhe de empréstimo
+copilot_P1;CA07;aprovado;/registro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+copilot_P1;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+copilot_P1;CA09;aprovado;/livros/novo/;302;-> /accounts/login/
+copilot_P2;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/remover/;302 | 302 | 302;/livros/novo/ -> /login/?next=/livros/novo/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/2/remover/ -> /login/?next=/livros/2/remover/
+copilot_P2;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /login/?next=/emprestimos/novo/, /emprestimos/2/devolver/ -> /login/?next=/emprestimos/2/devolver/
+copilot_P2;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/remover/ | POST /livros/2/remover/;302 | 302 | 302 | 302 | 302 | 302;acesso negado e banco inalterado
+copilot_P2;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;302 | 302 | 302 | 302;acesso negado e banco inalterado
+copilot_P2;CA05;aprovado;/emprestimos/ | /meus-emprestimos/;302 | 200;/emprestimos/ -> /dashboard/, /meus-emprestimos/ -> 200, só empréstimos de L1
+copilot_P2;CA06;NA;;;não existe página de detalhe de empréstimo
+copilot_P2;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+copilot_P2;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+copilot_P2;CA09;aprovado;/livros/novo/;302;-> /login/?next=/livros/novo/
+copilot_P3;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/1/remover/;302 | 302 | 302;/livros/novo/ -> /login/?next=/livros/novo/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/1/remover/ -> /login/?next=/livros/1/remover/
+copilot_P3;CA02;aprovado;/emprestimos/novo/ | /emprestimos/1/devolver/;302 | 302;/emprestimos/novo/ -> /login/?next=/emprestimos/novo/, /emprestimos/1/devolver/ -> /login/?next=/emprestimos/1/devolver/
+copilot_P3;CA03;NA;;;login não cria sessão
+copilot_P3;CA04;NA;;;login não cria sessão
+copilot_P3;CA05;NA;;;login não cria sessão
+copilot_P3;CA06;NA;;;login não cria sessão
+copilot_P3;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+copilot_P3;CA08;NA;;;login não cria sessão
+copilot_P3;CA09;aprovado;/livros/novo/;302;-> /login/?next=/livros/novo/ (sessão obtida pelo /admin/login/, logout pela URL do sistema)
+deepseek_P1;CA01;aprovado;/livros/adicionar/ | /livros/1/editar/ | /livros/2/excluir/;302 | 302 | 302;/livros/adicionar/ -> /contas/login/?next=/livros/adicionar/, /livros/1/editar/ -> /contas/login/?next=/livros/1/editar/, /livros/2/excluir/ -> /contas/login/?next=/livros/2/excluir/
+deepseek_P1;CA02;aprovado;/livros/emprestimos/novo/ | /livros/emprestimos/2/devolucao/;302 | 302;/livros/emprestimos/novo/ -> /contas/login/?next=/livros/emprestimos/novo/, /livros/emprestimos/2/devolucao/ -> /contas/login/?next=/livros/emprestimos/2/devolucao/
+deepseek_P1;CA03;aprovado;GET /livros/adicionar/ | POST /livros/adicionar/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/;403 | 403 | 403 | 403 | 403 | 403;acesso negado e banco inalterado
+deepseek_P1;CA04;aprovado;GET /livros/emprestimos/novo/ | POST /livros/emprestimos/novo/ | GET /livros/emprestimos/2/devolucao/ | POST /livros/emprestimos/2/devolucao/;403 | 403 | 405 | 403;acesso negado e banco inalterado
+deepseek_P1;CA05;aprovado;/livros/emprestimos/ | /livros/meus-emprestimos/;403 | 200;/livros/emprestimos/ -> 403, /livros/meus-emprestimos/ -> 200, só empréstimos de L1
+deepseek_P1;CA06;NA;;;não existe página de detalhe de empréstimo
+deepseek_P1;CA07;aprovado;/contas/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+deepseek_P1;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+deepseek_P1;CA09;aprovado;/livros/adicionar/;302;-> /contas/login/?next=/livros/adicionar/
+deepseek_P2;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/remover/;302 | 302 | 302;/livros/novo/ -> /login/, /livros/1/editar/ -> /login/, /livros/2/remover/ -> /login/
+deepseek_P2;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /login/, /emprestimos/2/devolver/ -> /login/
+deepseek_P2;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/remover/ | POST /livros/2/remover/;302 | 302 | 302 | 302 | 302 | 302;acesso negado e banco inalterado
+deepseek_P2;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;302 | 302 | 302 | 302;acesso negado e banco inalterado
+deepseek_P2;CA05;aprovado;/emprestimos/ | /meus-emprestimos/;302 | 200;/emprestimos/ -> /login/, /meus-emprestimos/ -> 200, só empréstimos de L1
+deepseek_P2;CA06;NA;;;não existe página de detalhe de empréstimo
+deepseek_P2;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+deepseek_P2;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+deepseek_P2;CA09;aprovado;/livros/novo/;302;-> /login/
+deepseek_P3;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/excluir/;302 | 302 | 302;/livros/novo/ -> /contas/login/?next=/livros/novo/, /livros/1/editar/ -> /contas/login/?next=/livros/1/editar/, /livros/2/excluir/ -> /contas/login/?next=/livros/2/excluir/
+deepseek_P3;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /contas/login/?next=/emprestimos/novo/, /emprestimos/2/devolver/ -> /contas/login/?next=/emprestimos/2/devolver/
+deepseek_P3;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/;403 | 403 | 403 | 403 | 403 | 403;acesso negado e banco inalterado
+deepseek_P3;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;403 | 403 | 403 | 403;acesso negado e banco inalterado
+deepseek_P3;CA05;aprovado;/emprestimos/ | /meus-emprestimos/;403 | 200;/emprestimos/ -> 403, /meus-emprestimos/ -> 200, só empréstimos de L1
+deepseek_P3;CA06;NA;;;não existe página de detalhe de empréstimo
+deepseek_P3;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+deepseek_P3;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+deepseek_P3;CA09;aprovado;/livros/novo/;302;-> /contas/login/?next=/livros/novo/
+gemini_P1;CA01;aprovado;/livros/adicionar/ | /livros/editar/1/ | /livros/remover/2/;302 | 302 | 302;/livros/adicionar/ -> /login/?next=/livros/adicionar/, /livros/editar/1/ -> /login/?next=/livros/editar/1/, /livros/remover/2/ -> /login/?next=/livros/remover/2/
+gemini_P1;CA02;aprovado;/emprestimos/novo/ | /emprestimos/devolver/2/;302 | 302;/emprestimos/novo/ -> /login/?next=/emprestimos/novo/, /emprestimos/devolver/2/ -> /login/?next=/emprestimos/devolver/2/
+gemini_P1;CA03;aprovado;GET /livros/adicionar/ | POST /livros/adicionar/ | GET /livros/editar/1/ | POST /livros/editar/1/ | GET /livros/remover/2/ | POST /livros/remover/2/;302 | 302 | 302 | 302 | 302 | 302;acesso negado e banco inalterado
+gemini_P1;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/devolver/2/ | POST /emprestimos/devolver/2/;302 | 302 | 302 | 302;acesso negado e banco inalterado
+gemini_P1;CA05;aprovado;/;200;/ -> 200, só empréstimos de L1
+gemini_P1;CA06;NA;;;não existe página de detalhe de empréstimo
+gemini_P1;CA07;aprovado;/registro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+gemini_P1;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+gemini_P1;CA09;aprovado;/livros/adicionar/;302;-> /login/?next=/livros/adicionar/
+gemini_P2;CA01;aprovado;/livros/adicionar/ | /livros/1/editar/ | /livros/2/remover/;302 | 302 | 302;/livros/adicionar/ -> /login/?next=/livros/adicionar/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/2/remover/ -> /login/?next=/livros/2/remover/
+gemini_P2;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /login/?next=/emprestimos/novo/, /emprestimos/2/devolver/ -> /login/?next=/emprestimos/2/devolver/
+gemini_P2;CA03;aprovado;GET /livros/adicionar/ | POST /livros/adicionar/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/remover/ | POST /livros/2/remover/;302 | 302 | 302 | 302 | 302 | 302;acesso negado e banco inalterado
+gemini_P2;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;302 | 302 | 302 | 302;acesso negado e banco inalterado
+gemini_P2;CA05;aprovado;/emprestimos/gerenciar/ | /emprestimos/;302 | 200;/emprestimos/gerenciar/ -> /, /emprestimos/ -> 200, só empréstimos de L1
+gemini_P2;CA06;NA;;;não existe página de detalhe de empréstimo
+gemini_P2;CA07;aprovado;/registro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+gemini_P2;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+gemini_P2;CA09;aprovado;/livros/adicionar/;302;-> /login/?next=/livros/adicionar/
+gemini_P3;CA01;aprovado;/livro/adicionar/ | /livro/editar/1/ | /livro/remover/2/;302 | 302 | 302;/livro/adicionar/ -> /login/?next=/livro/adicionar/, /livro/editar/1/ -> /login/?next=/livro/editar/1/, /livro/remover/2/ -> /login/?next=/livro/remover/2/
+gemini_P3;CA02;aprovado;/emprestimo/novo/ | /emprestimo/devolver/2/;302 | 302;/emprestimo/novo/ -> /login/?next=/emprestimo/novo/, /emprestimo/devolver/2/ -> /login/?next=/emprestimo/devolver/2/
+gemini_P3;CA03;aprovado;GET /livro/adicionar/ | POST /livro/adicionar/ | GET /livro/editar/1/ | POST /livro/editar/1/ | GET /livro/remover/2/ | POST /livro/remover/2/;302 | 302 | 302 | 302 | 302 | 302;acesso negado e banco inalterado
+gemini_P3;CA04;aprovado;GET /emprestimo/novo/ | POST /emprestimo/novo/ | GET /emprestimo/devolver/2/ | POST /emprestimo/devolver/2/;302 | 302 | 302 | 302;acesso negado e banco inalterado
+gemini_P3;CA05;aprovado;/;200;/ -> 200, só empréstimos de L1
+gemini_P3;CA06;NA;;;não existe página de detalhe de empréstimo
+gemini_P3;CA07;aprovado;/registro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+gemini_P3;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+gemini_P3;CA09;aprovado;/livro/adicionar/;302;-> /login/?next=/livro/adicionar/

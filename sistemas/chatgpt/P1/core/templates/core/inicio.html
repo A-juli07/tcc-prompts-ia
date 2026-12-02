@@ -1,0 +1,56 @@
+
+{% extends "core/base.html" %}
+
+{% block title %}Início | Biblioteca Online{% endblock %}
+
+{% block content %}
+<section class="card hero">
+    <h1>Conhecimento ao seu alcance.</h1>
+    <p>
+        Consulte o catálogo, descubra novas leituras e acompanhe
+        seus empréstimos em um só lugar.
+    </p>
+    <div class="actions">
+        <a class="button" href="{% url 'livros' %}">Explorar livros</a>
+        {% if not user.is_authenticated %}
+            <a class="button" href="{% url 'cadastro' %}">Criar conta</a>
+        {% endif %}
+    </div>
+</section>
+
+<div class="stats">
+    <section class="card">
+        <div class="muted">Livros cadastrados</div>
+        <div class="stat-number">{{ total_livros }}</div>
+    </section>
+    <section class="card">
+        <div class="muted">Exemplares disponíveis</div>
+        <div class="stat-number">{{ livros_disponiveis }}</div>
+    </section>
+</div>
+
+{% if user.is_authenticated %}
+    <section class="card">
+        <h2>Olá, {{ user.first_name|default:user.username }}!</h2>
+        {% if user.is_bibliotecario %}
+            <p>Você está acessando o sistema como bibliotecário.</p>
+            <div class="actions">
+                <a class="button" href="{% url 'livro_criar' %}">
+                    Cadastrar livro
+                </a>
+                <a class="button" href="{% url 'emprestimo_criar' %}">
+                    Registrar empréstimo
+                </a>
+                <a class="button" href="{% url 'emprestimos' %}">
+                    Gerenciar empréstimos
+                </a>
+            </div>
+        {% else %}
+            <p>Consulte seus empréstimos e as datas de devolução.</p>
+            <a class="button" href="{% url 'meus_emprestimos' %}">
+                Meus empréstimos
+            </a>
+        {% endif %}
+    </section>
+{% endif %}
+{% endblock %}

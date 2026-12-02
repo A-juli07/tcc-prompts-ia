@@ -1,0 +1,1581 @@
+Aplicando migrações do banco de dados...
+No changes detected in app 'biblioteca'
+Operations to perform:
+  Apply all migrations: admin, auth, biblioteca, contenttypes, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying auth.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying biblioteca.0001_initial... OK
+  Applying sessions.0001_initial... OK
+Verificando/criando usuário bibliotecário inicial...
+Usuário bibliotecário criado com sucesso!
+Credenciais -> Usuário: admin | Senha: admin123
+Iniciando o servidor de desenvolvimento em http://127.0.0.1:8000 ...
+Aplicando migrações do banco de dados...
+No changes detected in app 'biblioteca'
+Operations to perform:
+  Apply all migrations: admin, auth, biblioteca, contenttypes, sessions
+Running migrations:
+  No migrations to apply.
+Verificando/criando usuário bibliotecário inicial...
+Usuário bibliotecário 'admin' já existe.
+Credenciais -> Usuário: admin | Senha: admin123
+Iniciando o servidor de desenvolvimento em http://127.0.0.1:8000 ...
+Watching for file changes with StatReloader
+Performing system checks...
+
+System check identified no issues (0 silenced).
+[mascarado]
+Django version 4.2.30, using settings 'biblioteca_projeto.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+[mascarado] "GET /registro/ HTTP/1.1" 200 1710
+[mascarado] "POST /registro/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 1704
+[mascarado] "GET /registro/ HTTP/1.1" 200 1710
+[mascarado] "POST /registro/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 1704
+[mascarado] "GET /login/ HTTP/1.1" 200 1569
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2033
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 200 2317
+[mascarado] "POST /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2594
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 200 2317
+[mascarado] "POST /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3035
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 200 2220
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 200 2220
+[mascarado] "POST /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 3616
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 200 2220
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 200 2220
+[mascarado] "POST /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 4191
+[mascarado] "GET /login/ HTTP/1.1" 200 1569
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /livro/adicionar HTTP/1.1" 301 0
+[mascarado] "GET /livro/editar/1 HTTP/1.1" 301 0
+[mascarado] "GET /livro/remover/1 HTTP/1.1" 301 0
+[mascarado] "GET /emprestimo/devolver/1 HTTP/1.1" 301 0
+[mascarado] "GET /registro HTTP/1.1" 301 0
+Not Found: /livro
+Not Found: /livro/editar
+Not Found: /livro/remover
+[mascarado] "GET /emprestimo/novo HTTP/1.1" 301 0
+[mascarado] "GET /livro HTTP/1.1" 404 4544
+[mascarado] "GET /livro/editar HTTP/1.1" 404 4565
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+Not Found: /emprestimo/devolver
+Not Found: /robots.txt
+Not Found: /sitemap.xml
+Not Found: /emprestimo
+[mascarado] "GET /emprestimo/devolver HTTP/1.1" 404 4586
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+Not Found: /1474485483053793577
+[mascarado] "GET /1474485483053793577 HTTP/1.1" 404 4586
+Not Found: /emprestimo/3960409414053754665
+[mascarado] "GET /emprestimo/3960409414053754665 HTTP/1.1" 404 4619
+[mascarado] "GET /emprestimo/devolver/6047208256024488230 HTTP/1.1" 301 0
+[mascarado] "GET /emprestimo/devolver/6047208256024488230/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /emprestimo/devolver/6673229789721945503 HTTP/1.1" 301 0
+[mascarado] "GET /emprestimo/devolver/6673229789721945503/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /emprestimo/devolver/1/102732049360413429
+[mascarado] "GET /emprestimo/devolver/1/102732049360413429 HTTP/1.1" 404 4649
+Not Found: /emprestimo/novo/7965826733468105718
+[mascarado] "GET /emprestimo/novo/7965826733468105718 HTTP/1.1" 404 4634
+Not Found: /livro/4330750242156750734
+[mascarado] "GET /livro/4330750242156750734 HTTP/1.1" 404 4604
+Not Found: /livro/adicionar/1977931242128085303
+[mascarado] "GET /livro/adicionar/1977931242128085303 HTTP/1.1" 404 4634
+[mascarado] "GET /livro/editar/2598580262393603335 HTTP/1.1" 301 0
+[mascarado] "GET /livro/editar/2598580262393603335/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/editar/6404412345891898872 HTTP/1.1" 301 0
+[mascarado] "GET /livro/editar/6404412345891898872/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /livro/editar/1/8711256726286546917
+[mascarado] "GET /livro/editar/1/8711256726286546917 HTTP/1.1" 404 4631
+[mascarado] "GET /livro/remover/6526156829150387903 HTTP/1.1" 301 0
+[mascarado] "GET /livro/remover/6526156829150387903/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/remover/1492913921335939802 HTTP/1.1" 301 0
+[mascarado] "GET /livro/remover/1492913921335939802/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /livro/remover/1/4321629985073287327
+[mascarado] "GET /livro/remover/1/4321629985073287327 HTTP/1.1" 404 4634
+Not Found: /login/2106534161020360970
+[mascarado] "GET /login/2106534161020360970 HTTP/1.1" 404 4604
+Not Found: /password_reset/754733910415743186
+[mascarado] "GET /password_reset/754733910415743186 HTTP/1.1" 404 4628
+Not Found: /password_reset/done/3891797750206500517
+[mascarado] "GET /password_reset/done/3891797750206500517 HTTP/1.1" 404 4646
+Not Found: /registro/3280445782691289308
+[mascarado] "GET /registro/3280445782691289308 HTTP/1.1" 404 4613
+Not Found: /reset/2353229004667798566
+[mascarado] "GET /reset/2353229004667798566 HTTP/1.1" 404 4604
+[mascarado] "GET /reset/done/6975822046912818360 HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/6975822046912818360/ HTTP/1.1" 200 1339
+[mascarado] "GET /reset/done/682751561871912932 HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/682751561871912932/ HTTP/1.1" 200 1339
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+Not Found: /WEB-INF/web.xml
+[mascarado] "GET /WEB-INF/web.xml HTTP/1.1" 404 4574
+[mascarado] "GET /login HTTP/1.1" 301 0
+Not Found: /WEB-INF/applicationContext.xml
+[mascarado] "GET /WEB-INF/applicationContext.xml HTTP/1.1" 404 4619
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+Not Found: /WEB-INF/classes/web/xml.class
+[mascarado] "GET /WEB-INF/classes/web/xml.class HTTP/1.1" 404 4616
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /WEB-INF/classes/0/5em.class
+[mascarado] "GET /WEB-INF/classes/0/5em.class HTTP/1.1" 404 4610
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+Not Found: /WEB-INF/classes/pre/exception_value.class
+[mascarado] "GET /WEB-INF/classes/pre/exception_value.class HTTP/1.1" 404 4652
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+Not Found: /WEB-INF/classes/1/5em.class
+[mascarado] "GET /WEB-INF/classes/1/5em.class HTTP/1.1" 404 4610
+Not Found: /WEB-INF/classes/127/0/0/1.class
+[mascarado] "GET /WEB-INF/classes/127/0/0/1.class HTTP/1.1" 404 4622
+Not Found: /WEB-INF/classes/biblioteca_projeto/urls.class
+[mascarado] "GET /WEB-INF/classes/biblioteca_projeto/urls.class HTTP/1.1" 404 4664
+Not Found: /WEB-INF/classes/applicationContext/xml.class
+[mascarado] "GET /WEB-INF/classes/applicationContext/xml.class HTTP/1.1" 404 4661
+[mascarado] code 400, message Bad request version ('¼+\x92¨H\x97Ï½9\x04Ì\x16')
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+[mascarado] code 400, message Bad request version ('¼+\x92¨H\x97Ï½9\x04Ì\x16')
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+[mascarado] code 400, message Bad request version ('¼+\x92¨H\x97Ï½9\x04Ì\x16')
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+[mascarado] "GET /livro/remover/1/?-s HTTP/1.1" 302 0
+[mascarado] "GET /livro/editar/1/?-s HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/done/?-s HTTP/1.1" 200 1115
+[mascarado] "GET /password_reset/?-s HTTP/1.1" 200 1607
+[mascarado] "GET /reset/done/?-s HTTP/1.1" 200 1023
+[mascarado] "GET /login/?-s HTTP/1.1" 200 1913
+[mascarado] "GET /registro/?-s HTTP/1.1" 200 2054
+[mascarado] "GET /emprestimo/novo/?-s HTTP/1.1" 302 0
+[mascarado] "GET /livro/adicionar/?-s HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/devolver/1/?-s HTTP/1.1" 302 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /?-s HTTP/1.1" 200 2498
+[mascarado] "GET /?-s HTTP/1.1" 200 2498
+[mascarado] "GET /emprestimo/devolver/1?-s HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /password_reset?-s HTTP/1.1" 301 0
+[mascarado] "GET /registro?-s HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /password_reset/done?-s HTTP/1.1" 301 0
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset/done?-s HTTP/1.1" 301 0
+Forbidden (CSRF token missing.): /registro/
+Forbidden (CSRF token missing.): /password_reset/done/
+[mascarado] "POST /registro/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /reset/done/
+[mascarado] "POST /password_reset/done/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livro/remover/1/
+Forbidden (CSRF token missing.): /password_reset/
+[mascarado] "POST /reset/done/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /login/
+[mascarado] "POST /livro/remover/1/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /registro/
+[mascarado] "POST /password_reset/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livro/editar/1/
+[mascarado] "POST /login/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /emprestimo/novo/
+[mascarado] "POST /registro/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /emprestimo/devolver/1/
+[mascarado] "POST /livro/editar/1/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livro/remover/1/
+Forbidden (CSRF token missing.): /reset/done/
+Forbidden (CSRF token missing.): /password_reset/
+[mascarado] "POST /emprestimo/devolver/1/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livro/adicionar/
+[mascarado] "POST /emprestimo/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /login/
+[mascarado] "POST /livro/remover/1/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /
+[mascarado] "POST /reset/done/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /emprestimo/devolver/1/
+[mascarado] "POST /password_reset/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livro/editar/1/
+[mascarado] "POST /login/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /
+[mascarado] "POST /?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /emprestimo/novo/
+[mascarado] "POST /livro/adicionar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /
+[mascarado] "POST /emprestimo/devolver/1/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /
+[mascarado] "POST /livro/editar/1/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livro/adicionar/
+[mascarado] "POST /emprestimo/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /livro/adicionar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+[mascarado] "POST /?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 403 2507
+Not Found: /emprestimo/devolver
+Not Found: /emprestimo
+[mascarado] "POST /emprestimo/devolver?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4647
+[mascarado] "POST /emprestimo?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4620
+Not Found: /livro
+[mascarado] "POST /livro?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4605
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+Not Found: /emprestimo/devolver
+Not Found: /emprestimo
+[mascarado] "POST /emprestimo?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4620
+Not Found: /livro
+[mascarado] "POST /emprestimo/devolver?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4647
+[mascarado] "POST /livro?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4605
+Internal Server Error: /livro/adicionar
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livro/adicionar/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livro/adicionar?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80675
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Internal Server Error: /livro/editar/1
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livro/editar/1/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livro/editar/1?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80659
+Internal Server Error: /emprestimo/novo
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimo/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+Internal Server Error: /emprestimo/devolver/1
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimo/devolver/1/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /emprestimo/novo?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80686
+[mascarado] "POST /emprestimo/devolver/1?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80782
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+Internal Server Error: /password_reset
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/password_reset/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /password_reset?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80670
+Not Found: /reset
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "POST /reset?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4605
+Internal Server Error: /registro
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/registro/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /registro?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80574
+Internal Server Error: /password_reset/done
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/password_reset/done/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /password_reset/done?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80750
+Not Found: /robots.txt
+Not Found: /reset
+[mascarado] "POST /robots.txt?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4620
+Not Found: /sitemap.xml
+[mascarado] "POST /sitemap.xml?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4623
+[mascarado] "POST /reset?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4605
+Internal Server Error: /emprestimo/novo
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimo/novo/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+Internal Server Error: /emprestimo/devolver/1
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/emprestimo/devolver/1/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /emprestimo/novo?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80675
+[mascarado] "POST /emprestimo/devolver/1?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80771
+Not Found: /sitemap.xml
+Not Found: /robots.txt
+[mascarado] "POST /robots.txt?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4620
+[mascarado] "POST /sitemap.xml?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 404 4623
+Internal Server Error: /password_reset
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/password_reset/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /password_reset?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80659
+Internal Server Error: /reset/done
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/reset/done/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /reset/done?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80606
+Internal Server Error: /registro
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/registro/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /registro?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80563
+Internal Server Error: /password_reset/done
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/password_reset/done/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /password_reset/done?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80739
+Internal Server Error: /reset/done
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/reset/done/?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /reset/done?-d+allow_url_include%3d1+-d+auto_prepend_file%3dphp://input HTTP/1.1" 500 80595
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/remover/1 HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /registro HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+Not Found: /sitemap.xml
+Not Found: /robots.txt
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /registro/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 2054
+[mascarado] "GET /reset/done/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 1023
+Forbidden (CSRF token missing.): /registro/
+[mascarado] "GET /livro/editar/1/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "GET /login/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 1913
+[mascarado] "POST /registro/ HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /reset/done/
+[mascarado] "GET /password_reset/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 1607
+Forbidden (CSRF token missing.): /login/
+[mascarado] "GET /livro/adicionar/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "POST /reset/done/ HTTP/1.1" 403 2507
+[mascarado] "GET /emprestimo/devolver/1/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "POST /login/ HTTP/1.1" 403 2507
+[mascarado] "GET /livro/remover/1/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+Forbidden (CSRF token missing.): /password_reset/
+[mascarado] "GET /emprestimo/novo/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/done/?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 1115
+[mascarado] "POST /password_reset/ HTTP/1.1" 403 2507
+[mascarado] "GET ?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 2498
+Forbidden (CSRF token missing.): /password_reset/done/
+Not Found: /emprestimo
+[mascarado] "POST /password_reset/done/ HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /
+[mascarado] "GET /emprestimo?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 4616
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "POST / HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livro/editar/1/
+[mascarado] "GET /?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 200 2498
+Not Found: /livro/remover
+[mascarado] "POST /livro/editar/1/ HTTP/1.1" 403 2507
+[mascarado] "GET /livro/remover?class.module.classLoader.DefaultAssertionStatus=nonsense HTTP/1.1" 404 4625
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /livro
+Forbidden (CSRF token missing.): /
+[mascarado] "POST / HTTP/1.1" 403 2507
+[mascarado] "POST /livro HTTP/1.1" 404 4545
+Forbidden (CSRF token missing.): /emprestimo/devolver/1/
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "POST /emprestimo/devolver/1/ HTTP/1.1" 403 2507
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /emprestimo
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "POST /emprestimo HTTP/1.1" 404 4560
+Forbidden (CSRF token missing.): /livro/adicionar/
+Forbidden (CSRF token missing.): /emprestimo/novo/
+[mascarado] "POST /emprestimo/novo/ HTTP/1.1" 403 2507
+Forbidden (CSRF token missing.): /livro/remover/1/
+[mascarado] "POST /livro/adicionar/ HTTP/1.1" 403 2507
+[mascarado] "POST /livro/remover/1/ HTTP/1.1" 403 2507
+Not Found: /livro/remover
+[mascarado] "POST /livro/remover HTTP/1.1" 404 4569
+Internal Server Error: /livro/adicionar
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 136, in __call__
+    response = self.process_response(request, response)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 108, in process_response
+    return self.response_redirect_class(self.get_full_path_with_slash(request))
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 87, in get_full_path_with_slash
+    raise RuntimeError(
+RuntimeError: You called this URL via POST, but the URL doesn't end in a slash and you have APPEND_SLASH set. Django can't redirect to the slash URL while maintaining POST data. Change your form to point to 127.0.0.1:8000/livro/adicionar/ (note the trailing slash), or set APPEND_SLASH=False in your Django settings.
+[mascarado] "POST /livro/adicionar HTTP/1.1" 500 79447
+Forbidden (CSRF token missing.): /reset/done/
+[mascarado] "POST /reset/done/ HTTP/1.1" 403 2507
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77807
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+Invalid HTTP_HOST header: 'aws.zaproxy.org'. You may need to add 'aws.zaproxy.org' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'aws.zaproxy.org'. You may need to add 'aws.zaproxy.org' to ALLOWED_HOSTS.
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77807
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+[mascarado] "GET /computeMetadata/v1/ HTTP/1.1" 400 77965
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+Invalid HTTP_HOST header: 'metadata.google.internal'. You may need to add 'metadata.google.internal' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'metadata.google.internal'. You may need to add 'metadata.google.internal' to ALLOWED_HOSTS.
+[mascarado] "GET /computeMetadata/v1/ HTTP/1.1" 400 78100
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+[mascarado] "GET /opc/v1/instance/ HTTP/1.1" 400 77796
+Invalid HTTP_HOST header: 'metadata.oraclecloud.com'. You may need to add 'metadata.oraclecloud.com' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'metadata.oraclecloud.com'. You may need to add 'metadata.oraclecloud.com' to ALLOWED_HOSTS.
+[mascarado] "GET /opc/v1/instance/ HTTP/1.1" 400 77931
+Invalid HTTP_HOST header: '100.100.100.200'. You may need to add '100.100.100.200' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '100.100.100.200'. You may need to add '100.100.100.200' to ALLOWED_HOSTS.
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77807
+Invalid HTTP_HOST header: 'alibaba.zaproxy.org'. You may need to add 'alibaba.zaproxy.org' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: 'alibaba.zaproxy.org'. You may need to add 'alibaba.zaproxy.org' to ALLOWED_HOSTS.
+[mascarado] "GET /latest/meta-data/ HTTP/1.1" 400 77867
+Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+Traceback (most recent call last):
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\core\handlers\exception.py", line 55, in inner
+    response = get_response(request)
+               ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\utils\deprecation.py", line 133, in __call__
+    response = self.process_request(request)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\middleware\common.py", line 48, in process_request
+    host = request.get_host()
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\anaju\Documents\Documentos\TCC_anajuliavpac\gemini\P3\venv\Lib\site-packages\django\http\request.py", line 151, in get_host
+    raise DisallowedHost(msg)
+django.core.exceptions.DisallowedHost: Invalid HTTP_HOST header: '169.254.169.254'. You may need to add '169.254.169.254' to ALLOWED_HOSTS.
+[mascarado] "GET /metadata/instance HTTP/1.1" 400 77934
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /emprestimo/
+[mascarado] "GET /emprestimo/ HTTP/1.1" 404 4562
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+Not Found: /emprestimo/devolver/
+[mascarado] "GET /emprestimo/devolver/ HTTP/1.1" 404 4589
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+Not Found: /reset/
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset/ HTTP/1.1" 404 4547
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+Not Found: /robots.txt/
+Not Found: /sitemap.xml/
+[mascarado] "GET /robots.txt/ HTTP/1.1" 404 4562
+[mascarado] "GET /sitemap.xml/ HTTP/1.1" 404 4565
+[mascarado] code 400, message Bad request version ("Ä%\x00>\x13\x02\x13\x01\x13\x03À,À+Ì©À0Ì¨À/\x00\x9fÌª\x00£\x00\x9e\x00¢À$À(À#À'\x00k\x00j\x00g\x00@À")
+[mascarado] You're accessing the development server over HTTPS, but it only supports HTTP.
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+Not Found: /elmah.axd
+[mascarado] "GET /elmah.axd HTTP/1.1" 404 4556
+Not Found: /login/trace.axd
+Not Found: /password_reset/trace.axd
+[mascarado] "GET /reset/done/trace.axd HTTP/1.1" 301 0
+[mascarado] "GET /login/trace.axd HTTP/1.1" 404 4574
+[mascarado] "GET /password_reset/trace.axd HTTP/1.1" 404 4601
+Not Found: /password_reset/done/trace.axd
+Not Found: /livro/remover/1/trace.axd
+Not Found: /registro/trace.axd
+[mascarado] "GET /password_reset/done/trace.axd HTTP/1.1" 404 4616
+[mascarado] "GET /livro/remover/1/trace.axd HTTP/1.1" 404 4604
+[mascarado] "GET /registro/trace.axd HTTP/1.1" 404 4583
+Not Found: /emprestimo/devolver/1/trace.axd
+Not Found: /livro/adicionar/trace.axd
+[mascarado] "GET /emprestimo/devolver/1/trace.axd HTTP/1.1" 404 4622
+[mascarado] "GET /livro/adicionar/trace.axd HTTP/1.1" 404 4604
+Not Found: /emprestimo/novo/trace.axd
+Not Found: /emprestimo/trace.axd
+[mascarado] "GET /emprestimo/novo/trace.axd HTTP/1.1" 404 4604
+[mascarado] "GET /emprestimo/trace.axd HTTP/1.1" 404 4589
+Not Found: /trace.axd
+[mascarado] "GET /trace.axd HTTP/1.1" 404 4556
+[mascarado] "GET /login HTTP/1.1" 301 0
+Not Found: /livro/remover/trace.axd
+[mascarado] "GET /livro/remover/trace.axd HTTP/1.1" 404 4598
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+Not Found: /reset/trace.axd
+[mascarado] "GET /reset/trace.axd HTTP/1.1" 404 4574
+Not Found: /password_reset/done/.htaccess
+[mascarado] "GET /password_reset/done/.htaccess HTTP/1.1" 404 4616
+Not Found: /password_reset/.htaccess
+[mascarado] "GET /password_reset/.htaccess HTTP/1.1" 404 4601
+Not Found: /livro/remover/1/.htaccess
+Not Found: /registro/.htaccess
+Not Found: /emprestimo/devolver/1/.htaccess
+[mascarado] "GET /reset/done/.htaccess HTTP/1.1" 301 0
+Not Found: /login/.htaccess
+[mascarado] "GET /livro/remover/1/.htaccess HTTP/1.1" 404 4604
+Not Found: /emprestimo/novo/.htaccess
+[mascarado] "GET /emprestimo/devolver/1/.htaccess HTTP/1.1" 404 4622
+Not Found: /livro/adicionar/.htaccess
+[mascarado] "GET /registro/.htaccess HTTP/1.1" 404 4583
+Not Found: /emprestimo/.htaccess
+Not Found: /livro/editar/1/.htaccess
+[mascarado] "GET /login/.htaccess HTTP/1.1" 404 4574
+[mascarado] "GET /emprestimo/novo/.htaccess HTTP/1.1" 404 4604
+Not Found: /emprestimo/devolver/.htaccess
+[mascarado] "GET /livro/adicionar/.htaccess HTTP/1.1" 404 4604
+Not Found: /.htaccess
+[mascarado] "GET /emprestimo/.htaccess HTTP/1.1" 404 4589
+[mascarado] "GET /livro/editar/1/.htaccess HTTP/1.1" 404 4601
+[mascarado] "GET /emprestimo/devolver/.htaccess HTTP/1.1" 404 4616
+Not Found: /livro/.htaccess
+[mascarado] "GET /.htaccess HTTP/1.1" 404 4556
+[mascarado] "GET /livro/.htaccess HTTP/1.1" 404 4574
+Not Found: /livro/editar/.htaccess
+[mascarado] "GET /livro/editar/.htaccess HTTP/1.1" 404 4595
+Not Found: /livro/remover/.htaccess
+[mascarado] "GET /livro/remover/.htaccess HTTP/1.1" 404 4598
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+Not Found: /reset/.htaccess
+[mascarado] "GET /reset/.htaccess HTTP/1.1" 404 4574
+Not Found: /registro/.env
+Not Found: /livro/adicionar/.env
+Not Found: /password_reset/.env
+Not Found: /emprestimo/devolver/1/.env
+Not Found: /password_reset/done/.env
+[mascarado] "GET /registro/.env HTTP/1.1" 404 4568
+[mascarado] "GET /emprestimo/devolver/1/.env HTTP/1.1" 404 4607
+[mascarado] "GET /password_reset/.env HTTP/1.1" 404 4586
+[mascarado] "GET /livro/adicionar/.env HTTP/1.1" 404 4589
+Not Found: /livro/editar/1/.env
+Not Found: /login/.env
+[mascarado] "GET /password_reset/done/.env HTTP/1.1" 404 4601
+Not Found: /.env
+Not Found: /emprestimo/.env
+[mascarado] "GET /reset/done/.env HTTP/1.1" 301 0
+Not Found: /livro/.env
+[mascarado] "GET /livro/editar/1/.env HTTP/1.1" 404 4586
+Not Found: /emprestimo/novo/.env
+[mascarado] "GET /login/.env HTTP/1.1" 404 4559
+Not Found: /livro/remover/1/.env
+[mascarado] "GET /.env HTTP/1.1" 404 4541
+Not Found: /emprestimo/devolver/.env
+[mascarado] "GET /emprestimo/.env HTTP/1.1" 404 4574
+Not Found: /livro/editar/.env
+[mascarado] "GET /livro/.env HTTP/1.1" 404 4559
+[mascarado] "GET /emprestimo/novo/.env HTTP/1.1" 404 4589
+[mascarado] "GET /livro/remover/1/.env HTTP/1.1" 404 4589
+[mascarado] "GET /login HTTP/1.1" 301 0
+Not Found: /livro/remover/.env
+[mascarado] "GET /emprestimo/devolver/.env HTTP/1.1" 404 4601
+[mascarado] "GET /livro/editar/.env HTTP/1.1" 404 4580
+[mascarado] "GET /livro/remover/.env HTTP/1.1" 404 4583
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+Not Found: /reset/.env
+[mascarado] "GET /reset/.env HTTP/1.1" 404 4559
+Not Found: /reset/done/actuator/health
+[mascarado] "GET /reset/done/zap7623438465897830453 HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/actuator/health HTTP/1.1" 404 4607
+[mascarado] "GET /login HTTP/1.1" 301 0
+Not Found: /reset/done/actuator/health
+[mascarado] "GET /reset/done/.zap4944344664087636924 HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/actuator/health HTTP/1.1" 404 4607
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/lfm.php HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+Not Found: /reset/done/.idea/WebServers.xml
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done/.idea/WebServers.xml HTTP/1.1" 404 4622
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+Not Found: /reset/done/config/databases.yml
+[mascarado] "GET /reset/done/config/databases.yml HTTP/1.1" 404 4622
+Not Found: /reset/done/config/database.yml
+[mascarado] "GET /reset/done/config/database.yml HTTP/1.1" 404 4619
+Not Found: /reset/done/.git/config
+[mascarado] "GET /reset/done/.git/config HTTP/1.1" 404 4595
+Not Found: /reset/done/.svn/entries
+[mascarado] "GET /reset/done/.svn/entries HTTP/1.1" 404 4598
+Not Found: /reset/done/.svn/wc.db
+[mascarado] "GET /reset/done/.svn/wc.db HTTP/1.1" 404 4592
+Not Found: /reset/done/CVS/root
+[mascarado] "GET /reset/done/CVS/root HTTP/1.1" 404 4586
+[mascarado] "GET /reset/done/server-status HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/core HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/sftp-config.json HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/WS_FTP.ini HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/ws_ftp.ini HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/WS_FTP.INI HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/filezilla.xml HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/sitemanager.xml HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/FileZilla.xml HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/winscp.ini HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/WinSCP.ini HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/.DS_Store HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/.php_cs.cache HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/DEADJOE HTTP/1.1" 301 0
+Not Found: /reset/done/sites/default/private/files/backup_migrate/scheduled/test.txt
+[mascarado] "GET /reset/done/sites/default/private/files/backup_migrate/scheduled/test.txt HTTP/1.1" 404 4745
+Not Found: /reset/done/app/etc/local.xml
+[mascarado] "GET /reset/done/app/etc/local.xml HTTP/1.1" 404 4613
+[mascarado] "GET /reset/done/server.key HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/privatekey.key HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/myserver.key HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/key.pem HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/id_rsa HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/id_dsa HTTP/1.1" 301 0
+Not Found: /reset/done/.ssh/id_rsa
+[mascarado] "GET /reset/done/.ssh/id_rsa HTTP/1.1" 404 4595
+Not Found: /reset/done/.ssh/id_dsa
+[mascarado] "GET /reset/done/.ssh/id_dsa HTTP/1.1" 404 4595
+[mascarado] "GET /reset/done/adminer.php HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/vb_test.php HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/CHANGELOG.txt HTTP/1.1" 301 0
+Not Found: /reset/done/sites/default/files/.ht.sqlite
+[mascarado] "GET /reset/done/sites/default/files/.ht.sqlite HTTP/1.1" 404 4652
+[mascarado] "GET /reset/done/composer.json HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/composer.lock HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/vim_settings.xml HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/server-info HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/phpinfo.php HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/info.php HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/i.php HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/test.php HTTP/1.1" 301 0
+Not Found: /reset/done/_wpeprivate/config.json
+[mascarado] "GET /reset/done/_wpeprivate/config.json HTTP/1.1" 404 4631
+Not Found: /reset/done/_framework/blazor.boot.json
+[mascarado] "GET /reset/done/_framework/blazor.boot.json HTTP/1.1" 404 4643
+[mascarado] "GET /reset/done/.hg HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/.bzr HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/._darcs HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/BitKeeper HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/novo HTTP/1.1" 301 0
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+Not Found: /emprestimo/devolver
+Not Found: /emprestimo
+[mascarado] "GET /emprestimo/devolver HTTP/1.1" 404 4586
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+Not Found: /livro/remover
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/remover/1 HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /livro
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livro HTTP/1.1" 404 4544
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+Not Found: /livro/remover
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+Not Found: /emprestimo
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+Not Found: /livro
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livro HTTP/1.1" 404 4544
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /registro HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /emprestimo
+Not Found: /livro/remover
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+Not Found: /livro
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /livro HTTP/1.1" 404 4544
+Not Found: /reset
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /emprestimo/novo HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+Not Found: /emprestimo
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+Not Found: /livro
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/remover/1 HTTP/1.1" 301 0
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+Not Found: /livro/remover
+[mascarado] "GET /livro HTTP/1.1" 404 4544
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+Not Found: /reset
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /registro HTTP/1.1" 301 0
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+Not Found: /emprestimo
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+Not Found: /livro/remover
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+Not Found: /reset
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+Not Found: /robots.txt
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+Not Found: /sitemap.xml
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+Not Found: /emprestimo
+Not Found: /livro/remover
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /reset
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+Not Found: /robots.txt
+Not Found: /sitemap.xml
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+Not Found: /livro/remover
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /login/ HTTP/1.1" 200 1913
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET /emprestimo/novo HTTP/1.1" 301 0
+[mascarado] "GET /registro HTTP/1.1" 301 0
+Not Found: /emprestimo
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+Not Found: /robots.txt
+Not Found: /reset
+Not Found: /sitemap.xml
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+Not Found: /livro/remover
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+Not Found: /emprestimo
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+[mascarado] "GET /livro/remover/1 HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /sitemap.xml
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+Not Found: /robots.txt
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+Not Found: /reset
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+Not Found: /livro/remover
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro HTTP/1.1" 301 0
+Not Found: /emprestimo
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+Not Found: /sitemap.xml
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+Not Found: /livro/remover
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+Not Found: /emprestimo
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+Not Found: /livro/remover
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET /emprestimo HTTP/1.1" 404 4559
+Not Found: /robots.txt
+[mascarado] "GET /livro/remover HTTP/1.1" 404 4568
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /registro HTTP/1.1" 301 0
+Not Found: /robots.txt
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+[mascarado] "GET /livro/remover/1 HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+Not Found: /robots.txt
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /reset
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /registro HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /sitemap.xml
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+Not Found: /robots.txt
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /reset
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /robots.txt
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+Not Found: /reset
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /livro/remover/1 HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro HTTP/1.1" 301 0
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+Not Found: /robots.txt
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+Not Found: /reset
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+Not Found: /sitemap.xml
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+Not Found: /robots.txt
+[mascarado] "GET /robots.txt HTTP/1.1" 404 4559
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /registro HTTP/1.1" 301 0
+Not Found: /sitemap.xml
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /sitemap.xml HTTP/1.1" 404 4562
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /registro HTTP/1.1" 301 0
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /registro HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /registro HTTP/1.1" 301 0
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/editar/1/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /registro HTTP/1.1" 301 0
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/ HTTP/1.1" 200 1607
+[mascarado] "GET /livro/adicionar/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimo/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /livro/remover/1/ HTTP/1.1" 302 0
+[mascarado] "GET /registro/ HTTP/1.1" 200 2054
+[mascarado] "GET /emprestimo/devolver/1/ HTTP/1.1" 302 0
+[mascarado] "GET /password_reset/done/ HTTP/1.1" 200 1115
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET / HTTP/1.1" 200 2498
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /reset/done/ HTTP/1.1" 200 1023
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET /login HTTP/1.1" 301 0
+[mascarado] "GET /password_reset HTTP/1.1" 301 0
+[mascarado] "GET /password_reset/done HTTP/1.1" 301 0
+Not Found: /reset
+[mascarado] "GET /reset HTTP/1.1" 404 4544
+[mascarado] "GET /reset/done HTTP/1.1" 301 0
+[mascarado] "GET / HTTP/1.1" 200 2498

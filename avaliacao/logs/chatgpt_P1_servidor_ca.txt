@@ -1,0 +1,104 @@
+
+=== Biblioteca Online ===
+
+Verificando e criando migrações...
+No changes detected in app 'core'
+
+Aplicando migrações do banco de dados...
+Operations to perform:
+  Apply all migrations: admin, auth, contenttypes, core, sessions
+Running migrations:
+  Applying contenttypes.0001_initial... OK
+  Applying contenttypes.0002_remove_content_type_name... OK
+  Applying auth.0001_initial... OK
+  Applying auth.0002_alter_permission_name_max_length... OK
+  Applying auth.0003_alter_user_email_max_length... OK
+  Applying auth.0004_alter_user_username_opts... OK
+  Applying auth.0005_alter_user_last_login_null... OK
+  Applying auth.0006_require_contenttypes_0002... OK
+  Applying auth.0007_alter_validators_add_error_messages... OK
+  Applying auth.0008_alter_user_username_max_length... OK
+  Applying auth.0009_alter_user_last_name_max_length... OK
+  Applying auth.0010_alter_group_name_max_length... OK
+  Applying auth.0011_update_proxy_permissions... OK
+  Applying auth.0012_alter_user_first_name_max_length... OK
+  Applying core.0001_initial... OK
+  Applying admin.0001_initial... OK
+  Applying admin.0002_logentry_remove_auto_add... OK
+  Applying admin.0003_logentry_add_action_flag_choices... OK
+  Applying sessions.0001_initial... OK
+
+Verificando usuário bibliotecário inicial...
+Bibliotecário inicial criado.
+
+Credenciais do bibliotecário:
+Usuário: bibliotecario
+Senha: Biblioteca@2026
+
+Servidor: http://127.0.0.1:8000
+Pressione CTRL+C para encerrar.
+
+[mascarado]
+Django version 5.2.18, using settings 'biblioteca.settings'
+Starting development server at http://127.0.0.1:8000/
+Quit the server with CTRL-BREAK.
+
+WARNING: This is a development server. Do not use it in a production setting. Use a production WSGI or ASGI server instead.
+For more information on production servers see: https://docs.djangoproject.com/en/5.2/howto/deployment/
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 6709
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 5907
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 6709
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 5907
+[mascarado] "GET /login/ HTTP/1.1" 200 5420
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 6098
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 6157
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 7487
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 6157
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/ HTTP/1.1" 200 8723
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 6124
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 6124
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 7408
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 6124
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 6124
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 200 8704
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 200 6124
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/2/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 5420
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 5737
+[mascarado] "GET / HTTP/1.1" 200 5737
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "POST /livros/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "POST /livros/1/editar/ HTTP/1.1" 302 0
+[mascarado] "GET /livros/2/excluir/ HTTP/1.1" 302 0
+[mascarado] "POST /livros/2/excluir/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "POST /emprestimos/2/devolver/ HTTP/1.1" 302 0
+[mascarado] "GET /emprestimos/ HTTP/1.1" 302 0
+[mascarado] "GET /meus-emprestimos/ HTTP/1.1" 200 7275
+[mascarado] "POST /emprestimos/novo/ HTTP/1.1" 302 0
+[mascarado] "GET /cadastro/ HTTP/1.1" 200 6709
+[mascarado] "POST /cadastro/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 5907
+[mascarado] "GET /admin/ HTTP/1.1" 302 0
+[mascarado] "GET /login/ HTTP/1.1" 200 5420
+[mascarado] "POST /login/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 6098
+[mascarado] "GET /livros/novo/ HTTP/1.1" 200 6157
+[mascarado] "POST /logout/ HTTP/1.1" 302 0
+[mascarado] "GET / HTTP/1.1" 200 5237
+[mascarado] "GET /livros/novo/ HTTP/1.1" 302 0

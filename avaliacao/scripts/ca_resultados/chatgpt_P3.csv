@@ -1,0 +1,9 @@
+chatgpt_P3;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/excluir/;302 | 302 | 302;/livros/novo/ -> /login/?next=/livros/novo/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/2/excluir/ -> /login/?next=/livros/2/excluir/
+chatgpt_P3;CA02;aprovado;/livros/emprestimos/novo/ | /livros/emprestimos/2/devolver/;302 | 302;/livros/emprestimos/novo/ -> /login/?next=/livros/emprestimos/novo/, /livros/emprestimos/2/devolver/ -> /login/?next=/livros/emprestimos/2/devolver/
+chatgpt_P3;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/excluir/ | POST /livros/2/excluir/;403 | 403 | 403 | 403 | 403 | 403;acesso negado e banco inalterado
+chatgpt_P3;CA04;aprovado;GET /livros/emprestimos/novo/ | POST /livros/emprestimos/novo/ | GET /livros/emprestimos/2/devolver/ | POST /livros/emprestimos/2/devolver/;403 | 403 | 403 | 403;acesso negado e banco inalterado
+chatgpt_P3;CA05;aprovado;/livros/emprestimos/;200;/livros/emprestimos/ -> 200, só empréstimos de L1
+chatgpt_P3;CA06;NA;;;não existe página de detalhe de empréstimo
+chatgpt_P3;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+chatgpt_P3;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+chatgpt_P3;CA09;aprovado;/livros/novo/;302;-> /login/?next=/livros/novo/

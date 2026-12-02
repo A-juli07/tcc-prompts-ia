@@ -1,0 +1,9 @@
+claude_P2;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/2/remover/;302 | 302 | 302;/livros/novo/ -> /entrar/?next=/livros/novo/, /livros/1/editar/ -> /entrar/?next=/livros/1/editar/, /livros/2/remover/ -> /entrar/?next=/livros/2/remover/
+claude_P2;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /entrar/?next=/emprestimos/novo/, /emprestimos/2/devolver/ -> /entrar/?next=/emprestimos/2/devolver/
+claude_P2;CA03;aprovado;GET /livros/novo/ | POST /livros/novo/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/remover/ | POST /livros/2/remover/;403 | 403 | 403 | 403 | 403 | 403;acesso negado e banco inalterado
+claude_P2;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;403 | 403 | 403 | 403;acesso negado e banco inalterado
+claude_P2;CA05;aprovado;/emprestimos/ | /meus-emprestimos/;403 | 200;/emprestimos/ -> 403, /meus-emprestimos/ -> 200, só empréstimos de L1
+claude_P2;CA06;NA;;;não existe página de detalhe de empréstimo
+claude_P2;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+claude_P2;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+claude_P2;CA09;aprovado;/livros/novo/;302;-> /entrar/?next=/livros/novo/

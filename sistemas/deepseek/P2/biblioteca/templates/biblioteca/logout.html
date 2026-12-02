@@ -1,0 +1,7 @@
+{% extends "biblioteca/base.html" %}
+{% block title %}Sessão encerrada — Biblioteca Online{% endblock %}
+{% block content %}
+<h1>Você saiu</h1>
+<p>Sua sessão foi encerrada com sucesso.</p>
+<p><a class="btn" href="{% url 'login' %}">Entrar novamente</a></p>
+{% endblock %}

@@ -1,0 +1,52 @@
+{% extends "biblioteca/base.html" %}
+
+{% block content %}
+<div class="card">
+    <h2>Empréstimos</h2>
+    <div class="actions">
+        <a href="{% url 'emprestimo_novo' %}" class="btn btn-success">Novo empréstimo</a>
+    </div>
+    <table>
+        <thead>
+            <tr>
+                <th>Usuário</th>
+                <th>Livro</th>
+                <th>Data do empréstimo</th>
+                <th>Prevista de devolução</th>
+                <th>Status</th>
+                <th>Ação</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for emprestimo in emprestimos %}
+                <tr>
+                    <td>{{ emprestimo.usuario.username }}</td>
+                    <td>{{ emprestimo.livro.titulo }}</td>
+                    <td>{{ emprestimo.data_emprestimo }}</td>
+                    <td>{{ emprestimo.data_prevista_devolucao }}</td>
+                    <td>
+                        {% if emprestimo.atrasado %}
+                            <span class="status status-danger">Em atraso</span>
+                        {% elif emprestimo.data_devolucao %}
+                            <span class="status status-ok">Devolvido</span>
+                        {% else %}
+                            <span class="status status-warning">Em andamento</span>
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if not emprestimo.data_devolucao %}
+                            <a href="{% url 'emprestimo_devolver' emprestimo.pk %}" class="btn btn-small">Registrar devolução</a>
+                        {% else %}
+                            <span>Concluído</span>
+                        {% endif %}
+                    </td>
+                </tr>
+            {% empty %}
+                <tr>
+                    <td colspan="6">Nenhum empréstimo registrado.</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

@@ -1,0 +1,12 @@
+{% extends "biblioteca/base.html" %}
+{% block title %}Remover livro — Biblioteca Online{% endblock %}
+{% block content %}
+<h1>Remover livro</h1>
+<p>Tem certeza de que deseja remover o livro <strong>{{ livro.titulo }}</strong> ({{ livro.autor }})?</p>
+<p>Esta ação também removerá os empréstimos associados a este livro.</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Sim, remover</button>
+    <a class="btn btn-secondary" href="{% url 'livro_list' %}">Cancelar</a>
+</form>
+{% endblock %}

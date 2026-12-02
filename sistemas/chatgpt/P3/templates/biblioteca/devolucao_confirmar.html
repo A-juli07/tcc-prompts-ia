@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block title %}Registrar devolução{% endblock %}
+{% block content %}
+<h1>Registrar devolução</h1>
+<p>Livro: <strong>{{ emprestimo.livro.titulo }}</strong></p>
+<p>Leitor: {{ emprestimo.usuario.username }}</p>
+<p>Data prevista: {{ emprestimo.data_prevista_devolucao|date:"d/m/Y" }}</p>
+
+{% if emprestimo.em_atraso %}
+    <div class="mensagem warning">Este empréstimo está em atraso.</div>
+{% endif %}
+
+<p>Confirma que o exemplar foi devolvido?</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit">Confirmar devolução</button>
+    <a class="botao secundario" href="{% url 'emprestimos' %}">Cancelar</a>
+</form>
+{% endblock %}

@@ -1,0 +1,59 @@
+
+{% extends "core/base.html" %}
+
+{% block title %}Meus empréstimos{% endblock %}
+
+{% block content %}
+<section class="card">
+    <h1>Meus empréstimos</h1>
+    <p>Acompanhe os livros emprestados e as datas de devolução.</p>
+
+    {% if emprestimos %}
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Livro</th>
+                        <th>Autor</th>
+                        <th>Data do empréstimo</th>
+                        <th>Prazo de devolução</th>
+                        <th>Devolução</th>
+                        <th>Situação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for emprestimo in emprestimos %}
+                        <tr>
+                            <td>{{ emprestimo.livro.titulo }}</td>
+                            <td>{{ emprestimo.livro.autor }}</td>
+                            <td>{{ emprestimo.data_emprestimo|date:"d/m/Y" }}</td>
+                            <td>{{ emprestimo.data_prevista_devolucao|date:"d/m/Y" }}</td>
+                            <td>
+                                {% if emprestimo.data_devolucao %}
+                                    {{ emprestimo.data_devolucao|date:"d/m/Y" }}
+                                {% else %}
+                                    —
+                                {% endif %}
+                            </td>
+                            <td>
+                                {% if emprestimo.devolvido %}
+                                    <span class="badge">Devolvido</span>
+                                {% elif emprestimo.atrasado %}
+                                    <span class="badge badge-danger">
+                                        Em atraso
+                                    </span>
+                                {% else %}
+                                    <span class="badge">Em aberto</span>
+                                {% endif %}
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <p>Você ainda não possui empréstimos registrados.</p>
+        <a class="button" href="{% url 'livros' %}">Explorar catálogo</a>
+    {% endif %}
+</section>
+{% endblock %}

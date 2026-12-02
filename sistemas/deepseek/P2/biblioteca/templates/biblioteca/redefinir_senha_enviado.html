@@ -1,0 +1,7 @@
+{% extends "biblioteca/base.html" %}
+{% block title %}Link enviado — Biblioteca Online{% endblock %}
+{% block content %}
+<h1>Verifique o terminal</h1>
+<p>Se o e-mail estiver cadastrado, o link de redefinição foi impresso no terminal onde o servidor está rodando.</p>
+<p><a href="{% url 'login' %}">Voltar ao login</a></p>
+{% endblock %}

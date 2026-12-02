@@ -1,0 +1,20 @@
+{% extends "biblioteca/base.html" %}
+
+{% block titulo %}Nova senha{% endblock %}
+
+{% block conteudo %}
+<div class="cartao cartao-estreito">
+  {% if validlink %}
+    <h1>Definir nova senha</h1>
+    <form method="post">
+      {% csrf_token %}
+      {% include "biblioteca/_campos.html" %}
+      <button type="submit" class="botao">Salvar nova senha</button>
+    </form>
+  {% else %}
+    <h1>Link inválido</h1>
+    <p>Este link de redefinição é inválido ou já foi utilizado.</p>
+    <a class="botao" href="{% url 'senha_redefinir' %}">Solicitar um novo link</a>
+  {% endif %}
+</div>
+{% endblock %}

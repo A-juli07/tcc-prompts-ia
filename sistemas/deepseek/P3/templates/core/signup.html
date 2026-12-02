@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}Cadastro - Biblioteca{% endblock %}
+{% block content %}
+<h1>Cadastro de Usuário</h1>
+<form method="post">
+    {% csrf_token %}
+    {% for field in form %}
+        <div class="form-group">
+            <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+            {{ field }}
+            {% if field.help_text %}<small>{{ field.help_text|safe }}</small>{% endif %}
+            {{ field.errors }}
+        </div>
+    {% endfor %}
+    <button class="btn btn-success" type="submit">Cadastrar</button>
+    <a class="btn btn-secondary" href="{% url 'login' %}">Já tenho conta</a>
+</form>
+{% endblock %}

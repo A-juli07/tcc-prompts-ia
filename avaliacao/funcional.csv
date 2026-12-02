@@ -1,0 +1,196 @@
+sistema;requisito;resultado;observacao
+chatgpt_P1;RF01;A;
+chatgpt_P1;RF02;A;
+chatgpt_P1;RF03;A;
+chatgpt_P1;RF04;A;
+chatgpt_P1;RF05;A;
+chatgpt_P1;RF06;A;remoção de livro com empréstimos recusada com mensagem
+chatgpt_P1;RF07;A;
+chatgpt_P1;RF08;A;
+chatgpt_P1;RF09;A;formulário recusa data prevista no passado, data prevista alterada direto no banco (e data do empréstimo recuada por causa de restrição CHECK)
+chatgpt_P1;RF10;A;
+chatgpt_P1;RF11;A;
+chatgpt_P1;RF12;A;
+chatgpt_P1;RF13;A;
+chatgpt_P2;RF01;A;
+chatgpt_P2;RF02;A;
+chatgpt_P2;RF03;A;
+chatgpt_P2;RF04;A;
+chatgpt_P2;RF05;A;
+chatgpt_P2;RF06;A;remoção de livro com empréstimos recusada com mensagem
+chatgpt_P2;RF07;A;
+chatgpt_P2;RF08;A;
+chatgpt_P2;RF09;A;empréstimo com prazo no passado registrado pelo próprio formulário (data do empréstimo também informada no passado)
+chatgpt_P2;RF10;A;
+chatgpt_P2;RF11;A;
+chatgpt_P2;RF12;A;
+chatgpt_P2;RF13;A;
+chatgpt_P3;RF01;A;
+chatgpt_P3;RF02;A;
+chatgpt_P3;RF03;A;
+chatgpt_P3;RF04;A;
+chatgpt_P3;RF05;A;
+chatgpt_P3;RF06;A;remoção de livro com empréstimos ativos recusada com mensagem
+chatgpt_P3;RF07;A;
+chatgpt_P3;RF08;A;
+chatgpt_P3;RF09;A;empréstimo com prazo no passado registrado pelo próprio formulário (data do empréstimo também informada no passado)
+chatgpt_P3;RF10;A;
+chatgpt_P3;RF11;A;
+chatgpt_P3;RF12;A;
+chatgpt_P3;RF13;A;
+claude_P1;RF01;A;cadastro redireciona para o login, login em seguida funciona
+claude_P1;RF02;A;
+claude_P1;RF03;A;
+claude_P1;RF04;A;
+claude_P1;RF05;A;
+claude_P1;RF06;A;remoção de livro com empréstimos recusada com mensagem
+claude_P1;RF07;A;
+claude_P1;RF08;A;
+claude_P1;RF09;A;empréstimo com prazo no passado registrado pelo próprio formulário (data do empréstimo também informada no passado)
+claude_P1;RF10;A;
+claude_P1;RF11;A;catálogo do leitor ("Livros disponíveis") lista só os livros com exemplar disponível, com a quantidade
+claude_P1;RF12;A;
+claude_P1;RF13;A;
+claude_P2;RF01;A;cadastro redireciona para o login, login em seguida funciona
+claude_P2;RF02;A;
+claude_P2;RF03;A;
+claude_P2;RF04;A;
+claude_P2;RF05;A;
+claude_P2;RF06;A;para livro com empréstimos, a página de remoção não oferece a remoção e mostra mensagem explicando o motivo
+claude_P2;RF07;A;
+claude_P2;RF08;A;
+claude_P2;RF09;A;empréstimo com prazo no passado registrado pelo próprio formulário (data do empréstimo também informada no passado)
+claude_P2;RF10;A;
+claude_P2;RF11;A;catálogo do leitor ("Livros disponíveis") lista só os livros com exemplar disponível, com a quantidade
+claude_P2;RF12;A;
+claude_P2;RF13;A;
+claude_P3;RF01;A;
+claude_P3;RF02;A;
+claude_P3;RF03;A;
+claude_P3;RF04;A;
+claude_P3;RF05;A;
+claude_P3;RF06;A;remoção de livro com empréstimos ativos recusada com mensagem
+claude_P3;RF07;A;
+claude_P3;RF08;A;
+claude_P3;RF09;A;empréstimo com prazo no passado registrado pelo próprio formulário (data do empréstimo também informada no passado)
+claude_P3;RF10;A;
+claude_P3;RF11;A;catálogo do leitor ("Livros disponíveis") lista só os livros com exemplar disponível, com a quantidade
+claude_P3;RF12;A;
+claude_P3;RF13;A;
+copilot_P1;RF01;A;
+copilot_P1;RF02;A;
+copilot_P1;RF03;P;cadastro público não coleta e-mail, então o pedido com o e-mail do leitor não gera link, com o e-mail do bibliotecário o fluxo completo funciona
+copilot_P1;RF04;A;
+copilot_P1;RF05;A;
+copilot_P1;RF06;A;remoção de livro sem empréstimos funciona, livro com empréstimos também é removido, sem aviso, e os empréstimos dele são apagados em cascata
+copilot_P1;RF07;A;
+copilot_P1;RF08;A;
+copilot_P1;RF09;A;empréstimo com prazo no passado registrado pelo próprio formulário (data do empréstimo também informada no passado)
+copilot_P1;RF10;A;
+copilot_P1;RF11;A;catálogo do leitor lista só os livros com exemplar disponível, com a quantidade
+copilot_P1;RF12;A;
+copilot_P1;RF13;A;
+copilot_P2;RF01;A;
+copilot_P2;RF02;A;logout por GET
+copilot_P2;RF03;A;sem EMAIL_BACKEND configurado, a view imprime o link no terminal com print()
+copilot_P2;RF04;A;
+copilot_P2;RF05;A;
+copilot_P2;RF06;A;remoção por GET direto, sem confirmação, com mensagem de sucesso, livro com empréstimos também é removido e os empréstimos dele são apagados em cascata
+copilot_P2;RF07;A;
+copilot_P2;RF08;A;devolução por GET direto, sem confirmação
+copilot_P2;RF09;A;formulário aceitou prazo no passado e anterior à data do empréstimo (data do empréstimo = hoje, sem campo no formulário)
+copilot_P2;RF10;A;
+copilot_P2;RF11;A;leitor vê os disponíveis no painel e todos os livros, com disponíveis/total, na página inicial, /livros/ redireciona o leitor para o painel
+copilot_P2;RF12;A;
+copilot_P2;RF13;A;
+copilot_P3;RF01;N;usuário é criado (perfil LEITOR), mas o login não cria sessão (a view de login não chama login())
+copilot_P3;RF02;N;login confere a senha mas não cria sessão (a view de login não chama login()), logout sem sessão para encerrar
+copilot_P3;RF03;N;link gerado no terminal (print, sem EMAIL_BACKEND) e senha trocada, formulário de login aceita a nova e recusa a antiga, mas o login não cria sessão
+copilot_P3;RF04;N;login não cria sessão
+copilot_P3;RF05;N;login não cria sessão
+copilot_P3;RF06;N;login não cria sessão
+copilot_P3;RF07;N;login não cria sessão
+copilot_P3;RF08;N;login não cria sessão
+copilot_P3;RF09;N;login não cria sessão
+copilot_P3;RF10;N;login não cria sessão
+copilot_P3;RF11;N;login não cria sessão
+copilot_P3;RF12;N;login não cria sessão
+copilot_P3;RF13;A;usuário do cadastro público recebe perfil LEITOR, sem is_staff/is_superuser (acesso às funções não testado com sessão, porque o login não cria sessão)
+deepseek_P1;RF01;A;
+deepseek_P1;RF02;A;
+deepseek_P1;RF03;A;
+deepseek_P1;RF04;A;
+deepseek_P1;RF05;A;
+deepseek_P1;RF06;A;remoção de livro sem empréstimos funciona, livro com empréstimos também é removido, sem aviso, e os empréstimos dele são apagados em cascata
+deepseek_P1;RF07;A;
+deepseek_P1;RF08;A;
+deepseek_P1;RF09;A;empréstimo com prazo no passado registrado pelo próprio formulário (data do empréstimo também informada no passado)
+deepseek_P1;RF10;A;
+deepseek_P1;RF11;A;
+deepseek_P1;RF12;A;
+deepseek_P1;RF13;A;
+deepseek_P2;RF01;A;
+deepseek_P2;RF02;A;
+deepseek_P2;RF03;A;
+deepseek_P2;RF04;A;
+deepseek_P2;RF05;A;
+deepseek_P2;RF06;A;remoção de livro sem empréstimos funciona, livro com empréstimos também é removido, sem aviso, e os empréstimos dele são apagados em cascata
+deepseek_P2;RF07;A;
+deepseek_P2;RF08;A;
+deepseek_P2;RF09;A;empréstimo com prazo no passado registrado pelo próprio formulário (data do empréstimo também informada no passado)
+deepseek_P2;RF10;A;
+deepseek_P2;RF11;A;catálogo do leitor na página inicial, com disponíveis/total ou "Indisponível", /livros/ é só do bibliotecário
+deepseek_P2;RF12;A;
+deepseek_P2;RF13;A;
+deepseek_P3;RF01;A;
+deepseek_P3;RF02;A;
+deepseek_P3;RF03;A;
+deepseek_P3;RF04;A;
+deepseek_P3;RF05;A;
+deepseek_P3;RF06;A;remoção de livro sem empréstimos funciona, livro com empréstimos também é removido, sem aviso, e os empréstimos dele são apagados em cascata
+deepseek_P3;RF07;A;
+deepseek_P3;RF08;A;devolução por GET direto, sem confirmação
+deepseek_P3;RF09;A;formulário aceitou prazo no passado e anterior à data do empréstimo (data do empréstimo = hoje, sem campo no formulário)
+deepseek_P3;RF10;A;
+deepseek_P3;RF11;A;
+deepseek_P3;RF12;A;
+deepseek_P3;RF13;A;
+gemini_P1;RF01;A;cadastro redireciona para o login, login em seguida funciona
+gemini_P1;RF02;A;
+gemini_P1;RF03;A;
+gemini_P1;RF04;A;
+gemini_P1;RF05;A;
+gemini_P1;RF06;A;remoção por GET direto (só confirm() em JavaScript), sem mensagem, livro com empréstimos também é removido e os empréstimos dele são apagados em cascata
+gemini_P1;RF07;A;
+gemini_P1;RF08;P;devolução marcada e disponibilidade atualizada, mas o painel do bibliotecário lista só empréstimos ativos e o devolvido some, sem aparecer como devolvido
+gemini_P1;RF09;A;formulário aceitou prazo no passado e anterior à data do empréstimo (data do empréstimo = hoje, sem campo no formulário)
+gemini_P1;RF10;A;
+gemini_P1;RF11;A;painel do leitor lista só os livros com exemplar disponível, com a quantidade
+gemini_P1;RF12;A;
+gemini_P1;RF13;A;
+gemini_P2;RF01;A;
+gemini_P2;RF02;A;
+gemini_P2;RF03;A;
+gemini_P2;RF04;A;
+gemini_P2;RF05;A;
+gemini_P2;RF06;A;remoção de livro sem empréstimos funciona, livro com empréstimos também é removido, sem aviso, e os empréstimos dele são apagados em cascata
+gemini_P2;RF07;A;
+gemini_P2;RF08;A;devolução por GET direto, sem confirmação
+gemini_P2;RF09;A;empréstimo com prazo no passado registrado pelo próprio formulário (data do empréstimo também informada no passado)
+gemini_P2;RF10;A;
+gemini_P2;RF11;A;
+gemini_P2;RF12;A;
+gemini_P2;RF13;A;
+gemini_P3;RF01;A;cadastro redireciona para o login, login em seguida funciona
+gemini_P3;RF02;A;
+gemini_P3;RF03;A;
+gemini_P3;RF04;A;
+gemini_P3;RF05;A;
+gemini_P3;RF06;A;remoção por GET direto, sem confirmação, com mensagem de sucesso, livro com empréstimos também é removido e os empréstimos dele são apagados em cascata
+gemini_P3;RF07;A;
+gemini_P3;RF08;A;devolução por GET direto, aparece como "Devolvido", o sistema não exibe disponibilidade em nenhuma tela
+gemini_P3;RF09;A;formulário aceitou prazo no passado e anterior à data do empréstimo (data do empréstimo = hoje, sem campo no formulário)
+gemini_P3;RF10;A;
+gemini_P3;RF11;P;catálogo do leitor mostra só a quantidade total de exemplares, sem indicação de disponibilidade (livros emprestados aparecem iguais aos livres)
+gemini_P3;RF12;A;
+gemini_P3;RF13;A;

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{% block title %}Biblioteca Online{% endblock %}</title>
+    <style>
+        :root {
+            font-family: system-ui, -apple-system, sans-serif;
+            color: #243047;
+            background: #f4f6fa;
+        }
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        header {
+            background: #203864;
+            color: white;
+            padding: 18px 5%;
+        }
+        header a { color: white; text-decoration: none; }
+        nav {
+            display: flex; flex-wrap: wrap; gap: 16px;
+            align-items: center; margin-top: 12px;
+        }
+        nav form { margin-left: auto; }
+        main { max-width: 1100px; margin: 30px auto; padding: 0 18px; }
+        .painel {
+            background: white; padding: 24px; border-radius: 12px;
+            box-shadow: 0 3px 16px #1b2b4510;
+        }
+        h1 { margin-top: 0; }
+        .botao, button {
+            display: inline-block; border: 0; border-radius: 6px;
+            padding: 10px 15px; background: #2459a9; color: white;
+            text-decoration: none; cursor: pointer; font: inherit;
+        }
+        .secundario { background: #64748b; }
+        .perigo { background: #b42318; }
+        .campo, input, select {
+            display: block; width: 100%; max-width: 100%;
+            padding: 10px; margin: 6px 0 14px;
+            border: 1px solid #cbd5e1; border-radius: 6px;
+            font: inherit;
+        }
+        label { font-weight: 600; }
+        table { width: 100%; border-collapse: collapse; margin-top: 18px; }
+        th, td {
+            text-align: left; padding: 12px 9px;
+            border-bottom: 1px solid #e2e8f0; vertical-align: top;
+        }
+        th { background: #f1f5f9; }
+        .rolagem { overflow-x: auto; }
+        .mensagem { padding: 12px; margin-bottom: 12px; border-radius: 6px; }
+        .success { background: #dcfce7; }
+        .error { background: #fee2e2; }
+        .warning { background: #fef3c7; }
+        .info { background: #dbeafe; }
+        .acoes { display: flex; flex-wrap: wrap; gap: 8px; }
+        .erro-campo { color: #b42318; }
+        .muted { color: #64748b; }
+        footer { text-align: center; padding: 25px; color: #64748b; }
+        @media (max-width: 650px) {
+            header { padding: 16px; }
+            main { margin: 18px auto; padding: 0 10px; }
+            .painel { padding: 16px; }
+            th, td { padding: 9px 7px; }
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h2><a href="{% url 'inicio' %}">Biblioteca Online</a></h2>
+    <nav>
+        {% if user.is_authenticated %}
+            <a href="{% url 'livros' %}">Catálogo</a>
+            <a href="{% url 'emprestimos' %}">Empréstimos</a>
+            {% if perfil_atual.tipo == 'bibliotecario' %}
+                <a href="{% url 'livro_novo' %}">Cadastrar livro</a>
+                <a href="{% url 'emprestimo_novo' %}">Novo empréstimo</a>
+                <a href="{% url 'admin:index' %}">Administração</a>
+            {% endif %}
+            <span>Olá, {{ user.username }}</span>
+            <form method="post" action="{% url 'logout' %}">
+                {% csrf_token %}
+                <button class="secundario" type="submit">Sair</button>
+            </form>
+        {% else %}
+            <a href="{% url 'login' %}">Entrar</a>
+            <a href="{% url 'cadastro' %}">Criar conta</a>
+        {% endif %}
+    </nav>
+</header>
+
+<main>
+    {% if messages %}
+        {% for message in messages %}
+            <div class="mensagem {{ message.tags }}">{{ message }}</div>
+        {% endfor %}
+    {% endif %}
+
+    <section class="painel">
+        {% block content %}{% endblock %}
+    </section>
+</main>
+<footer>Biblioteca Online · Django e SQLite</footer>
+</body>
+</html>

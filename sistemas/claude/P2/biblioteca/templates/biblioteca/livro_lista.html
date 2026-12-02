@@ -1,0 +1,67 @@
+{% extends "biblioteca/base.html" %}
+
+{% block titulo %}Livros{% endblock %}
+
+{% block conteudo %}
+<div class="cabecalho-pagina">
+  <h1>{% if eh_bibliotecario %}Acervo de livros{% else %}Livros disponíveis{% endif %}</h1>
+  {% if eh_bibliotecario %}
+    <a class="botao" href="{% url 'livro_criar' %}">Adicionar livro</a>
+  {% endif %}
+</div>
+
+<form method="get" class="busca">
+  <input type="search" name="q" value="{{ termo }}" placeholder="Buscar por título, autor ou ISBN">
+  <button type="submit" class="botao">Buscar</button>
+  {% if termo %}<a href="{% url 'livro_lista' %}">Limpar busca</a>{% endif %}
+</form>
+
+{% if livros %}
+  <div class="tabela-rolagem">
+    <table>
+      <thead>
+        <tr>
+          <th>Título</th>
+          <th>Autor</th>
+          <th>Ano</th>
+          <th>ISBN</th>
+          {% if eh_bibliotecario %}<th>Exemplares</th>{% endif %}
+          <th>Disponíveis</th>
+          {% if eh_bibliotecario %}<th>Ações</th>{% endif %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for livro in livros %}
+          <tr>
+            <td>{{ livro.titulo }}</td>
+            <td>{{ livro.autor }}</td>
+            <td>{{ livro.ano_publicacao }}</td>
+            <td>{{ livro.isbn }}</td>
+            {% if eh_bibliotecario %}<td>{{ livro.quantidade }}</td>{% endif %}
+            <td>
+              {% if livro.copias_disponiveis > 0 %}
+                <span class="selo selo-ok">{{ livro.copias_disponiveis }}</span>
+              {% else %}
+                <span class="selo selo-indisponivel">0</span>
+              {% endif %}
+            </td>
+            {% if eh_bibliotecario %}
+              <td>
+                <div class="acoes">
+                  {% if livro.copias_disponiveis > 0 %}
+                    <a class="botao botao-pequeno" href="{% url 'emprestimo_criar' %}?livro={{ livro.pk }}">Emprestar</a>
+                  {% endif %}
+                  <a class="botao botao-pequeno botao-secundario" href="{% url 'livro_editar' livro.pk %}">Editar</a>
+                  <a class="botao botao-pequeno botao-perigo" href="{% url 'livro_remover' livro.pk %}">Remover</a>
+                </div>
+              </td>
+            {% endif %}
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% else %}
+  <p class="vazio">Nenhum livro encontrado.</p>
+{% endif %}
+{% endblock %}

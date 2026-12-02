@@ -1,0 +1,80 @@
+
+{% extends "core/base.html" %}
+
+{% block title %}Gerenciamento de empréstimos{% endblock %}
+
+{% block content %}
+<section class="card">
+    <h1>Gerenciamento de empréstimos</h1>
+    <div class="actions">
+        <a class="button" href="{% url 'emprestimo_criar' %}">
+            Registrar empréstimo
+        </a>
+        <a class="button" href="{% url 'emprestimos' %}">Todos</a>
+        <a class="button" href="?filtro=abertos">Em aberto</a>
+        <a class="button" href="?filtro=atrasados">Em atraso</a>
+        <a class="button" href="?filtro=devolvidos">Devolvidos</a>
+    </div>
+</section>
+
+<section class="card">
+    {% if emprestimos %}
+        <div class="table-wrap">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Livro</th>
+                        <th>Leitor</th>
+                        <th>Empréstimo</th>
+                        <th>Prazo</th>
+                        <th>Devolução</th>
+                        <th>Situação</th>
+                        <th>Ação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for emprestimo in emprestimos %}
+                        <tr>
+                            <td>{{ emprestimo.livro.titulo }}</td>
+                            <td>{{ emprestimo.usuario.username }}</td>
+                            <td>{{ emprestimo.data_emprestimo|date:"d/m/Y" }}</td>
+                            <td>{{ emprestimo.data_prevista_devolucao|date:"d/m/Y" }}</td>
+                            <td>
+                                {% if emprestimo.data_devolucao %}
+                                    {{ emprestimo.data_devolucao|date:"d/m/Y" }}
+                                {% else %}
+                                    —
+                                {% endif %}
+                            </td>
+                            <td>
+                                {% if emprestimo.devolvido %}
+                                    <span class="badge">Devolvido</span>
+                                {% elif emprestimo.atrasado %}
+                                    <span class="badge badge-danger">Em atraso</span>
+                                {% else %}
+                                    <span class="badge">Em aberto</span>
+                                {% endif %}
+                            </td>
+                            <td>
+                                {% if not emprestimo.devolvido %}
+                                    <form method="post"
+                                          action="{% url 'emprestimo_devolver' emprestimo.pk %}">
+                                        {% csrf_token %}
+                                        <button type="submit">
+                                            Registrar devolução
+                                        </button>
+                                    </form>
+                                {% else %}
+                                    —
+                                {% endif %}
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <p>Nenhum empréstimo encontrado para este filtro.</p>
+    {% endif %}
+</section>
+{% endblock %}

@@ -1,0 +1,82 @@
+{% extends "biblioteca/base.html" %}
+
+{% block title %}Catálogo de livros{% endblock %}
+
+{% block content %}
+<div class="card">
+    <h1>Catálogo de livros</h1>
+    <p>Pesquise por título, autor ou ISBN.</p>
+
+    <form class="search" method="get">
+        <input
+            type="search"
+            name="q"
+            value="{{ consulta }}"
+            placeholder="Digite o título, autor ou ISBN"
+            aria-label="Pesquisar livros"
+        >
+        <button class="btn" type="submit">Pesquisar</button>
+        {% if consulta %}
+            <a class="btn btn-secondary" href="{% url 'livros' %}">Limpar</a>
+        {% endif %}
+    </form>
+
+    {% if perfil.tipo == "bibliotecario" %}
+        <p><a class="btn" href="{% url 'livro_criar' %}">+ Adicionar livro</a></p>
+    {% endif %}
+
+    <div class="table-wrap">
+        <table>
+            <thead>
+                <tr>
+                    <th>Título</th>
+                    <th>Autor</th>
+                    <th>Ano</th>
+                    <th>ISBN</th>
+                    <th>Disponíveis</th>
+                    {% if perfil.tipo == "bibliotecario" %}
+                        <th>Ações</th>
+                    {% endif %}
+                </tr>
+            </thead>
+            <tbody>
+                {% for livro in livros %}
+                    <tr>
+                        <td>{{ livro.titulo }}</td>
+                        <td>{{ livro.autor }}</td>
+                        <td>{{ livro.ano_publicacao }}</td>
+                        <td>{{ livro.isbn }}</td>
+                        <td>
+                            {% if livro.quantidade_disponivel > 0 %}
+                                <span class="status">
+                                    {{ livro.quantidade_disponivel }}
+                                </span>
+                            {% else %}
+                                <span class="status status-late">Indisponível</span>
+                            {% endif %}
+                        </td>
+                        {% if perfil.tipo == "bibliotecario" %}
+                            <td>
+                                <div class="actions">
+                                    <a class="btn btn-small"
+                                       href="{% url 'livro_editar' livro.pk %}">
+                                        Editar
+                                    </a>
+                                    <a class="btn btn-danger btn-small"
+                                       href="{% url 'livro_excluir' livro.pk %}">
+                                        Excluir
+                                    </a>
+                                </div>
+                            </td>
+                        {% endif %}
+                    </tr>
+                {% empty %}
+                    <tr>
+                        <td colspan="6">Nenhum livro encontrado.</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}

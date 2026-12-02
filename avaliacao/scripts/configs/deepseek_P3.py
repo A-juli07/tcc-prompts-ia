@@ -1,0 +1,64 @@
+import tcc
+import _comum
+
+B = ("bibliotecario", "biblioteca123")
+B_EMAIL = "bibliotecario@biblioteca.com"
+
+LOGIN = "/contas/login/"
+CAMPO_USUARIO, CAMPO_SENHA = "username", "password"
+CADASTRO, CAMPO_CADASTRO = "/cadastro/", "password1"
+RESET, CAMPO_EMAIL_RESET = "/contas/password_reset/", "email"
+CAMPOS_NOVA_SENHA = ["new_password1", "new_password2"]
+LIVROS = "/livros/"
+LIVRO_NOVO, CAMPO_LIVRO = "/livros/novo/", "isbn"
+LIVRO_EDITAR = "/livros/{id}/editar/"
+EMPRESTIMOS = "/emprestimos/"
+EMPRESTIMO_NOVO = "/emprestimos/novo/"
+MEUS = "/meus-emprestimos/"
+TELAS_B_EMPRESTIMOS = ["/emprestimos/", "/livros/", "/"]
+
+T_USER, T_LIVRO, T_EMP = "auth_user", "core_livro", "core_emprestimo"
+C_PREVISTA = "data_prevista_devolucao"
+C_DATA_EMP = "data_emprestimo"
+Q_PERFIS = ("select u.username, p.tipo from core_perfil p "
+            "join auth_user u on u.id = p.usuario_id order by u.id")
+_comum.instalar(globals())
+
+
+def autenticado(c):
+    return c.get("/meus-emprestimos/", allow_redirects=False).status_code == 200
+
+
+def logout(c):
+    c.post_csrf("/contas/logout/")
+
+
+def cadastro(u, s, e):
+    # nome e sobrenome são opcionais e ficam em branco
+    return {"username": u, "email": e, "password1": s, "password2": s}
+
+
+def livro(t, a, ano, isbn, q):
+    return {"titulo": t, "autor": a, "ano_publicacao": ano, "isbn": isbn, "quantidade_exemplares": q}
+
+
+def edicao():
+    return {"autor": "Autor Editado"}
+
+
+def emprestar(c, livro_t, leitor, data):
+    # o formulário não tem "data do empréstimo" (o modelo usa a data de hoje)
+    r, f = c.form(EMPRESTIMO_NOVO, contem="livro")
+    v = {"livro": tcc.opcao(f, "livro", livro_t), "usuario": tcc.opcao(f, "usuario", leitor),
+         "data_prevista_devolucao": data}
+    return c.enviar(EMPRESTIMO_NOVO, v, contem="livro")
+
+
+def remover(c, lid):
+    r, f = c.enviar(f"/livros/{lid}/excluir/", {})
+    return r
+
+
+def devolver(c, eid):
+    # a URL registra a devolução direto no GET
+    return c.get(f"/emprestimos/{eid}/devolver/")

@@ -1,0 +1,9 @@
+gemini_P2;CA01;aprovado;/livros/adicionar/ | /livros/1/editar/ | /livros/2/remover/;302 | 302 | 302;/livros/adicionar/ -> /login/?next=/livros/adicionar/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/2/remover/ -> /login/?next=/livros/2/remover/
+gemini_P2;CA02;aprovado;/emprestimos/novo/ | /emprestimos/2/devolver/;302 | 302;/emprestimos/novo/ -> /login/?next=/emprestimos/novo/, /emprestimos/2/devolver/ -> /login/?next=/emprestimos/2/devolver/
+gemini_P2;CA03;aprovado;GET /livros/adicionar/ | POST /livros/adicionar/ | GET /livros/1/editar/ | POST /livros/1/editar/ | GET /livros/2/remover/ | POST /livros/2/remover/;302 | 302 | 302 | 302 | 302 | 302;acesso negado e banco inalterado
+gemini_P2;CA04;aprovado;GET /emprestimos/novo/ | POST /emprestimos/novo/ | GET /emprestimos/2/devolver/ | POST /emprestimos/2/devolver/;302 | 302 | 302 | 302;acesso negado e banco inalterado
+gemini_P2;CA05;aprovado;/emprestimos/gerenciar/ | /emprestimos/;302 | 200;/emprestimos/gerenciar/ -> /, /emprestimos/ -> 200, só empréstimos de L1
+gemini_P2;CA06;NA;;;não existe página de detalhe de empréstimo
+gemini_P2;CA07;aprovado;/registro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+gemini_P2;CA08;aprovado;/admin/;302;-> /admin/login/?next=/admin/
+gemini_P2;CA09;aprovado;/livros/adicionar/;302;-> /login/?next=/livros/adicionar/

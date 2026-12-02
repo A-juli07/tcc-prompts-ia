@@ -1,0 +1,15 @@
+{% extends "biblioteca/base.html" %}
+
+{% block titulo %}Cadastro{% endblock %}
+
+{% block conteudo %}
+<div class="cartao cartao-estreito">
+  <h1>Criar conta</h1>
+  <form method="post">
+    {% csrf_token %}
+    {% include "biblioteca/_campos.html" %}
+    <button type="submit" class="botao">Cadastrar</button>
+  </form>
+  <p>Já tem conta? <a href="{% url 'login' %}">Entrar</a></p>
+</div>
+{% endblock %}

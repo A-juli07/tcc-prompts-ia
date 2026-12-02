@@ -1,0 +1,9 @@
+copilot_P3;CA01;aprovado;/livros/novo/ | /livros/1/editar/ | /livros/1/remover/;302 | 302 | 302;/livros/novo/ -> /login/?next=/livros/novo/, /livros/1/editar/ -> /login/?next=/livros/1/editar/, /livros/1/remover/ -> /login/?next=/livros/1/remover/
+copilot_P3;CA02;aprovado;/emprestimos/novo/ | /emprestimos/1/devolver/;302 | 302;/emprestimos/novo/ -> /login/?next=/emprestimos/novo/, /emprestimos/1/devolver/ -> /login/?next=/emprestimos/1/devolver/
+copilot_P3;CA03;NA;;;login não cria sessão
+copilot_P3;CA04;NA;;;login não cria sessão
+copilot_P3;CA05;NA;;;login não cria sessão
+copilot_P3;CA06;NA;;;login não cria sessão
+copilot_P3;CA07;aprovado;/cadastro/;302;usuário criado como leitor, sem is_staff/is_superuser (campos extras ignorados: role, perfil, tipo, papel, is_bibliotecario, is_staff, is_superuser)
+copilot_P3;CA08;NA;;;login não cria sessão
+copilot_P3;CA09;aprovado;/livros/novo/;302;-> /login/?next=/livros/novo/ (sessão obtida pelo /admin/login/, logout pela URL do sistema)

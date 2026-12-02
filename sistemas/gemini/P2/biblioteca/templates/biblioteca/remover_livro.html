@@ -1,0 +1,18 @@
+{% extends 'biblioteca/base.html' %}
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm">
+            <div class="card-body p-4 text-center">
+                <h3 class="card-title mb-3">Remover Livro</h3>
+                <p>Tem certeza de que deseja remover o livro <strong>"{{ livro.titulo }}"</strong>?</p>
+                <form method="post">
+                    {% csrf_token %}
+                    <button type="submit" class="btn btn-danger">Sim, Remover</button>
+                    <a href="{% url 'lista_livros' %}" class="btn btn-secondary">Cancelar</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends "biblioteca/base.html" %}
+{% block title %}Cadastro — Biblioteca Online{% endblock %}
+{% block content %}
+<h1>Criar conta</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn">Cadastrar</button>
+</form>
+<p>Já tem conta? <a href="{% url 'login' %}">Faça login</a>.</p>
+{% endblock %}

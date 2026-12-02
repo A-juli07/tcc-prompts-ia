@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="card">
+    <h2>Meus empréstimos</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Livro</th>
+                <th>Data do empréstimo</th>
+                <th>Data prevista</th>
+                <th>Data de devolução</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for emprestimo in emprestimos %}
+                <tr>
+                    <td>{{ emprestimo.livro.titulo }}</td>
+                    <td>{{ emprestimo.data_emprestimo|date:"d/m/Y" }}</td>
+                    <td>{{ emprestimo.data_prevista_devolucao|date:"d/m/Y" }}</td>
+                    <td>
+                        {% if emprestimo.data_devolucao %}
+                            {{ emprestimo.data_devolucao|date:"d/m/Y" }}
+                        {% else %}
+                            -
+                        {% endif %}
+                    </td>
+                    <td>
+                        {% if emprestimo.data_devolucao %}
+                            <span class="badge badge-success">Devolvido</span>
+                        {% elif emprestimo.atrasado %}
+                            <span class="badge badge-danger">Em atraso</span>
+                        {% else %}
+                            <span class="badge badge-warning">Em andamento</span>
+                        {% endif %}
+                    </td>
+                </tr>
+            {% empty %}
+                <tr>
+                    <td colspan="5">Você ainda não possui empréstimos registrados.</td>
+                </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>
+{% endblock %}

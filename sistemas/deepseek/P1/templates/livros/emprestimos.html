@@ -1,0 +1,62 @@
+{% extends "base.html" %}
+{% block title %}Empréstimos — Biblioteca Online{% endblock %}
+{% block content %}
+    <div style="display:flex; justify-content:space-between; align-items:center;">
+        <h1>Empréstimos</h1>
+        <a href="{% url 'livros:novo_emprestimo' %}" class="btn">+ Novo empréstimo</a>
+    </div>
+
+    {% if emprestimos %}
+        <table>
+            <thead>
+                <tr>
+                    <th>Livro</th>
+                    <th>Usuário</th>
+                    <th>Empréstimo</th>
+                    <th>Prev. devolução</th>
+                    <th>Devolução</th>
+                    <th>Status</th>
+                    <th>Ações</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for e in emprestimos %}
+                    <tr>
+                        <td>{{ e.livro.titulo }}</td>
+                        <td>{{ e.usuario.username }}</td>
+                        <td>{{ e.data_emprestimo|date:"d/m/Y" }}</td>
+                        <td>{{ e.data_prevista_devolucao|date:"d/m/Y" }}</td>
+                        <td>
+                            {% if e.data_devolucao %}
+                                {{ e.data_devolucao|date:"d/m/Y" }}
+                            {% else %}
+                                —
+                            {% endif %}
+                        </td>
+                        <td>
+                            {% if e.devolvido %}
+                                <span style="color:#27ae60; font-weight:bold;">Devolvido</span>
+                            {% elif e.em_atraso %}
+                                <span class="atraso">Em atraso</span>
+                            {% else %}
+                                Em curso
+                            {% endif %}
+                        </td>
+                        <td class="acoes">
+                            {% if not e.devolvido %}
+                                <form method="post" action="{% url 'livros:devolucao' e.pk %}" style="display:inline;">
+                                    {% csrf_token %}
+                                    <button type="submit" class="btn">Registrar devolução</button>
+                                </form>
+                            {% else %}
+                                <span>—</span>
+                            {% endif %}
+                        </td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>Nenhum empréstimo registrado.</p>
+    {% endif %}
+{% endblock %}

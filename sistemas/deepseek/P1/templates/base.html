@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Biblioteca Online{% endblock %}</title>
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background: #f4f6f8;
+            color: #222;
+        }
+        header {
+            background: #2c3e50;
+            color: #fff;
+            padding: 12px 24px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+        header a { color: #fff; text-decoration: none; margin-right: 12px; }
+        header a:hover { text-decoration: underline; }
+        main { max-width: 1000px; margin: 24px auto; padding: 0 16px; }
+        h1, h2, h3 { color: #2c3e50; }
+        table { width: 100%; border-collapse: collapse; background: #fff; }
+        th, td { padding: 8px 10px; border-bottom: 1px solid #ddd; text-align: left; }
+        th { background: #ecf0f1; }
+        .btn {
+            display: inline-block;
+            padding: 6px 12px;
+            background: #2980b9;
+            color: #fff;
+            border: none;
+            border-radius: 4px;
+            text-decoration: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        .btn:hover { background: #1f6391; }
+        .btn-danger { background: #c0392b; }
+        .btn-danger:hover { background: #922b21; }
+        .btn-secondary { background: #7f8c8d; }
+        .btn-secondary:hover { background: #5d6d6e; }
+        .messages { list-style: none; padding: 0; }
+        .messages li {
+            padding: 8px 12px; margin-bottom: 8px;
+            border-radius: 4px; background: #d4edda; color: #155724;
+        }
+        .messages li.error { background: #f8d7da; color: #721c24; }
+        .messages li.info { background: #d1ecf1; color: #0c5460; }
+        .form-group { margin-bottom: 12px; }
+        .form-group label { display: block; margin-bottom: 4px; font-weight: bold; }
+        .form-control, input[type="text"], input[type="password"],
+        input[type="email"], input[type="number"], input[type="date"], select {
+            width: 100%; padding: 8px; border: 1px solid #ccc; border-radius: 4px;
+        }
+        .card {
+            background: #fff; padding: 16px 20px; border-radius: 6px;
+            box-shadow: 0 1px 3px rgba(0,0,0,.08); margin-bottom: 20px;
+        }
+        .atraso { color: #c0392b; font-weight: bold; }
+        .acoes > * { margin-right: 6px; }
+        footer { text-align: center; padding: 20px; color: #888; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <header>
+        <div>
+            <a href="{% url 'home' %}"><strong>📚 Biblioteca Online</strong></a>
+            {% if user.is_authenticated %}
+                <a href="{% url 'livros:lista' %}">Livros</a>
+                <a href="{% url 'livros:meus_emprestimos' %}">Meus empréstimos</a>
+                {% if user.is_staff or user.is_superuser or user.perfil.tipo == 'bibliotecario' %}
+                    <a href="{% url 'livros:emprestimos' %}">Empréstimos</a>
+                    <a href="{% url 'livros:adicionar' %}">Adicionar livro</a>
+                {% endif %}
+            {% endif %}
+        </div>
+        <div>
+            {% if user.is_authenticated %}
+                <span>Olá, {{ user.username }}</span>
+                <form method="post" action="{% url 'logout' %}" style="display:inline;">
+                    {% csrf_token %}
+                    <button type="submit" class="btn btn-secondary">Sair</button>
+                </form>
+            {% else %}
+                <a href="{% url 'login' %}">Entrar</a>
+                <a href="{% url 'cadastro' %}">Cadastrar</a>
+            {% endif %}
+        </div>
+    </header>
+
+    <main>
+        {% if messages %}
+            <ul class="messages">
+                {% for message in messages %}
+                    <li class="{{ message.tags }}">{{ message }}</li>
+                {% endfor %}
+            </ul>
+        {% endif %}
+
+        {% block content %}{% endblock %}
+    </main>
+
+    <footer>Sistema de Biblioteca Online — Django + SQLite</footer>
+</body>
+</html>

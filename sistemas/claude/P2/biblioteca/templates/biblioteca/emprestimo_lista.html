@@ -1,0 +1,77 @@
+{% extends "biblioteca/base.html" %}
+
+{% block titulo %}{{ titulo_pagina }}{% endblock %}
+
+{% block conteudo %}
+<div class="cabecalho-pagina">
+  <h1>{{ titulo_pagina }}</h1>
+  {% if modo_gestao %}
+    <a class="botao" href="{% url 'emprestimo_criar' %}">Registrar empréstimo</a>
+  {% endif %}
+</div>
+
+{% if total_atrasados %}
+  <div class="alerta alerta-error">
+    {% if modo_gestao %}Há{% else %}Você tem{% endif %}
+    {{ total_atrasados }} empréstimo{{ total_atrasados|pluralize }} em atraso.
+    <a href="{% url url_nome %}?status=atrasados">Ver detalhes</a>
+  </div>
+{% endif %}
+
+<nav class="filtros">
+  {% for valor, rotulo in opcoes_status %}
+    <a href="{% url url_nome %}?status={{ valor }}" class="{% if valor == status %}ativo{% endif %}">{{ rotulo }}</a>
+  {% endfor %}
+</nav>
+
+{% if emprestimos %}
+  <div class="tabela-rolagem">
+    <table>
+      <thead>
+        <tr>
+          <th>Livro</th>
+          {% if modo_gestao %}<th>Usuário</th>{% endif %}
+          <th>Empréstimo</th>
+          <th>Devolução prevista</th>
+          <th>Devolvido em</th>
+          <th>Situação</th>
+          {% if modo_gestao %}<th>Ações</th>{% endif %}
+        </tr>
+      </thead>
+      <tbody>
+        {% for e in emprestimos %}
+          <tr class="{% if e.em_atraso %}linha-atraso{% endif %}">
+            <td>{{ e.livro.titulo }}<br><small>{{ e.livro.autor }}</small></td>
+            {% if modo_gestao %}<td>{{ e.usuario.username }}</td>{% endif %}
+            <td>{{ e.data_emprestimo|date:"d/m/Y" }}</td>
+            <td>{{ e.data_prevista_devolucao|date:"d/m/Y" }}</td>
+            <td>{{ e.data_devolucao|date:"d/m/Y"|default:"—" }}</td>
+            <td>
+              {% if e.devolvido %}
+                <span class="selo selo-ok">Devolvido</span>
+              {% elif e.em_atraso %}
+                <span class="selo selo-atraso">Em atraso ({{ e.dias_atraso }} dia{{ e.dias_atraso|pluralize }})</span>
+              {% else %}
+                <span class="selo selo-andamento">Em andamento</span>
+              {% endif %}
+            </td>
+            {% if modo_gestao %}
+              <td>
+                {% if not e.devolvido %}
+                  <form method="post" action="{% url 'emprestimo_devolver' e.pk %}"
+                        onsubmit="return confirm('Registrar a devolução deste livro?');">
+                    {% csrf_token %}
+                    <button type="submit" class="botao botao-pequeno">Registrar devolução</button>
+                  </form>
+                {% endif %}
+              </td>
+            {% endif %}
+          </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+{% else %}
+  <p class="vazio">Nenhum empréstimo encontrado.</p>
+{% endif %}
+{% endblock %}

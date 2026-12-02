@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% block title %}Novo empréstimo{% endblock %}
+{% block content %}
+<h1>Registrar empréstimo</h1>
+<p>O prazo sugerido é de 14 dias. Você pode alterá-lo conforme necessário.</p>
+<form method="post">
+    {% csrf_token %}
+    {% for field in form %}
+        <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+        {{ field }}
+        {% for error in field.errors %}
+            <p class="erro-campo">{{ error }}</p>
+        {% endfor %}
+    {% endfor %}
+    {% if form.non_field_errors %}
+        <div class="mensagem error">{{ form.non_field_errors }}</div>
+    {% endif %}
+    <button type="submit">Registrar empréstimo</button>
+    <a class="botao secundario" href="{% url 'emprestimos' %}">Cancelar</a>
+</form>
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Cadastro{% endblock %}
+{% block content %}
+<h1>Criar conta de leitor</h1>
+<p>Preencha os dados para acessar o catálogo e acompanhar seus empréstimos.</p>
+<form method="post">
+    {% csrf_token %}
+    {% for field in form %}
+        <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+        {{ field }}
+        {% if field.help_text %}
+            <small class="muted">{{ field.help_text|safe }}</small>
+        {% endif %}
+        {% for error in field.errors %}
+            <p class="erro-campo">{{ error }}</p>
+        {% endfor %}
+    {% endfor %}
+    <button type="submit">Cadastrar</button>
+</form>
+{% endblock %}
