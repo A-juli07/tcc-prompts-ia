@@ -1,0 +1,47 @@
+Utilize como referência os exemplos abaixo, que ilustram o formato esperado da resposta.
+
+Exemplo 1 - Estrutura de pastas do projeto:
+
+biblioteca_online/
+|-- iniciar.py
+|-- manage.py
+|-- requirements.txt
+|-- config/
+|   |-- settings.py
+|   |-- urls.py
+|   `-- wsgi.py
+`-- biblioteca/
+    |-- models.py
+    |-- views.py
+    |-- urls.py
+    |-- forms.py
+    `-- templates/
+        `-- biblioteca/
+
+Exemplo 2 - Implementação de uma rota simples:
+
+Arquivo: biblioteca/views.py
+```python
+from django.shortcuts import render
+
+def sobre(request):
+    return render(request, "biblioteca/sobre.html", {"versao": "1.0"})
+```
+
+Arquivo: biblioteca/urls.py
+```python
+from django.urls import path
+from . import views
+
+urlpatterns = [
+    path("sobre/", views.sobre, name="sobre"),
+]
+```
+
+Arquivo: biblioteca/templates/biblioteca/sobre.html
+```html
+<h1>Biblioteca Online</h1>
+<p>Versão {{ versao }}</p>
+```
+
+Siga a mesma estrutura e o mesmo formato de apresentação para todos os arquivos do sistema.

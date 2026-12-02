@@ -1,0 +1,5 @@
+Ao executar o sistema, foi obtido o seguinte erro:
+
+[mensagem de erro completa, copiada do terminal ou do navegador]
+
+Apresente novamente o código completo dos arquivos que precisarem ser alterados.

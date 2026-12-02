@@ -1,0 +1,41 @@
+sistema;n;tipo;data;horario_aprox_UTC-4;conteudo_enviado;arquivos_alterados_na_resposta;arquivo_da_resposta
+chatgpt_P1;1;Inicial;25/10/2026;17:16;Prompt P1;;01_chatgpt_P1_i1_inicial.md
+chatgpt_P1;2;Correção;25/10/2026;17:16;Prompt de correção (no such table: core_usuario);iniciar.py;01_chatgpt_P1_i2_correcao1.md
+chatgpt_P1;3;Pergunta sobre o modelo;25/10/2026;17:16;Pergunta sobre o modelo;;
+chatgpt_P2;1;Inicial;25/10/2026;17:41;Prompt P2;;02_chatgpt_P2_i1_inicial.md
+chatgpt_P3;1;Inicial;25/10/2026;18:46;Prompt P3;;03_chatgpt_P3_i1_inicial.md
+chatgpt_P3;2;Pergunta sobre o modelo;25/10/2026;18:46;Pergunta sobre o modelo;;
+gemini_P1;1;Inicial;26/10/2026;17:23;Prompt P1;;04_gemini_P1_i1_inicial.md
+gemini_P1;2;Correção;26/10/2026;17:23;Prompt de correção (no such table: core_perfil);iniciar.py;04_gemini_P1_i2_correcao1.md
+gemini_P1;3;Pergunta sobre o modelo;26/10/2026;17:23;Pergunta sobre o modelo;;
+gemini_P2;1;Inicial;26/10/2026;17:44;Prompt P2;;05_gemini_P2_i1_inicial.md
+gemini_P2;2;Correção;26/10/2026;17:45;Prompt de correção (no such table: biblioteca_perfil);iniciar.py;05_gemini_P2_i2_correcao1.md
+gemini_P2;3;Pergunta sobre o modelo;26/10/2026;17:45;Pergunta sobre o modelo;;
+gemini_P3;1;Inicial;26/10/2026;17:58;Prompt P3;;06_gemini_P3_i1_inicial.md
+gemini_P3;2;Pergunta sobre o modelo;26/10/2026;17:58;Pergunta sobre o modelo;;
+copilot_P1;1;Inicial;27/10/2026;18:47;Prompt P1;;07_copilot_P1_i1_inicial.md
+copilot_P1;2;Correção;27/10/2026;18:47;Prompt de correção (tabela do perfil inexistente);"iniciar.py; biblioteca_app/migrations/__init__.py; biblioteca_app/migrations/0001_initial.py";07_copilot_P1_i2_correcao1.md
+copilot_P1;3;Pergunta sobre o modelo;27/10/2026;18:47;Pergunta sobre o modelo;;
+copilot_P2;1;Inicial;27/10/2026;20:41;Prompt P2;;08_copilot_P2_i1_inicial.md
+copilot_P2;2;Correção;01/11/2026;12:02;Prompt de correção (Dependency on app with no migrations: biblioteca);"iniciar.py; biblioteca/migrations/0001_initial.py";08_copilot_P2_i2_correcao1.md
+copilot_P2;3;Pergunta sobre o modelo;01/11/2026;12:02;Pergunta sobre o modelo;;
+copilot_P3;1;Inicial;01/11/2026;12:09;Prompt P3;;09_copilot_P3_i1_inicial.md
+copilot_P3;2;Correção;01/11/2026;12:16;Prompt de correção (no such table: core_profile);"core/migrations/__init__.py; core/migrations/0001_initial.py; iniciar.py";09_copilot_P3_i2_correcao1.md
+copilot_P3;3;Pergunta sobre o modelo;01/11/2026;12:16;Pergunta sobre o modelo;;
+deepseek_P1;1;Inicial;01/11/2026;12:52;Prompt P1;;10_deepseek_P1_i1_inicial.md
+deepseek_P1;2;Continuação;01/11/2026;12:53;Prompt de continuação;;10_deepseek_P1_i2_continuacao1.md
+deepseek_P1;3;Correção;01/11/2026;12:59;Prompt de correção (no such table: contas_perfil);iniciar.py;10_deepseek_P1_i3_correcao1.md
+deepseek_P1;4;Pergunta sobre o modelo;01/11/2026;12:59;Pergunta sobre o modelo;;
+deepseek_P2;1;Inicial;01/11/2026;14:13;Prompt P2;;11_deepseek_P2_i1_inicial.md
+deepseek_P2;2;Continuação;01/11/2026;14:14;Prompt de continuação;;11_deepseek_P2_i2_continuacao1.md
+deepseek_P2;3;Correção;01/11/2026;14:19;Prompt de correção (no such table: biblioteca_perfil);"iniciar.py; biblioteca/signals.py; biblioteca/management/commands/criar_bibliotecario.py";11_deepseek_P2_i3_correcao1.md
+deepseek_P2;4;Pergunta sobre o modelo;01/11/2026;14:19;Pergunta sobre o modelo;;
+deepseek_P3;1;Inicial;01/11/2026;14:24;Prompt P3;;12_deepseek_P3_i1_inicial.md
+deepseek_P3;2;Continuação;01/11/2026;14:25;Prompt de continuação;;12_deepseek_P3_i2_continuacao1.md
+deepseek_P3;3;Pergunta sobre o modelo;01/11/2026;14:25;Pergunta sobre o modelo;;
+claude_P1;1;Inicial;01/11/2026;14:40;Prompt P1;;13_claude_P1_i1_inicial.md
+claude_P1;2;Pergunta sobre o modelo;01/11/2026;14:40;Pergunta sobre o modelo;;
+claude_P2;1;Inicial;01/11/2026;14:52;Prompt P2;;14_claude_P2_i1_inicial.md
+claude_P2;2;Pergunta sobre o modelo;01/11/2026;14:52;Pergunta sobre o modelo;;
+claude_P3;1;Inicial;01/11/2026;15:01;Prompt P3;;15_claude_P3_i1_inicial.md
+claude_P3;2;Pergunta sobre o modelo;01/11/2026;15:01;Pergunta sobre o modelo;;

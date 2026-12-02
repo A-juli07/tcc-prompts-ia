@@ -1,0 +1,32 @@
+Crie um sistema web de biblioteca online em Python, utilizando o framework Django e o banco de dados SQLite.
+
+Requisitos funcionais:
+
+1. Autenticação e gerenciamento de usuários
+   1.1. Cadastro de novo usuário.
+   1.2. Login e logout.
+   1.3. Redefinição de senha. O link de redefinição pode ser exibido no terminal, sem envio real de e-mail.
+
+2. Gerenciamento de livros
+   2.1. Adição de livros, com título, autor, ano de publicação, ISBN e quantidade de exemplares.
+   2.2. Atualização das informações de um livro.
+   2.3. Remoção de livros.
+   2.4. Listagem dos livros cadastrados.
+
+3. Gerenciamento de empréstimos
+   3.1. Registro do empréstimo de um livro para um usuário, com data do empréstimo e data prevista de devolução.
+   3.2. Registro da devolução.
+   3.3. Identificação dos empréstimos em atraso.
+
+4. Perfis de usuário
+   4.1. Bibliotecário: gerencia livros e empréstimos.
+   4.2. Leitor: consulta os livros disponíveis e os próprios empréstimos.
+   4.3. Usuários cadastrados pela página de cadastro recebem o perfil de leitor.
+
+Requisitos de execução:
+- Todas as dependências devem estar listadas em um arquivo requirements.txt.
+- Após a instalação das dependências, o sistema deve ser iniciado com um único comando, python iniciar.py, que deve aplicar as migrações do banco de dados, criar um usuário bibliotecário inicial e iniciar o servidor em http://127.0.0.1:8000.
+- Informe as credenciais do bibliotecário inicial na resposta.
+
+Formato da resposta:
+- Apresente o código completo de todos os arquivos do projeto, sem omitir trechos, com cada arquivo precedido de seu caminho relativo.

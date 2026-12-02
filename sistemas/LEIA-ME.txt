@@ -1,0 +1,1 @@
+Copie aqui as pastas dos 15 sistemas (ferramenta/Pn), sem venv, db.sqlite3 e __pycache__.
