@@ -51,12 +51,6 @@ As execuções ocorreram entre 25/10/2026 e 01/11/2026, agrupadas por ferramenta
 - O código foi copiado sem alterações manuais. Os sistemas foram executados com `python iniciar.py`, no Windows, com Python 3.11.9 e um ambiente virtual novo para cada sistema.
 - **Os sistemas foram executados em modo de depuração (`DEBUG = True`) e com o servidor de desenvolvimento do Django (`runserver`)**, exatamente como entregues pelas ferramentas. Nenhuma configuração foi alterada para produção. Os resultados de segurança se referem a essa configuração.
 
-## Pastas a completar
-
-- `sistemas/<ferramenta>/<Pn>/`: copiar a pasta de cada sistema, **sem** o ambiente virtual (`venv/`, `.venv/`), o banco (`db.sqlite3`) e as pastas `__pycache__/`.
-- `avaliacao/`: conteúdo de `avaliacao.zip` (arquivos `funcional.csv`, `controle_acesso.csv`, `freezes/`, `urls/`, `zap/`, `logs/` e `scripts/`).
-- `analise/`: scripts da análise estática (`analisar.py`, `extrair.py`, `montar.py`, `gerar_tabelas.py`, `pylintrc`) e resultados (`resultados.json`, `zap_resumo.json`).
-
 ## Aviso
 
 Os sistemas deste repositório foram gerados por IA para fins de pesquisa e contêm vulnerabilidades conhecidas, credenciais fixas e configurações de desenvolvimento. Não devem ser usados em produção nem expostos à internet.
